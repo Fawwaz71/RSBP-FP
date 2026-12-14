@@ -1,0 +1,1233 @@
+id,name,chipset,memory,core_clock,boost_clock,length,thickness_mm,power_w,required_system_power_w,sockets_6pin,sockets_8pin,sockets_16pin,min_16pin_watts,adapter_8pin,source_url,accessed_date,notes,price,color
+gpu001,MSI VENTUS 3X OC,GeForce RTX 4070 SUPER,12,1980,2520,308,43,220,650,,,1,300,2,,,Manual values copied from proposal: verify and add source,,
+gpu002,MSI VENTUS 3X OC,GeForce RTX 4070 Ti SUPER,16,2340,2655,308,52,,,,,,,,,,Manual values copied from proposal: verify and add source,,
+k00001,MSI GeForce RTX 3060 Ventus 2X 12G [Black],GeForce RTX 3060 12GB,12,1320,1777,235,,,,,,,,,,,,299.97,Black
+k00002,Sapphire PULSE [Black],Radeon RX 9060 XT,16,2220,3290,240,,,,,,,,,,,,379.99,Black
+k00003,MSI SHADOW 3X OC [Black],GeForce RTX 5070 Ti,16,2300,2497,303,,,,,,,,,,,,829.99,Black
+k00004,Gigabyte WINDFORCE OC SFF [Black],GeForce RTX 5070,12,2160,2542,282,,,,,,,,,,,,549.99,Black
+k00005,Sapphire PULSE [Black],Radeon RX 9070 XT,16,2400,2970,320,,,,,,,,,,,,749.99,Black
+k00006,ASRock Challenger OC [Black / Silver],Radeon RX 9060 XT,16,2220,3290,249,,,,,,,,,,,,369.99,Black / Silver
+k00007,Gigabyte GAMING OC [Black],Radeon RX 9070 XT,16,2520,3060,288,,,,,,,,,,,,729.99,Black
+k00008,Gigabyte GAMING OC [Black / Gray],Radeon RX 7600 XT,16,1720,2810,281,,,,,,,,,,,,359.97,Black / Gray
+k00009,Asus ROG Astral OC [Black / Silver],GeForce RTX 5090,32,2010,2610,358,,,,,,,,,,,,3359.99,Black / Silver
+k00010,ASRock Challenger D [Black],Radeon RX 6600,8,1626,,269,,,,,,,,,,,,219.99,Black
+k00011,Asus PRIME OC [Black],Radeon RX 9070 XT,16,2460,3030,312,,,,,,,,,,,,719.99,Black
+k00012,Asus PRIME [Black],GeForce RTX 5060 Ti,16,2410,2602,304,,,,,,,,,,,,479.99,Black
+k00013,MSI VENTUS 2X BLACK OC [Black],GeForce RTX 4060,8,1830,2505,199,,,,,,,,,,,,449.99,Black
+k00014,Asus PRIME OC [Black / White],GeForce RTX 5070,12,2160,,306,,,,,,,,,,,,589.99,Black / White
+k00015,MSI VENTUS 2X PLUS OC [Black / Gray],GeForce RTX 5060 Ti,16,2410,2617,227,,,,,,,,,,,,499.99,Black / Gray
+k00016,MSI VENTUS 3X OC [Silver / Black],GeForce RTX 5070 Ti,16,2300,2497,303,,,,,,,,,,,,789.99,Silver / Black
+k00017,ASRock Steel Legend [White / Gray],Radeon RX 9070 XT,16,2400,2970,298,,,,,,,,,,,,699.99,White / Gray
+k00018,Gigabyte GAMING OC [Black],Radeon RX 9060 XT,16,2220,,281,,,,,,,,,,,,389.99,Black
+k00019,Intel Limited Edition [Black],Arc B580,12,2670,,272,,,,,,,,,,,,289.99,Black
+k00020,MSI SHADOW 2X OC [Black / Silver],GeForce RTX 5060,8,2280,2535,197,,,,,,,,,,,,299.99,Black / Silver
+k00021,PNY OC [Black],GeForce RTX 5070,12,2325,2587,300,,,,,,,,,,,,549.99,Black
+k00022,XFX Swift OC [Black],Radeon RX 9060 XT,16,2220,3320,290,,,,,,,,,,,,389.98,Black
+k00023,MSI VENTUS 2X OC [Black],GeForce RTX 3050 6GB,6,1040,1492,189,,,,,,,,,,,,179.99,Black
+k00024,Gigabyte WINDFORCE OC [Black],GeForce RTX 5060,8,2280,,199,,,,,,,,,,,,299.99,Black
+k00025,Asus TUF GAMING OC [Black / Silver],GeForce RTX 5080,16,2300,,348,,,,,,,,,,,,1564.99,Black / Silver
+k00026,XFX Swift OC [White],Radeon RX 9060 XT,16,2220,3320,290,,,,,,,,,,,,534.45,White
+k00027,ASRock Challenger [Black / Silver],Radeon RX 9070,16,2070,2520,290,,,,,,,,,,,,599.99,Black / Silver
+k00028,Sapphire NITRO+ [Black],Radeon RX 9070 XT,16,2520,3060,331,,,,,,,,,,,,799.99,Black
+k00029,Gigabyte AORUS MASTER [White],GeForce RTX 5090,32,2010,2655,360,,,,,,,,,,,,2939.32,White
+k00030,PowerColor Reaper [Black],Radeon RX 9060 XT,16,2220,3230,200,,,,,,,,,,,,501.39,Black
+k00031,Gigabyte WINDFORCE SFF [Black],GeForce RTX 5070 Ti,16,2452,,304,,,,,,,,,,,,970,Black
+k00032,XFX Speedster SWFT 210 [Black],Radeon RX 6600,8,1626,2491,241,,,,,,,,,,,,345,Black
+k00033,PowerColor RX7800XT 16G-P [Black],Radeon RX 7800 XT,16,1295,2430,260,,,,,,,,,,,,599.99,Black
+k00034,Asus TUF GAMING OC [Black / Silver],GeForce RTX 5070 Ti,16,2300,2610,329,,,,,,,,,,,,999,Black / Silver
+k00035,XFX Swift [Black],Radeon RX 9070 XT,16,1660,2970,325,,,,,,,,,,,,779.99,Black
+k00036,ASRock Phantom Gaming OC [Black],Radeon RX 7900 XTX,24,2300,2615,330,,,,,,,,,,,,899.99,Black
+k00037,XFX GTS XXX [Black / Red],Radeon RX 580,8,1366,1386,270,,,,,,,,,,,,159.99,Black / Red
+k00038,PNY VCNRTX6000ADA-PB [Black / Gold],RTX 6000 Ada Generation,48,915,2505,267,,,,,,,,,,,,6974,Black / Gold
+k00039,Gigabyte WINDFORCE OC [Black],GeForce RTX 4070 SUPER,12,1980,2505,261,,,,,,,,,,,,845.93,Black
+k00040,Zotac GAMING Twin Edge [Black],GeForce RTX 3060 12GB,12,1320,1777,224,,,,,,,,,,,,256.98,Black
+k00041,Asus ROG Astral OC [Black / Silver],GeForce RTX 5080,16,2300,,358,,,,,,,,,,,,1799.99,Black / Silver
+k00042,NVIDIA Founders Edition [Black / Gray],GeForce RTX 5070,12,2160,2510,242,,,,,,,,,,,,549.99,Black / Gray
+k00043,Asus DUAL OC [Black / Silver],GeForce RTX 5060 Ti,16,2410,2632,229,,,,,,,,,,,,479.99,Black / Silver
+k00044,Sapphire PURE [White],Radeon RX 9070 XT,16,2460,3010,320,,,,,,,,,,,,991.27,White
+k00045,Asus PRIME [Black / White],GeForce RTX 5070 Ti,16,2300,2482,306,,,,,,,,,,,,829.99,Black / White
+k00046,Asus PRIME OC [Black / White],GeForce RTX 5080,16,2300,,306,,,,,,,,,,,,1399.99,Black / White
+k00047,NVIDIA Founders Edition [Black / Silver],GeForce RTX 3060 Ti,8,1410,1670,242,,,,,,,,,,,,489.09,Black / Silver
+k00048,Asus TUF GAMING OC [Black],GeForce RTX 4070 Ti SUPER,16,2340,2670,305,,,,,,,,,,,,1117.99,Black
+k00049,Gigabyte WINDFORCE [Black],GeForce RTX 5060 Ti,16,2410,2572,208,,,,,,,,,,,,501.01,Black
+k00050,Gigabyte AERO OC [White / Silver],GeForce RTX 5070 Ti,16,2588,,340,,,,,,,,,,,,979.99,White / Silver
+k00051,Gigabyte GAMING OC [Black],GeForce RTX 5080,16,2300,,340,,,,,,,,,,,,1525,Black
+k00052,Gigabyte WINDFORCE SFF [Black],GeForce RTX 5070,12,2160,2512,282,,,,,,,,,,,,604.99,Black
+k00053,XFX Speedster MERC 310 Black Edition [Black / Silver],Radeon RX 7900 XTX,24,2300,2615,344,,,,,,,,,,,,1049.99,Black / Silver
+k00054,Gigabyte WINDFORCE OC SFF [Black],GeForce RTX 5070 Ti,16,2497,,304,,,,,,,,,,,,869.99,Black
+k00055,Asus ROG Astral LC OC [Black / Silver],GeForce RTX 5090,32,2010,2610,288,,,,,,,,,,,,4246.33,Black / Silver
+k00056,Gigabyte WINDFORCE OC [Black],GeForce RTX 5060 Ti,16,2410,2587,208,,,,,,,,,,,,449.99,Black
+k00057,Asus Dual GeForce RTX 3060 V2 OC Edition [Black],GeForce RTX 3060 12GB,12,1320,1867,200,,,,,,,,,,,,329.97,Black
+k00058,MSI GAMING TRIO OC [Black],GeForce RTX 5070,12,2160,,338,,,,,,,,,,,,549.99,Black
+k00059,MSI GAMING TRIO OC [White],GeForce RTX 5060 Ti,16,2410,2662,300,,,,,,,,,,,,559.99,White
+k00060,Asus DUAL OC V2 [Black],GeForce RTX 4060,8,1830,2535,202,,,,,,,,,,,,369.99,Black
+k00061,Asus DUAL EVO OC [Black],GeForce RTX 4060,8,1830,2535,227,,,,,,,,,,,,439.99,Black
+k00062,Sapphire PULSE [Black],Radeon RX 9070,16,2070,2520,280,,,,,,,,,,,,642.99,Black
+k00063,PNY Dual Fan OC [Black],GeForce RTX 5060 Ti,16,2407,2691,245,,,,,,,,,,,,428.33,Black
+k00064,ASRock Steel Legend OC [White / Gray],Radeon RX 9060 XT,16,2220,3320,298,,,,,,,,,,,,519,White / Gray
+k00065,Asus DUAL EVO OC [Black],Radeon RX 7600,8,1720,2715,229,,,,,,,,,,,,274.99,Black
+k00066,Gigabyte WINDFORCE OC [Black],GeForce RTX 4070,12,1920,2490,261,,,,,,,,,,,,820,Black
+k00067,Gigabyte GAMING OC [Black],GeForce RTX 5070 Ti,16,2588,,340,,,,,,,,,,,,969.99,Black
+k00068,XFX Swift [White],Radeon RX 9070 XT,16,1660,2970,325,,,,,,,,,,,,799.99,White
+k00069,MSI GAMING TRIO OC [Black / Silver],GeForce RTX 5090,32,2010,,359,,,,,,,,,,,,3049.99,Black / Silver
+k00070,PowerColor Hellhound OC [Black],Radeon RX 9070 XT,16,2400,3010,327,,,,,,,,,,,,859.99,Black
+k00071,NVIDIA Founders Edition [Black / Silver],GeForce RTX 4090,24,2230,2520,304,,,,,,,,,,,,2995.99,Black / Silver
+k00072,PNY VERTO OC [Black],GeForce RTX 4070 SUPER,12,1980,2490,247,,,,,,,,,,,,759.99,Black
+k00073,ASRock Challenger OC [Black],Radeon RX 7700 XT,12,1700,2584,266,,,,,,,,,,,,399.97,Black
+k00074,Asus PRIME [Black / White],GeForce RTX 5070,12,2160,,306,,,,,,,,,,,,609.99,Black / White
+k00075,Gigabyte GAMING OC [Black],GeForce RTX 5090,32,2010,2550,342,,,,,,,,,,,,2809.36,Black
+k00076,MSI GAMING TRIO OC WHITE [White],GeForce RTX 5070,12,2160,,338,,,,,,,,,,,,954.13,White
+k00077,Asus PRIME [Black],GeForce RTX 5060,8,2280,2527,268,,,,,,,,,,,,299.99,Black
+k00078,MSI VENTUS 3X OC PLUS [Silver / Black],GeForce RTX 5080,16,2300,,303,,,,,,,,,,,,1599.99,Silver / Black
+k00079,Asus TUF GAMING OC [Black / Silver],GeForce RTX 5070,12,2160,,329,,,,,,,,,,,,604.99,Black / Silver
+k00080,Gigabyte AERO OC SFF [White / Silver],GeForce RTX 5080,16,2300,,304,,,,,,,,,,,,1579.99,White / Silver
+k00081,XFX Speedster MERC 310 [Black / Silver],Radeon RX 7900 XT,20,2000,2535,344,,,,,,,,,,,,996.87,Black / Silver
+k00082,ASRock Challenger [White],Radeon RX 6600,8,1626,2491,269,,,,,,,,,,,,318.42,White
+k00083,Gigabyte GAMING OC [Black],GeForce RTX 5060 Ti,16,2410,2647,281,,,,,,,,,,,,469.99,Black
+k00084,Gigabyte WINDFORCE OC [Black],GeForce RTX 4060,8,1830,,192,,,,,,,,,,,,429.99,Black
+k00085,Gigabyte AORUS MASTER [Black],GeForce RTX 5090,32,2010,2655,360,,,,,,,,,,,,2999.99,Black
+k00086,Gigabyte GAMING OC [Black],Radeon RX 9070,16,2070,2700,288,,,,,,,,,,,,669.99,Black
+k00087,Asus TUF GAMING [Black / Silver],GeForce RTX 5090,32,2010,,348,,,,,,,,,,,,2759.99,Black / Silver
+k00088,Asus PRIME OC [Black / White],GeForce RTX 5070 Ti,16,2300,2527,306,,,,,,,,,,,,939.99,Black / White
+k00089,MSI GAMING TRIO OC [Black / Silver],GeForce RTX 5080,16,2300,,338,,,,,,,,,,,,1449.99,Black / Silver
+k00090,Gigabyte GAMING OC [Black / Silver],Radeon RX 7600,8,1720,2755,282,,,,,,,,,,,,369.95,Black / Silver
+k00091,Asus TUF GAMING OC [Black],GeForce RTX 3070,8,1500,1845,300,,,,,,,,,,,,698,Black
+k00092,MSI SHADOW 2X OC [Black],GeForce RTX 5070,12,2557,,231,,,,,,,,,,,,599.99,Black
+k00093,Asus DUAL OC [Black],GeForce RTX 3050 6GB,6,1040,1537,201,,,,,,,,,,,,199.97,Black
+k00094,XFX Speedster QICK 319 Core [Black],Radeon RX 7800 XT,16,1295,2430,335,,,,,,,,,,,,689,Black
+k00095,Asus PRIME OC [Black],Radeon RX 9060 XT,16,2220,,304,,,,,,,,,,,,439.99,Black
+k00096,Gigabyte GAMING OC Rev 2.0 [Black / Gray],GeForce RTX 3060 12GB,12,1320,1837,282,,,,,,,,,,,,354.99,Black / Gray
+k00097,MSI VENTUS 2X XS OC [Black / Gray],GeForce RTX 3050 8GB,8,1550,1807,205,,,,,,,,,,,,219.99,Black / Gray
+k00098,Zotac SOLID SFF OC [Black / Gold],GeForce RTX 5070 Ti,16,2300,2482,304,,,,,,,,,,,,839.99,Black / Gold
+k00099,MSI GAMING TRIO OC [White],GeForce RTX 5070 Ti,16,2300,2580,338,,,,,,,,,,,,1310.93,White
+k00100,XFX Speedster SWFT 210 Core [Black],Radeon RX 7700 XT,12,1425,2544,280,,,,,,,,,,,,409.99,Black
+k00101,PowerColor Reaper [Black / Red],Radeon RX 9070 XT,16,2400,2970,289,,,,,,,,,,,,799.99,Black / Red
+k00102,XFX Quicksilver [Black],Radeon RX 9070 XT,16,2400,2970,350,,,,,,,,,,,,799.99,Black
+k00103,Gigabyte EAGLE OC SFF [White],GeForce RTX 5070,12,2160,2587,290,,,,,,,,,,,,669.99,White
+k00104,PNY OC [Black],GeForce RTX 5070 Ti,16,2295,2572,300,,,,,,,,,,,,749.99,Black
+k00105,MSI GAMING TRIO OC PLUS [Black],GeForce RTX 5070 Ti,16,2300,2580,338,,,,,,,,,,,,849.99,Black
+k00106,NVIDIA Founders Edition [Black / Silver],GeForce RTX 4060 Ti,8,2310,2540,244,,,,,,,,,,,,399,Black / Silver
+k00107,Gigabyte AORUS ELITE [Black],Radeon RX 9070 XT,16,2570,3100,339,,,,,,,,,,,,1059.54,Black
+k00108,MSI SHADOW 3X OC [Black],GeForce RTX 5080,16,2300,2655,303,,,,,,,,,,,,1339,Black
+k00109,MSI GT 710 2GD3 LP [Black],GeForce GT 710,2,954,,146,,,,,,,,,,,,59.95,Black
+k00110,Zotac Twin Edge OC [Black],GeForce RTX 5060 Ti,16,2410,2602,220,,,,,,,,,,,,479.99,Black
+k00111,Asus TUF GAMING OC [Black / Silver],Radeon RX 9070 XT,16,2520,3080,330,,,,,,,,,,,,945.2,Black / Silver
+k00112,ONIX ODYSSEY [Black / Silver],Arc B580,12,2670,,260,,,,,,,,,,,,259.99,Black / Silver
+k00113,Asus DUAL EVO OC [Black],GeForce RTX 4060 Ti,8,2310,2595,227,,,,,,,,,,,,439.99,Black
+k00114,Lenovo 4X61D97085 [Black],RTX A5000,24,1170,1695,267,,,,,,,,,,,,7516.34,Black
+k00115,MSI VENTUS XS OC [Black / Silver],GeForce GTX 1660 SUPER,6,1530,1815,204,,,,,,,,,,,,339,Black / Silver
+k00116,ASRock Taichi OC [Black],Radeon RX 9070 XT,16,2570,3100,330,,,,,,,,,,,,799.99,Black
+k00117,Gigabyte AORUS XTREME WATERFORCE [Black],GeForce RTX 5090,32,2010,2655,246,,,,,,,,,,,,3762.26,Black
+k00118,MSI VENTUS 3X OC [Silver / Black],GeForce RTX 5090,32,2010,,325,,,,,,,,,,,,2699.99,Silver / Black
+k00119,XFX RX-79TMBABF9 [Black],Radeon RX 7900 XT,20,2000,2400,276,,,,,,,,,,,,700.26,Black
+k00120,Gigabyte AERO OC [Black],GeForce RTX 5070,12,2160,2625,324,,,,,,,,,,,,694.99,Black
+k00121,Gigabyte EAGLE OC ICE [White],GeForce RTX 5060,8,2280,,208,,,,,,,,,,,,329.99,White
+k00122,EVGA FTW3 ULTRA GAMING [Black],GeForce RTX 3080 10GB,10,1440,1800,300,,,,,,,,,,,,899.99,Black
+k00123,XFX Speedster QICK 319 BLACK [Black],Radeon RX 7700 XT,12,1700,2599,335,,,,,,,,,,,,569,Black
+k00124,Gigabyte GAMING OC [Black],GeForce RTX 4060,8,1830,,281,,,,,,,,,,,,439.99,Black
+k00125,PNY VCG508016TFXPB1 [Black],GeForce RTX 5080,16,2300,2620,329,,,,,,,,,,,,1349.99,Black
+k00126,PowerColor Red Devil OC [Black / Red],Radeon RX 9070 XT,16,2460,3060,340,,,,,,,,,,,,819.99,Black / Red
+k00127,Gigabyte GAMING [Black],Radeon RX 9060 XT,16,2220,,281,,,,,,,,,,,,349.99,Black
+k00128,MSI SHADOW 3X OC [Black],GeForce RTX 5070,12,2160,2557,303,,,,,,,,,,,,599.44,Black
+k00129,Gigabyte AORUS MASTER ICE [White / Silver],GeForce RTX 5080,16,2300,,360,,,,,,,,,,,,1629.99,White / Silver
+k00130,Palit Infinity 3 [Black],GeForce RTX 5070,12,2325,2512,292,,,,,,,,,,,,923,Black
+k00131,ASRock Phantom Gaming D OC [Black],Radeon RX 6500 XT,4,2365,2820,240,,,,,,,,,,,,159.99,Black
+k00132,MSI SUPRIM LIQUID SOC [Black / Silver],GeForce RTX 5090,32,2010,,280,,,,,,,,,,,,3229,Black / Silver
+k00133,PowerColor Reaper [Black],Radeon RX 9070,16,2070,2520,289,,,,,,,,,,,,669.99,Black
+k00134,Asus TUF GAMING OC [Black],GeForce RTX 4080 SUPER,16,2210,2640,348,,,,,,,,,,,,1798.99,Black
+k00135,Asus ROG STRIX GAMING OC [Black],GeForce RTX 4090,24,2235,2640,358,,,,,,,,,,,,3185,Black
+k00136,NVIDIA Founders Edition [Silver / Black],GeForce RTX 3080 Ti,12,1370,1670,285,,,,,,,,,,,,949.99,Silver / Black
+k00137,MSI VENTUS 2X OC [Silver / Black],GeForce RTX 5060,8,2280,2535,197,,,,,,,,,,,,319.99,Silver / Black
+k00138,Gigabyte WINDFORCE OC SFF [Black],GeForce RTX 5080,16,2300,,304,,,,,,,,,,,,1399.99,Black
+k00139,PNY OC [Black],GeForce RTX 5080,16,2300,2730,329,,,,,,,,,,,,1349.99,Black
+k00140,Gigabyte WINDFORCE OC [Black],GeForce RTX 5090,32,2010,2467,342,,,,,,,,,,,,2639.99,Black
+k00141,Sapphire PULSE [Black],Radeon RX 6700 XT,12,2321,2581,260,,,,,,,,,,,,429,Black
+k00142,NVIDIA Founders Edition [Black / Silver],GeForce RTX 4070,12,1920,2480,244,,,,,,,,,,,,899,Black / Silver
+k00143,Sapphire PULSE [Black / Red],Radeon RX 7600,8,1720,2755,240,,,,,,,,,,,,337.33,Black / Red
+k00144,MSI VENTUS 2X OC [White],GeForce RTX 5070,12,2160,2557,236,,,,,,,,,,,,629.99,White
+k00145,Sparkle TITAN OC [Blue / White],Arc B580,12,2670,2740,317,,,,,,,,,,,,319.99,Blue / White
+k00146,Zotac GAMING SOLID OC [Black / Copper],GeForce RTX 5070,12,2160,2542,304,,,,,,,,,,,,609.99,Black / Copper
+k00147,Gigabyte AERO OC [White / Silver],GeForce RTX 5060 Ti,16,2410,2647,281,,,,,,,,,,,,649,White / Silver
+k00148,Asus DUAL OC [Black],GeForce RTX 5060,8,2280,2565,228,,,,,,,,,,,,299.99,Black
+k00149,Gigabyte EAGLE OC [White / Silver],GeForce RTX 5060 Ti,16,2410,2617,215,,,,,,,,,,,,599,White / Silver
+k00150,Sparkle GUARDIAN OC [Blue / White],Arc B570,10,2500,2660,242,,,,,,,,,,,,259.99,Blue / White
+k00151,Zotac GAMING SOLID OC [Black / Copper],GeForce RTX 5090,32,2010,2422,330,,,,,,,,,,,,2599.98,Black / Copper
+k00152,Asus DUAL OC [Black],Radeon RX 7800 XT,16,1295,2520,280,,,,,,,,,,,,699,Black
+k00153,Asus PRIME [Black / White],GeForce RTX 5080,16,2300,,306,,,,,,,,,,,,1264.99,Black / White
+k00154,NVIDIA Founders Edition [Black / Silver],GeForce RTX 4080,16,2210,2510,304,,,,,,,,,,,,1849.99,Black / Silver
+k00155,Sapphire PULSE [Black / Red],Radeon RX 7800 XT,16,1295,,280,,,,,,,,,,,,762.12,Black / Red
+k00156,Sapphire NITRO+ [Black],Radeon RX 9070,16,2210,2700,331,,,,,,,,,,,,649.99,Black
+k00157,Zotac GAMING SOLID [Black / Copper],GeForce RTX 5090,32,2010,2407,330,,,,,,,,,,,,3495.23,Black / Copper
+k00158,EVGA KO ULTRA GAMING [Black],GeForce RTX 2060,6,1365,1755,202,,,,,,,,,,,,320,Black
+k00159,Gigabyte AORUS MASTER [Black],GeForce RTX 5080,16,2300,,360,,,,,,,,,,,,1629.99,Black
+k00160,XFX Mercury OC RGB [Black],Radeon RX 9070 XT,16,1870,3100,360,,,,,,,,,,,,869.98,Black
+k00161,XFX Speedster SWFT 210 Core [Black / Silver],Radeon RX 6650 XT,8,2055,2635,241,,,,,,,,,,,,331.42,Black / Silver
+k00162,PNY ARGB EPIC-X RGB OC [Black],GeForce RTX 5070 Ti,16,2295,2640,300,,,,,,,,,,,,1256.39,Black
+k00163,Zotac GAMING SOLO [Black],GeForce RTX 5060,8,2280,2497,164,,,,,,,,,,,,299.99,Black
+k00164,Asus PRIME [Black],Radeon RX 9070 XT,16,2460,2990,312,,,,,,,,,,,,612.98,Black
+k00165,Intel Limited Edition [Black],Arc A750,8,2050,,250,,,,,,,,,,,,249,Black
+k00166,MSI GAMING TRIO OC [Black],GeForce RTX 5060 Ti,16,2410,2662,300,,,,,,,,,,,,549.99,Black
+k00167,XFX Speedster SWFT 210 Core [Black],Radeon RX 7600,8,1875,2655,241,,,,,,,,,,,,289.99,Black
+k00168,Zotac GAMING AMP Extreme INFINITY [Black / Copper],GeForce RTX 5080,16,2300,2670,332,,,,,,,,,,,,1460.14,Black / Copper
+k00169,Gigabyte GAMING OC [Black / Silver],GeForce RTX 3070,8,1500,1815,286,,,,,,,,,,,,572.12,Black / Silver
+k00170,Gigabyte OC Low Profile [Black],GeForce RTX 5060,8,2280,,182,,,,,,,,,,,,339.99,Black
+k00171,MSI VENTUS 3X OC [White],GeForce RTX 5080,16,2300,2655,303,,,,,,,,,,,,1409.99,White
+k00172,PowerColor Hellhound Spectral [White],Radeon RX 9070 XT,16,2400,3010,327,,,,,,,,,,,,839.99,White
+k00173,Asus PRIME OC [Black],GeForce RTX 5060 Ti,16,2410,2647,304,,,,,,,,,,,,529.99,Black
+k00174,MSI VENTUS 2X OC [Silver / Black],GeForce RTX 5070,12,2160,2557,236,,,,,,,,,,,,629.99,Silver / Black
+k00175,PNY EPIC-X RGB OC [Black],GeForce RTX 5090,32,2010,2625,329,,,,,,,,,,,,2799.99,Black
+k00176,Gigabyte EAGLE [Black / Silver],Radeon RX 6600,8,1626,2491,282,,,,,,,,,,,,535,Black / Silver
+k00177,MSI VENTUS 2X BLACK OC [Black],GeForce RTX 4060 Ti,16,2310,2625,199,,,,,,,,,,,,479.99,Black
+k00178,Asus TUF GAMING OC [Black],GeForce GTX 1660 SUPER,6,1530,1845,206,,,,,,,,,,,,267.3,Black
+k00179,Gigabyte WINDFORCE V2 [Black],GeForce RTX 4080 SUPER,16,2210,2550,330,,,,,,,,,,,,1548.99,Black
+k00180,MSI VENTUS 2X OC [Black],GeForce RTX 4070 SUPER,12,1980,2520,242,,,,,,,,,,,,933.74,Black
+k00181,MSI SUPRIM SOC [Black / Silver],GeForce RTX 5090,32,2010,,359,,,,,,,,,,,,3199.99,Black / Silver
+k00182,ASRock Challenger OC [Black],Radeon RX 7600,8,1720,2695,269,,,,,,,,,,,,279.97,Black
+k00183,Zotac GAMING AMP Extreme INFINITY [Black],GeForce RTX 5070 Ti,16,2300,2512,332,,,,,,,,,,,,899.99,Black
+k00184,Asus TUF GAMING OC [Black],GeForce RTX 4070 Ti,12,2310,2760,305,,,,,,,,,,,,1099.99,Black
+k00185,Gigabyte WINDFORCE OC Rev 2.0 [Black],GeForce RTX 3060 12GB,12,1320,1792,198,,,,,,,,,,,,324.97,Black
+k00186,XFX Speedster SWFT 210 Core [Black],Radeon RX 7800 XT,16,1295,2430,283,,,,,,,,,,,,649,Black
+k00187,EVGA FTW3 ULTRA GAMING [Black],GeForce RTX 3070 Ti,8,1575,1860,300,,,,,,,,,,,,765,Black
+k00188,PowerColor Hellhound [Black],Radeon RX 7900 XTX,24,2300,2525,320,,,,,,,,,,,,1174.08,Black
+k00189,EVGA FTW3 ULTRA GAMING [Black],GeForce RTX 3090,24,1395,1800,300,,,,,,,,,,,,1518.99,Black
+k00190,XFX Quicksilver [White],Radeon RX 9070 XT,16,1660,2970,360,,,,,,,,,,,,799.99,White
+k00191,ASRock Challenger OC [Black],Arc B580,12,2670,2740,249,,,,,,,,,,,,269.98,Black
+k00192,Asus TUF GAMING OC [Black / Silver],GeForce RTX 5060 Ti,16,2410,2692,302,,,,,,,,,,,,599.99,Black / Silver
+k00193,MSI VANGUARD SOC [Black / Silver],GeForce RTX 5070 Ti,16,2300,2602,357,,,,,,,,,,,,859.99,Black / Silver
+k00194,Sapphire PULSE [Black / Red],Radeon RX 7600 XT,16,1720,2810,250,,,,,,,,,,,,468,Black / Red
+k00195,XFX Mercury OC RGB [White],Radeon RX 9070 XT,16,1870,3100,360,,,,,,,,,,,,839.99,White
+k00196,Asus DUAL OC [White],GeForce RTX 4060,8,1830,2535,227,,,,,,,,,,,,399.99,White
+k00197,MSI VANGUARD SOC [Black],GeForce RTX 5070,12,2160,,337,,,,,,,,,,,,649.99,Black
+k00198,Gigabyte GAMING OC [Black],GeForce RTX 5070,12,2160,2625,327,,,,,,,,,,,,619.99,Black
+k00199,Zotac Twin Edge [Black],GeForce RTX 5060 Ti,16,2410,2572,220,,,,,,,,,,,,642.11,Black
+k00200,Asus DUAL EVO OC [Black],GeForce RTX 4070,12,1920,2550,227,,,,,,,,,,,,949.97,Black
+k00201,Asus ROG STRIX GAMING OC [White],GeForce RTX 4090,24,2235,2640,358,,,,,,,,,,,,3539.99,White
+k00202,MSI INSPIRE 3X OC PLUS [Gold / Black],GeForce RTX 5070 Ti,16,2300,2497,288,,,,,,,,,,,,1010,Gold / Black
+k00203,ASRock Intel Arc A380 Challenger ITX [Black],Arc A380,6,2250,,190,,,,,,,,,,,,139.99,Black
+k00204,ONIX LUMI OC [White / Silver],Arc B580,12,2670,2740,260,,,,,,,,,,,,285.98,White / Silver
+k00205,XFX RX-79GMERCB9 [Black],Radeon RX 7900 GRE,16,1270,2395,335,,,,,,,,,,,,669.99,Black
+k00206,Asus TUF GAMING OC [Black / Silver],GeForce RTX 5090,32,2010,,348,,,,,,,,,,,,2940.55,Black / Silver
+k00207,MSI GeForce RTX 3080 VENTUS 3X 10G OC [Black],GeForce RTX 3080 10GB,10,1440,,305,,,,,,,,,,,,879.99,Black
+k00208,MSI GT 710 2GD3H LP [Black],GeForce GT 710,2,954,954,146,,,,,,,,,,,,71.62,Black
+k00209,Gigabyte GAMING OC [Black],Radeon RX 5700 XT,8,1650,1905,280,,,,,,,,,,,,595,Black
+k00210,Asus TUF GAMING OC [White / Silver],GeForce RTX 5070 Ti,16,2300,2610,329,,,,,,,,,,,,1009.99,White / Silver
+k00211,MSI GeForce RTX 2070 SUPER VENTUS GP OC [Silver / Black],GeForce RTX 2070 SUPER,8,1605,1785,258,,,,,,,,,,,,689,Silver / Black
+k00212,XFX Swift OC [White],Radeon RX 9070,16,1440,2700,325,,,,,,,,,,,,719.99,White
+k00213,MSI GTX 1050 Ti 4GT OC [Black / White],GeForce GTX 1050 Ti,4,1341,1455,215,,,,,,,,,,,,263.99,Black / White
+k00214,MSI VENTUS 3X OC [Silver / Black],GeForce RTX 5080,16,2300,2655,303,,,,,,,,,,,,1299.99,Silver / Black
+k00215,Sapphire PURE [Black],Radeon RX 9060 XT,16,2220,3290,240,,,,,,,,,,,,540.66,Black
+k00216,Gigabyte EAGLE OC ICE SFF [White / Silver],GeForce RTX 5070 Ti,16,2541,,304,,,,,,,,,,,,1149,White / Silver
+k00217,MSI GeForce RTX 3070 VENTUS 3X OC [Black / Silver],GeForce RTX 3070,8,1500,1755,305,,,,,,,,,,,,534.19,Black / Silver
+k00218,MSI GeForce GTX 1650 SUPER [Black / Silver],GeForce GTX 1650 SUPER,4,1530,1740,180,,,,,,,,,,,,419,Black / Silver
+k00219,Sapphire PURE [White],Radeon RX 9070,16,2210,2700,320,,,,,,,,,,,,896.64,White
+k00220,Asus TUF GAMING OC [Black / Silver],Radeon RX 9060 XT,16,2220,,304,,,,,,,,,,,,479.99,Black / Silver
+k00221,MSI GAMING X [Black / Silver],GeForce RTX 2060 SUPER,8,1470,1695,248,,,,,,,,,,,,575,Black / Silver
+k00222,PowerColor Hellhound OC [Black],Radeon RX 9060 XT,16,2220,3310,310,,,,,,,,,,,,399.98,Black
+k00223,Gigabyte WINDFORCE OC [Black],GeForce RTX 5050,8,2317,2587,199,,,,,,,,,,,,249.99,Black
+k00224,MSI GAMING X [Black],GeForce GTX 1660 Ti,6,1500,1875,247,,,,,,,,,,,,425,Black
+k00225,Sapphire NITRO+ [Black],Radeon RX 9060 XT,16,2220,3320,300,,,,,,,,,,,,399.99,Black
+k00226,Gigabyte AORUS MASTER [Black],GeForce RTX 5070 Ti,16,2670,,360,,,,,,,,,,,,1039.99,Black
+k00227,MSI VANGUARD SOC LAUNCH EDITION [Black / Silver],GeForce RTX 5090,32,2010,,357,,,,,,,,,,,,3062.98,Black / Silver
+k00228,Gigabyte WINDFORCE [Black],GeForce RTX 5090,32,2010,2407,342,,,,,,,,,,,,1999.99,Black
+k00229,Gigabyte GAMING OC [Black],GeForce RTX 4070 Ti SUPER,16,2340,2655,300,,,,,,,,,,,,1480,Black
+k00230,Gigabyte AERO OC [Silver],GeForce RTX 5060,8,2280,,281,,,,,,,,,,,,334.99,Silver
+k00231,Gigabyte EAGLE [Black],GeForce RTX 4060 Ti,8,2310,,272,,,,,,,,,,,,528.66,Black
+k00232,Asus DUAL OC [Black / Silver],GeForce RTX 5070,12,2160,2572,249,,,,,,,,,,,,784.35,Black / Silver
+k00233,Zotac GAMING SOLID CORE OC [Black / Copper],GeForce RTX 5080,16,2300,2640,304,,,,,,,,,,,,1682.12,Black / Copper
+k00234,Asus ROG STRIX GAMING OC [White],GeForce RTX 4080 SUPER,16,2210,2670,358,,,,,,,,,,,,1299.99,White
+k00235,PNY XLR8 Gaming VERTO EPIC-X RGB [Black],GeForce RTX 4070,12,1920,2475,305,,,,,,,,,,,,579,Black
+k00236,PNY ARGB EPIC-X RGB OC [Black],GeForce RTX 5080,16,2300,2780,329,,,,,,,,,,,,1459.24,Black
+k00237,MSI GAMING TRIO OC [White],GeForce RTX 5060,8,2280,2640,300,,,,,,,,,,,,369.99,White
+k00238,Gigabyte GAMING [Black / Orange],GeForce GTX 1080,8,1721,1860,286,,,,,,,,,,,,499,Black / Orange
+k00239,PowerColor Hellhound OC [Black],Radeon RX 7800 XT,16,1295,2520,322,,,,,,,,,,,,677.54,Black
+k00240,Asus PRIME OC [Black],Radeon RX 9070,16,2120,2610,312,,,,,,,,,,,,737.85,Black
+k00241,MSI VENTUS 2X [White],GeForce RTX 5060,8,2280,2512,197,,,,,,,,,,,,329.99,White
+k00242,MSI INSPIRE 3X OC [Gold / Black],GeForce RTX 5080,16,2300,2655,288,,,,,,,,,,,,1399.99,Gold / Black
+k00243,Palit Infinity 3 OC [Black],GeForce RTX 5060 Ti,16,2407,2662,292,,,,,,,,,,,,653.25,Black
+k00244,PNY ARGB EPIC-X RGB OC [Black],GeForce RTX 5070,12,2325,2685,300,,,,,,,,,,,,599.99,Black
+k00245,Gigabyte GAMING OC [Black],GeForce RTX 4090,24,2235,,340,,,,,,,,,,,,2915.99,Black
+k00246,MSI RTX 3060 Ventus 3X 12G OC [Black],GeForce RTX 3060 12GB,12,1320,1807,316,,,,,,,,,,,,569.99,Black
+k00247,MSI VANGUARD SOC [Black / Silver],GeForce RTX 5090,32,2010,,357,,,,,,,,,,,,2799.99,Black / Silver
+k00248,MSI VENTUS 3X OC [Silver / Black],GeForce RTX 5060 Ti,16,2410,2617,306,,,,,,,,,,,,489.99,Silver / Black
+k00249,ASRock Steel Legend OC [White / Gray],Arc B580,12,2670,2800,298,,,,,,,,,,,,279.98,White / Gray
+k00250,XFX Speedster MERC 319 CORE [Black / Silver],Radeon RX 6800 XT,16,1825,2250,340,,,,,,,,,,,,719,Black / Silver
+k00251,MSI VENTUS 3X OC [Gray / Black],GeForce RTX 5070,12,2557,,302,,,,,,,,,,,,579.99,Gray / Black
+k00252,Gigabyte EAGLE OC [Black],GeForce RTX 4060,8,1830,,272,,,,,,,,,,,,499,Black
+k00253,Asus GT1030-2G-CSM [Black / Blue],GeForce GT 1030,2,1266,1506,173,,,,,,,,,,,,106.56,Black / Blue
+k00254,PNY OC [Black],GeForce RTX 5090,32,2010,2527,329,,,,,,,,,,,,2699.99,Black
+k00255,Asus ProArt OC [Black / Gold],GeForce RTX 4080 SUPER,16,2210,2640,300,,,,,,,,,,,,1799,Black / Gold
+k00256,NVIDIA Founders Edition,GeForce RTX 2080 Ti,11,1350,1635,267,,,,,,,,,,,,879,
+k00257,Gigabyte GAMING OC [Black / Silver],GeForce RTX 3070 Ti,8,1575,1830,320,,,,,,,,,,,,795,Black / Silver
+k00258,PowerColor Fighter OC [Black],Radeon RX 6500 XT,4,2310,,191,,,,,,,,,,,,110.49,Black
+k00259,MSI GAMING OC [Black],GeForce RTX 5060,8,2280,2640,248,,,,,,,,,,,,359.99,Black
+k00260,Zotac GAMING Twin Fan [Black],GeForce GTX 1660 SUPER,6,1530,1785,173,,,,,,,,,,,,255,Black
+k00261,PNY RTX A-Series [Black / Gold],RTX A6000,48,1455,1860,267,,,,,,,,,,,,4974,Black / Gold
+k00262,MSI GAMING TRIO OC [Black],GeForce RTX 5070 Ti,16,2300,2580,338,,,,,,,,,,,,869.99,Black
+k00263,EVGA XC3 ULTRA GAMING [Black / Silver],GeForce RTX 3070,8,1500,1770,285,,,,,,,,,,,,695,Black / Silver
+k00264,Inno3D X3 [Black / Silver],GeForce RTX 5080,16,2295,2617,300,,,,,,,,,,,,1472,Black / Silver
+k00265,MSI RX 6600 XT MECH 2X 8G OC [Black / Silver],Radeon RX 6600 XT,8,1968,2602,235,,,,,,,,,,,,648,Black / Silver
+k00266,Palit GameRock [Black],GeForce RTX 5090,32,2010,,332,,,,,,,,,,,,3719.15,Black
+k00267,Gigabyte EAGLE OC SFF [Black],GeForce RTX 5070,12,2160,2586,290,,,,,,,,,,,,659.99,Black
+k00268,Gigabyte GV-R9070XTGAMING-16GD [Black],Radeon RX 9070 XT,16,2400,2970,288,,,,,,,,,,,,839.95,Black
+k00269,Gigabyte WINDFORCE OC [Black / Gray],GeForce RTX 3050 6GB,6,1040,1477,191,,,,,,,,,,,,270.89,Black / Gray
+k00270,MSI GAMING TRIO OC [Black],GeForce RTX 5060,8,2280,2640,300,,,,,,,,,,,,349.99,Black
+k00271,MSI LP OC [Black],GeForce RTX 3050 6GB,6,1040,1492,174,,,,,,,,,,,,219.98,Black
+k00272,NVIDIA Founders Edition [Silver / Black],GeForce RTX 3090 Ti,24,1560,1860,313,,,,,,,,,,,,1949.99,Silver / Black
+k00273,Asus DUAL EVO OC [White],GeForce RTX 4070,12,1920,2550,227,,,,,,,,,,,,877.7,White
+k00274,Sapphire PULSE [Black / Red],Radeon RX 7700 XT,12,1700,2544,280,,,,,,,,,,,,633.37,Black / Red
+k00275,Gigabyte WINDFORCE [Black],GeForce RTX 5060,8,2280,,199,,,,,,,,,,,,299.99,Black
+k00276,ASRock Taichi OC [White],Radeon RX 7900 XTX,24,2300,2680,345,,,,,,,,,,,,1416.06,White
+k00277,Gigabyte EAGLE OC SFF [Black],GeForce RTX 5070 Ti,16,2542,,304,,,,,,,,,,,,1019.98,Black
+k00278,MSI GeForce RTX 3060 Ventus 2X 12G OC [Black],GeForce RTX 3060 12GB,12,1320,1807,235,,,,,,,,,,,,349.75,Black
+k00279,Asus TUF GAMING OC [White],GeForce RTX 4070 Ti SUPER,16,2340,2670,305,,,,,,,,,,,,1556.77,White
+k00280,Asus DUAL EVO OC [Black],GeForce RTX 4070 SUPER,12,1980,2550,227,,,,,,,,,,,,866,Black
+k00281,Asus PRIME OC [Black],GeForce RTX 5060,8,2280,2595,268,,,,,,,,,,,,379.99,Black
+k00282,Zotac GAMING SOLID OC [White / Copper],GeForce RTX 5090,32,2010,2422,330,,,,,,,,,,,,3112.98,White / Copper
+k00283,XFX Mercury OC Magnetic Air RGB [White],Radeon RX 9070 XT,16,1870,3100,360,,,,,,,,,,,,879.99,White
+k00284,Asus TUF GAMING [Black / Silver],GeForce RTX 5080,16,2300,,348,,,,,,,,,,,,1264.99,Black / Silver
+k00285,MSI VENTUS 2X OC [White / Silver],GeForce RTX 4060,8,1830,2505,199,,,,,,,,,,,,464,White / Silver
+k00286,Palit GamingPro [Black],GeForce RTX 5080,16,2295,2617,332,,,,,,,,,,,,1558.8,Black
+k00287,ASRock Steel Legend Dark [Black / Gray],Radeon RX 9070 XT,16,2400,2970,298,,,,,,,,,,,,1615.52,Black / Gray
+k00289,MSI GeForce RTX 2060 VENTUS GP OC [Gray / Black],GeForce RTX 2060,6,1365,1710,231,,,,,,,,,,,,349.99,Gray / Black
+k00290,EVGA FTW3 ULTRA GAMING LE iCX3 [Black],GeForce RTX 3080 Ti,12,1365,1800,300,,,,,,,,,,,,1298,Black
+k00291,XFX Speedster SWFT 210 [Black],Radeon RX 7600 XT,16,1720,2755,272,,,,,,,,,,,,459,Black
+k00292,Zotac GAMING SOLID OC [Black / Copper],GeForce RTX 5080,16,2300,2625,330,,,,,,,,,,,,1470,Black / Copper
+k00293,Gigabyte GAMING OC [Black / Gray],GeForce RTX 3080 10GB,10,1440,1800,320,,,,,,,,,,,,3411.6,Black / Gray
+k00294,MSI GAMING TRIO OC [White / Silver],GeForce RTX 5080,16,2300,,338,,,,,,,,,,,,1867.62,White / Silver
+k00295,Asus DUAL [Black],Radeon RX 9060 XT,8,2220,,202,,,,,,,,,,,,339.99,Black
+k00296,Asus TUF GAMING OC [Black],GeForce RTX 5060,8,2280,2677,302,,,,,,,,,,,,409.99,Black
+k00297,ASRock Phantom Gaming OC [White],Radeon RX 7900 XT,20,2000,2450,330,,,,,,,,,,,,811.84,White
+k00298,MSI RX 580 8G [Black / Red],Radeon RX 580,8,1257,1340,243,,,,,,,,,,,,260,Black / Red
+k00299,Gigabyte EAGLE OC [Black],GeForce RTX 5060 Ti,16,2410,2617,215,,,,,,,,,,,,459.99,Black
+k00300,NVIDIA Founders Edition [Silver],GeForce RTX 2060 SUPER,8,1470,1650,229,,,,,,,,,,,,575,Silver
+k00301,Sparkle TITAN Luna OC [White],Arc B580,12,2670,2740,315,,,,,,,,,,,,393.45,White
+k00302,MSI VENTUS 3X OC [Black],GeForce RTX 4080 SUPER,16,2210,2595,322,,,,,,,,,,,,1799.99,Black
+k00303,Asus ROG STRIX-GTX1070-O8G-GAMING [Black],GeForce GTX 1070,8,1632,1860,298,,,,,,,,,,,,499,Black
+k00304,Asus PRIME OC [White / Silver],GeForce RTX 5070,12,2160,2587,304,,,,,,,,,,,,709.99,White / Silver
+k00305,MSI D4 LP OC [Black],GeForce GT 1030 DDR4,4,1151,1430,150,,,,,,,,,,,,99.97,Black
+k00306,Acer Nitro OC [Black / Silver],Arc B580,12,2740,,268,,,,,,,,,,,,319.99,Black / Silver
+k00307,XFX Speedster QICK 319 Core [White],Radeon RX 7800 XT,16,1295,2430,335,,,,,,,,,,,,1028,White
+k00308,Zotac GAMING SOLID CORE [Black / Copper],GeForce RTX 5080,16,2300,2617,304,,,,,,,,,,,,1809.99,Black / Copper
+k00309,XFX Speedster QICK 210 [Black / Silver],Radeon RX 6500 XT,4,2310,2825,232,,,,,,,,,,,,169.99,Black / Silver
+k00310,Gigabyte WINDFORCE OC [Black],GeForce RTX 3060 12GB,12,1320,1792,198,,,,,,,,,,,,429.95,Black
+k00311,Asus ROG STRIX OC [Black],GeForce RTX 4060,8,1830,2700,311,,,,,,,,,,,,447.31,Black
+k00312,EVGA XC GAMING [Black],GeForce RTX 3060 Ti,8,1410,1710,202,,,,,,,,,,,,595,Black
+k00313,EVGA SC ULTRA GAMING [Black],GeForce GTX 1660 SUPER,6,1530,1830,202,,,,,,,,,,,,279.99,Black
+k00314,Zotac GAMING AMP Extreme AIRO [Black / Silver],GeForce RTX 4090,24,2235,2580,356,,,,,,,,,,,,2590,Black / Silver
+k00315,XFX Mercury OC RGB V2 [Black],Radeon RX 9070 XT,16,1870,3100,360,,,,,,,,,,,,859.99,Black
+k00316,MSI GeForce RTX 3080 GAMING X TRIO 10G [Black],GeForce RTX 3080 10GB,10,1440,,323,,,,,,,,,,,,779,Black
+k00317,MSI GT 710 1GD3H LP [Black],GeForce GT 710,1,954,,146,,,,,,,,,,,,45.99,Black
+k00318,EVGA XC GAMING [Black],GeForce RTX 3060 12GB,12,1320,1882,202,,,,,,,,,,,,748.97,Black
+k00319,Asus TUF GAMING OC [Black],GeForce RTX 4090,24,2235,2595,348,,,,,,,,,,,,3275,Black
+k00320,Gigabyte GAMING OC [Black],GeForce RTX 5060,8,2280,,281,,,,,,,,,,,,339.99,Black
+k00321,ASRock Challenger OC [Black],Arc B570,10,2500,2600,249,,,,,,,,,,,,239.98,Black
+k00322,PowerColor Red Devil E/OC [White],Radeon RX 9070 XT,16,2460,3060,340,,,,,,,,,,,,1043.99,White
+k00323,Gigabyte AORUS XTREME WATERFORCE [Black],GeForce RTX 5080,16,2300,2805,220,,,,,,,,,,,,1939,Black
+k00324,PNY EPIC-X RGB OC [Black],GeForce RTX 5060 Ti,16,2407,2692,297,,,,,,,,,,,,499.99,Black
+k00325,MSI SUPRIM SOC [Black / Silver],GeForce RTX 5080,16,2300,,359,,,,,,,,,,,,1809,Black / Silver
+k00326,PowerColor Red Devil [Black / Red],Radeon RX 5700 XT,8,1605,1905,300,,,,,,,,,,,,539,Black / Red
+k00327,PowerColor Fighter [Black],Radeon RX 6600,8,1626,2491,200,,,,,,,,,,,,345,Black
+k00328,NVIDIA Founders Edition [Silver],GeForce RTX 2070 SUPER,8,1605,1770,267,,,,,,,,,,,,775,Silver
+k00329,Asus STRIX GAMING [Black],GeForce GTX 1080 Ti,11,1493,1632,298,,,,,,,,,,,,749,Black
+k00330,MSI RTX 3070 GAMING X TRIO [Black / Silver],GeForce RTX 3070,8,1500,1830,323,,,,,,,,,,,,699,Black / Silver
+k00331,Zotac GAMING SOLID CORE [Black / Copper],GeForce RTX 5070 Ti,16,2300,2452,304,,,,,,,,,,,,762.98,Black / Copper
+k00332,Asus DUAL [White],GeForce GTX 1060 6GB,6,1594,1809,242,,,,,,,,,,,,385,White
+k00333,Zotac GAMING AMP [Black],GeForce RTX 5060 Ti,16,2410,2632,220,,,,,,,,,,,,499.99,Black
+k00334,Sapphire PULSE [Black / Red],Radeon RX 6600,8,1626,2491,193,,,,,,,,,,,,327.12,Black / Red
+k00335,MSI VANGUARD SOC [Black / Silver],GeForce RTX 5080,16,2300,,357,,,,,,,,,,,,1459.99,Black / Silver
+k00336,MSI VENTUS 2X OC [Black / Silver],GeForce RTX 3060 Ti,8,1410,1695,232,,,,,,,,,,,,487.54,Black / Silver
+k00337,MSI GAMING X [Black],GeForce RTX 3050 6GB,6,1040,1507,205,,,,,,,,,,,,194.99,Black
+k00338,XFX Speedster SWFT 210 Core [Black],Radeon RX 6650 XT,8,2055,2635,241,,,,,,,,,,,,299.99,Black
+k00339,Acer Nitro OC [Black / Silver],Radeon RX 9070 XT,16,2400,3100,297,,,,,,,,,,,,987.91,Black / Silver
+k00340,Gigabyte GAMING OC [Black / Silver],GeForce RTX 3080 Ti,12,1365,1770,320,,,,,,,,,,,,1324.17,Black / Silver
+k00341,PNY VERTO [Black],GeForce RTX 4060 Ti,16,2310,2535,245,,,,,,,,,,,,449.99,Black
+k00342,PowerColor Hellhound OC [Black],Radeon RX 9070,16,2070,2590,327,,,,,,,,,,,,699.99,Black
+k00343,XFX Swift OC [Black],Radeon RX 9070,16,1440,2700,325,,,,,,,,,,,,712.98,Black
+k00344,Gigabyte GAMING OC [Black],GeForce RTX 4080 SUPER,16,2210,2595,342,,,,,,,,,,,,1799.99,Black
+k00345,Zotac Solid OC [White / Gold],GeForce RTX 5080,16,2300,2640,330,,,,,,,,,,,,1462.98,White / Gold
+k00346,MSI GAMING Z TRIO [Black / Silver],Radeon RX 6800 XT,16,1825,2310,324,,,,,,,,,,,,989,Black / Silver
+k00347,Asus ROG STRIX GAMING OC [Black],GeForce RTX 4080 SUPER,16,2210,2670,358,,,,,,,,,,,,1985,Black
+k00348,NVIDIA Founders Edition [Black / Silver],GeForce GTX 1060 6GB,6,1506,1709,250,,,,,,,,,,,,439,Black / Silver
+k00349,Gigabyte OC [Black / Gray],GeForce GTX 1660 Ti,6,1500,1800,226,,,,,,,,,,,,430,Black / Gray
+k00350,Acer Nitro OC [Black / Silver],Radeon RX 9070,16,2070,2700,297,,,,,,,,,,,,832.67,Black / Silver
+k00351,Asus TUF GAMING OC [Black],Radeon RX 7900 XTX,24,2300,2615,353,,,,,,,,,,,,1849.99,Black
+k00352,Sparkle ECO [Blue],Arc A310,4,1750,1000,156,,,,,,,,,,,,129.99,Blue
+k00353,Asus DUAL OC [Black],GeForce RTX 4070,12,1920,2550,267,,,,,,,,,,,,894.99,Black
+k00354,Asus ROG Astral [Black / Silver],GeForce RTX 5080,16,2300,,358,,,,,,,,,,,,1762.98,Black / Silver
+k00355,Zotac GAMING Twin Edge OC [White],GeForce RTX 4060,8,1830,2490,221,,,,,,,,,,,,439.99,White
+k00356,Asus DUAL OC [White],GeForce RTX 4060 Ti,8,2310,2595,227,,,,,,,,,,,,566.85,White
+k00357,Zotac GAMING Twin Edge OC [Black],GeForce RTX 3060 12GB,12,1320,1807,224,,,,,,,,,,,,429.9,Black
+k00358,Sparkle ELF [Blue / Black],Arc A380,6,2000,2000,153,,,,,,,,,,,,149.99,Blue / Black
+k00359,MSI VENTUS 2X OC [Black / Silver],GeForce RTX 3070,8,1500,1755,232,,,,,,,,,,,,576.1,Black / Silver
+k00360,Zotac GAMING Trinity [Black],GeForce RTX 4070 Ti SUPER,16,2340,2610,307,,,,,,,,,,,,1049.99,Black
+k00361,Zotac GAMING Twin Edge OC [Black],GeForce RTX 3070,8,1500,1755,232,,,,,,,,,,,,743.34,Black
+k00362,Zotac GAMING SOLID CORE OC [Black / Copper],GeForce RTX 5070 Ti,16,2300,2482,304,,,,,,,,,,,,1121.07,Black / Copper
+k00363,MSI GAMING X [Black],GeForce GTX 1660 SUPER,6,1530,1830,247,,,,,,,,,,,,258.44,Black
+k00364,Gigabyte OC [Black / Silver],GeForce GTX 1660 SUPER,6,1530,1830,226,,,,,,,,,,,,521.38,Black / Silver
+k00365,Gigabyte AERO OC [White / Silver],GeForce RTX 4080 SUPER,16,2210,2595,342,,,,,,,,,,,,1749.97,White / Silver
+k00366,Asus STRIX GAMING OC [Black],GeForce RTX 3090,24,1395,1890,318,,,,,,,,,,,,1599.99,Black
+k00367,PowerColor Fighter OC [Black],Radeon RX 7800 XT,16,1295,2475,290,,,,,,,,,,,,708.4,Black
+k00368,PowerColor RX 7900 XT 20G [Black],Radeon RX 7900 XT,20,2000,2400,276,,,,,,,,,,,,998.59,Black
+k00369,Asus ROG STRIX GAMING OC [Black / Silver],GeForce RTX 3070 Ti,8,1575,,318,,,,,,,,,,,,835,Black / Silver
+k00370,Asus DUAL OC [Silver / Black],GeForce GTX 1650 G5,4,1485,1755,204,,,,,,,,,,,,225,Silver / Black
+k00371,Zotac GAMING SOLID [Black / Copper],GeForce RTX 5070,12,2160,2512,304,,,,,,,,,,,,759.9,Black / Copper
+k00372,Gigabyte WINDFORCE OC [Black],GeForce RTX 4070 Ti SUPER,16,2340,2625,261,,,,,,,,,,,,1361.35,Black
+k00373,Acer Nitro OC [Black / Silver],Arc B570,10,2500,2690,288,,,,,,,,,,,,239.99,Black / Silver
+k00374,Asus DUAL EVO OC [Black],GeForce RTX 2060,6,1365,1785,242,,,,,,,,,,,,339.99,Black
+k00375,Asus TUF GAMING OC [Black],GeForce RTX 4070,12,1920,2580,301,,,,,,,,,,,,795,Black
+k00376,Zotac ZT-71115-20L [Black / Gold],GeForce GT 730,4,902,,,,,,,,,,,,,,59.99,Black / Gold
+k00377,Asus STRIX GAMING OC [Black],GeForce RTX 2080 Ti,11,1350,1665,305,,,,,,,,,,,,979,Black
+k00378,Yeston Sakura [White / Blue],GeForce RTX 4070 SUPER,12,1980,2640,330,,,,,,,,,,,,849,White / Blue
+k00379,Asus TUF GAMING OC [Black],GeForce RTX 3080 Ti,12,1365,1695,300,,,,,,,,,,,,1199,Black
+k00380,XFX Quicksilver Magnetic Air [Black],Radeon RX 9070 XT,16,1870,3100,350,,,,,,,,,,,,959,Black
+k00381,MSI SUPRIM LIQUID X [Black / Silver],GeForce RTX 4090,24,2235,,280,,,,,,,,,,,,3049,Black / Silver
+k00382,Asus PRIME OC [Black],GeForce RTX 4070 Ti SUPER,16,2340,2655,300,,,,,,,,,,,,1129,Black
+k00383,MSI VENTUS 3X OC [Black],GeForce RTX 4060 Ti,8,2310,,308,,,,,,,,,,,,527.39,Black
+k00384,Asus TUF GAMING OC [Black],GeForce RTX 3060 Ti,8,1410,1785,302,,,,,,,,,,,,699,Black
+k00385,MSI VENTUS 2X OC [Silver / Black],GeForce RTX 4070,12,1920,2520,242,,,,,,,,,,,,899,Silver / Black
+k00386,Gigabyte GV-N1030D4-2GL [Black],GeForce GT 1030 DDR4,2,1151,1417,150,,,,,,,,,,,,77.98,Black
+k00387,XFX Quicksilver OC [Black],Radeon RX 9070,16,1440,2700,355,,,,,,,,,,,,833.21,Black
+k00388,Sapphire PULSE Low Profile [Black / Red],Radeon RX 6400,4,1923,,170,,,,,,,,,,,,216.56,Black / Red
+k00389,Gigabyte EAGLE [Black],Radeon RX 6500 XT,4,2310,2815,192,,,,,,,,,,,,267.24,Black
+k00390,MSI GAMING X [Black / Red],GeForce GTX 1070,8,1506,1797,279,,,,,,,,,,,,469,Black / Red
+k00391,PowerColor Red Devil [Black],Radeon RX 6700 XT,12,2321,2622,320,,,,,,,,,,,,825,Black
+k00392,Gigabyte AERO OC [White / Silver],GeForce RTX 4070 Ti SUPER,16,2340,2655,300,,,,,,,,,,,,1443.85,White / Silver
+k00393,EVGA FTW3 ULTRA GAMING [Black],GeForce RTX 3090 Ti,24,1560,1920,300,,,,,,,,,,,,1999.99,Black
+k00394,NVIDIA Founders Edition [Black / Silver],GeForce RTX 2080,8,1515,1800,267,,,,,,,,,,,,775,Black / Silver
+k00395,Gigabyte GAMING OC [Black],GeForce RTX 5050,8,2317,2632,280,,,,,,,,,,,,269.99,Black
+k00396,XFX Mercury OC Magnetic Air RGB [Black],Radeon RX 9070 XT,16,1870,3100,360,,,,,,,,,,,,859.99,Black
+k00397,MSI VENTUS 3X OC [Black / Silver],GeForce RTX 3070 Ti,8,1575,1800,316,,,,,,,,,,,,795,Black / Silver
+k00398,Yeston Sakura [White / Blue],GeForce RTX 4060 Ti,16,2310,2595,305,,,,,,,,,,,,587.16,White / Blue
+k00399,Gigabyte GAMING OC [Black],GeForce RTX 4070 Ti,12,2310,2640,336,,,,,,,,,,,,1495,Black
+k00400,MSI RTX 5060 Ti 16G INSPIRE 2X OC [Gold / Black],GeForce RTX 5060 Ti,16,2410,2632,204,,,,,,,,,,,,539.98,Gold / Black
+k00401,Sapphire NITRO+ [Black / Silver],Radeon RX 6600 XT,8,1968,2607,240,,,,,,,,,,,,451.97,Black / Silver
+k00402,Zotac GAMING Twin Fan [Black],GeForce GTX 1660,6,1530,1785,216,,,,,,,,,,,,269,Black
+k00403,Gigabyte WINDFORCE SFF [Black],GeForce RTX 5080,16,2300,,304,,,,,,,,,,,,1399.99,Black
+k00404,XFX Speedster MERC 319 Black [Black / Silver],Radeon RX 7800 XT,16,1295,2565,326,,,,,,,,,,,,958.99,Black / Silver
+k00405,Asus TUF GAMING [Black],GeForce RTX 4080 SUPER,16,2210,2580,348,,,,,,,,,,,,1984.99,Black
+k00406,Asus ROG STRIX GAMING OC [Black / Silver],GeForce RTX 3080 Ti,12,1365,1845,318,,,,,,,,,,,,1298,Black / Silver
+k00407,Asus DUAL EVO OC [White],GeForce RTX 4070 SUPER,12,1980,2550,227,,,,,,,,,,,,629.99,White
+k00408,MSI VENTUS 3X OC [Silver / Black],GeForce RTX 4070,12,1920,,308,,,,,,,,,,,,1005.74,Silver / Black
+k00409,MSI GAMING X TRIO [Black],GeForce RTX 4070 Ti,12,2310,2760,337,,,,,,,,,,,,1245,Black
+k00410,EVGA FTW3 ULTRA GAMING [Black / Silver],GeForce RTX 3070,8,1500,1815,300,,,,,,,,,,,,695,Black / Silver
+k00411,Zotac GAMING AMP Extreme INFINITY [Black],GeForce RTX 5090,32,2010,2467,332,,,,,,,,,,,,2799.99,Black
+k00412,MSI GAMING X TRIO [Black],GeForce RTX 4090,24,2235,,337,,,,,,,,,,,,3259.95,Black
+k00413,MSI VENTUS 2X PLUS [Black / Gray],GeForce RTX 5060 Ti,16,2410,2587,227,,,,,,,,,,,,489.99,Black / Gray
+k00414,XFX Mercury OC [Black / Silver],Radeon RX 9060 XT,16,2220,3320,320,,,,,,,,,,,,399.99,Black / Silver
+k00415,Palit Dual,GeForce RTX 5060,8,2280,2497,262,,,,,,,,,,,,452.86,
+k00416,Palit GameRock [Black],GeForce RTX 5070 Ti,16,2300,2452,332,,,,,,,,,,,,1233.54,Black
+k00417,AMD 100-300000074 [Black],Radeon PRO W7900,48,1855,2495,280,,,,,,,,,,,,3640,Black
+k00418,Asus ROG STRIX [Black],GeForce GTX 1080,8,1670,1835,298,,,,,,,,,,,,498,Black
+k00419,Gigabyte AORUS MASTER [Black],GeForce RTX 3070,8,1500,1845,290,,,,,,,,,,,,757.06,Black
+k00420,Zotac Twin Edge OC [Black],GeForce RTX 4070,12,1920,2490,226,,,,,,,,,,,,829.99,Black
+k00421,PowerColor Red Devil Ultimate [Black],Radeon RX 6900 XT,16,1825,2425,320,,,,,,,,,,,,769.99,Black
+k00422,MSI VENTUS 3X OC [Silver / Black],GeForce RTX 5070,12,2160,2557,302,,,,,,,,,,,,579.99,Silver / Black
+k00423,MSI GAMING OC [Black],GeForce RTX 5060 Ti,16,2410,,247,,,,,,,,,,,,539.99,Black
+k00424,MSI GAMING X TRIO [Black],GeForce RTX 4080,16,2205,2610,337,,,,,,,,,,,,1795,Black
+k00425,Gigabyte OC Low Profile [Black],GeForce RTX 4060,8,1830,2475,182,,,,,,,,,,,,499.99,Black
+k00426,Asus ROG STRIX GAMING OC [Black],GeForce RTX 4070 Ti SUPER,16,2340,2700,336,,,,,,,,,,,,1398,Black
+k00427,Sapphire NITRO+ [Black],Radeon RX 580,8,1257,1411,260,,,,,,,,,,,,459,Black
+k00428,Zotac GAMING Trinity OC [Black / Silver],GeForce RTX 4090,24,2235,2535,356,,,,,,,,,,,,2590,Black / Silver
+k00429,Yeston Sakura [White / Blue],Radeon RX 9070 XT,16,2070,2700,342,,,,,,,,,,,,899,White / Blue
+k00430,EVGA XC3 ULTRA GAMING [Black],GeForce RTX 3080 10GB,10,1440,1755,285,,,,,,,,,,,,919,Black
+k00431,Asus TUF Gaming OG OC [Black],GeForce RTX 4090,24,2235,2595,326,,,,,,,,,,,,1819.99,Black
+k00432,Gigabyte AORUS MASTER [Black],GeForce RTX 5070,12,2160,2715,317,,,,,,,,,,,,799.99,Black
+k00433,Zotac GAMING Trinity [Black],GeForce RTX 4080 SUPER,16,2210,2550,307,,,,,,,,,,,,1750,Black
+k00434,Gigabyte EAGLE OC [Black],GeForce RTX 4060 Ti,8,2310,,272,,,,,,,,,,,,594,Black
+k00435,Gigabyte AORUS ELITE [Black],GeForce RTX 5060 Ti,16,2410,2722,329,,,,,,,,,,,,795.3,Black
+k00436,PNY VCNRTX4000ADA-PB [Black],RTX 4000 Ada Generation,20,1500,2175,241,,,,,,,,,,,,1290.73,Black
+k00437,Zotac GAMING AMP [Black],GeForce RTX 5060,8,2280,2550,220,,,,,,,,,,,,309.99,Black
+k00438,Sparkle ROC Luna OC [White],Arc A750,8,2050,2200,281,,,,,,,,,,,,301.6,White
+k00439,Asus TUF GAMING OC [Black],GeForce RTX 4070 SUPER,12,1980,2595,301,,,,,,,,,,,,1189,Black
+k00440,ASRock Steel Legend OC [White],Radeon RX 7600,8,1720,2725,303,,,,,,,,,,,,430.55,White
+k00441,EVGA SC GAMING ACX 3.0 [Black / Silver],GeForce GTX 1070,8,1594,1784,267,,,,,,,,,,,,495,Black / Silver
+k00442,MSI Radeon RX 6600 MECH 2X 8G [Black / Silver],Radeon RX 6600,8,1626,2491,235,,,,,,,,,,,,595,Black / Silver
+k00443,Asus STRIX GAMING OC [Black],GeForce RTX 2070,8,1410,1845,305,,,,,,,,,,,,685,Black
+k00444,MSI GeForce RTX 3090 GAMING X TRIO 24G [Black],GeForce RTX 3090,24,1395,,335,,,,,,,,,,,,1695.99,Black
+k00445,Asus DUAL OC [Black],Radeon RX 7700 XT,12,1700,2599,280,,,,,,,,,,,,599,Black
+k00446,Gigabyte WINDFORCE OC [Black / Gray],GeForce GTX 1660 Ti,6,1500,1845,265,,,,,,,,,,,,299.99,Black / Gray
+k00447,Asus TUF GAMING OC [Black],GeForce RTX 4080,16,2205,2625,348,,,,,,,,,,,,1889,Black
+k00448,Asus DUAL OC [Black],GeForce RTX 3070,8,1500,,267,,,,,,,,,,,,695,Black
+k00449,ASRock Challenger OC [Black],Radeon RX 7800 XT,16,1295,2475,267,,,,,,,,,,,,840.45,Black
+k00450,MSI RTX 4090 VENTUS 3X 24G OC [Silver / Black],GeForce RTX 4090,24,2235,2565,322,,,,,,,,,,,,3089,Silver / Black
+k00451,Inno3D X3 OC [White / Silver],GeForce RTX 5070 Ti,16,2295,2482,300,,,,,,,,,,,,1175.73,White / Silver
+k00452,NVIDIA Founders Edition [Silver],GeForce RTX 2080 SUPER,8,1650,1815,267,,,,,,,,,,,,859,Silver
+k00453,Zotac GAMING Trinity OC [Black],GeForce RTX 3090,24,1395,1710,318,,,,,,,,,,,,1699.99,Black
+k00454,Zotac GAMING Low Profile [Black],GeForce RTX 3050 6GB,6,1040,1470,151,,,,,,,,,,,,299.28,Black
+k00455,XFX Speedster MERC 310 [White],Radeon RX 7900 XT,20,1775,2535,344,,,,,,,,,,,,1059,White
+k00456,Zotac Solid Core OC [White / Gold],GeForce RTX 5070 Ti,16,2300,2482,304,,,,,,,,,,,,1220.25,White / Gold
+k00457,Asus DUAL OC [Black],GeForce RTX 4070 SUPER,12,1980,2550,267,,,,,,,,,,,,899.99,Black
+k00458,Asus DUAL [Black],GeForce RTX 5050,8,2317,2602,203,,,,,,,,,,,,249.99,Black
+k00459,PNY OC [Black],GeForce RTX 5060,8,2280,2535,200,,,,,,,,,,,,299.99,Black
+k00460,Asus DUAL OC [White],GeForce RTX 4070,12,1920,2550,267,,,,,,,,,,,,619.99,White
+k00461,ASRock Steel Legend OC [White / Gray],Radeon RX 9070,16,2210,2700,298,,,,,,,,,,,,898.99,White / Gray
+k00462,NVIDIA 9001G4012510000 [Black / Silver],GeForce GTX 970,4,1050,1178,267,,,,,,,,,,,,369,Black / Silver
+k00463,PNY XLR8 Gaming VERTO EPIC-X RGB OC [Black],GeForce RTX 4070 SUPER,12,1980,2505,305,,,,,,,,,,,,899,Black
+k00464,MSI VENTUS 3X OC [Black / Gray],GeForce RTX 3060 Ti LHR,8,1410,1695,316,,,,,,,,,,,,514.79,Black / Gray
+k00465,MSI GAMING X [Black / Red],GeForce GTX 1060 6GB,6,1506,1809,277,,,,,,,,,,,,445,Black / Red
+k00466,PNY VCQP600-PB [Black],Quadro P600,2,1354,1455,145,,,,,,,,,,,,64.04,Black
+k00467,Zotac Twin Edge OC [Black],GeForce RTX 3060 Ti,8,1410,1695,222,,,,,,,,,,,,668,Black
+k00468,Zotac GAMING Trinity OC [Black],GeForce RTX 3080 10GB,10,1440,1725,318,,,,,,,,,,,,1080,Black
+k00469,Asus DUAL [Black / Silver],Radeon RX 6600,8,1626,2491,243,,,,,,,,,,,,530.96,Black / Silver
+k00470,Gigabyte AERO OC [Silver / White],GeForce RTX 4090,24,2520,2535,342,,,,,,,,,,,,2990,Silver / White
+k00471,MSI GAMING X [Black / Red],GeForce GTX 1080 Ti,11,1569,1683,290,,,,,,,,,,,,699,Black / Red
+k00472,MSI GAMING X [Black / Red],GeForce GTX 1050 Ti,4,1290,1493,229,,,,,,,,,,,,350,Black / Red
+k00473,AMD RADEON PRO WX 7100 [Blue],Radeon Pro WX 7100,8,900,1080,242,,,,,,,,,,,,184.96,Blue
+k00474,MSI SUPRIM LIQUID SOC [Black / Silver],GeForce RTX 5080,16,2300,,280,,,,,,,,,,,,1699.99,Black / Silver
+k00475,PowerColor Fighter [Black],Radeon RX 7600,8,1720,2655,212,,,,,,,,,,,,325.61,Black
+k00476,PNY RTX A-Series [Black / Gold],RTX A4000,16,735,1560,241,,,,,,,,,,,,944,Black / Gold
+k00477,PowerColor Fighter [Black],Radeon RX 6700 XT,12,2321,2581,228,,,,,,,,,,,,789,Black
+k00478,MSI ARMOR OC [Black / White],Radeon RX 580,8,1257,1366,269,,,,,,,,,,,,472.57,Black / White
+k00479,XFX Swift,Radeon RX 9070 XT,16,1660,2970,325,,,,,,,,,,,,799.99,
+k00480,Gigabyte Vision OC [White / Silver],GeForce RTX 3070 Ti,8,1575,1830,320,,,,,,,,,,,,795,White / Silver
+k00481,PNY EPIC-X RGB Triple Fan Plus OC [Black],GeForce RTX 5070 Ti,16,2295,2640,328,,,,,,,,,,,,1272.91,Black
+k00482,Sparkle ROC OC [Black],Arc A770,16,2100,2300,281,,,,,,,,,,,,404.5,Black
+k00483,MSI VENTUS 2X OC [Black],GeForce RTX 3060 8GB,8,1320,1807,235,,,,,,,,,,,,359.99,Black
+k00484,Zotac GAMING Twin Edge [Black],GeForce RTX 4060 Ti,8,2310,2535,226,,,,,,,,,,,,574.39,Black
+k00485,XFX Speedster QICK 308 Black [Black],Radeon RX 7600,8,1875,2755,272,,,,,,,,,,,,376.72,Black
+k00486,Gigabyte WINDFORCE OC [Black / Red],GeForce GTX 1060 6GB,6,1582,1797,223,,,,,,,,,,,,399,Black / Red
+k00487,Asus ROG STRIX GAMING OC [Black / Red],GeForce RTX 4080,16,2205,2655,358,,,,,,,,,,,,1999.99,Black / Red
+k00488,MSI GAMING X TRIO [Black / Silver],GeForce RTX 3070 Ti,8,1575,1830,323,,,,,,,,,,,,949.99,Black / Silver
+k00489,Yeston LP [Pink],GeForce RTX 3050 6GB,6,1040,1470,160,,,,,,,,,,,,205,Pink
+k00490,Gigabyte GAMING [Black / Orange],GeForce GTX 1070,8,1594,1822,280,,,,,,,,,,,,459,Black / Orange
+k00491,EVGA FTW3 ULTRA GAMING iCX3 [Black],GeForce RTX 3060 Ti,8,1410,1800,285,,,,,,,,,,,,689,Black
+k00492,EVGA XC3 ULTRA GAMING [Black],GeForce RTX 3070 Ti,8,1575,1815,285,,,,,,,,,,,,593.02,Black
+k00493,PNY VERTO OC [Black],GeForce RTX 4080 SUPER,16,2210,2565,340,,,,,,,,,,,,1799,Black
+k00494,Asus TUF GAMING [Black],GeForce RTX 4070 Ti,12,2310,2640,305,,,,,,,,,,,,1189,Black
+k00495,Gigabyte OC [Black / Orange],GeForce GTX 1050,2,1379,1518,191,,,,,,,,,,,,198,Black / Orange
+k00496,PowerColor Red Devil OC [Black],Radeon RX 6800 XT,16,1825,2340,320,,,,,,,,,,,,864.91,Black
+k00497,Asus DUAL OC [Black],GeForce RTX 5050,8,2317,2677,203,,,,,,,,,,,,249.99,Black
+k00498,MSI GAMING X TRIO [Black / Silver],GeForce RTX 3080 Ti,12,1365,1770,324,,,,,,,,,,,,980.99,Black / Silver
+k00499,PNY VCQRTX8000-PB [Black / White],Quadro RTX 8000,48,1395,1770,267,,,,,,,,,,,,3296.96,Black / White
+k00500,EVGA FTW GAMING ACX 3.0 [Black / Silver],GeForce GTX 1080,8,1721,1860,267,,,,,,,,,,,,598,Black / Silver
+k00501,Gigabyte EAGLE OC ICE [White],GeForce RTX 4060,8,1830,2505,272,,,,,,,,,,,,599.8,White
+k00502,Sapphire NITRO+ [Black],Radeon RX 7700 XT,12,1700,,320,,,,,,,,,,,,678.68,Black
+k00503,Asus ROG STRIX GAMING OC [Black],GeForce RTX 4070 Ti,12,2310,2790,336,,,,,,,,,,,,1298,Black
+k00504,Yeston Sakura [White / Blue],Radeon RX 7700 XT,12,2171,2599,340,,,,,,,,,,,,519,White / Blue
+k00505,MSI VENTUS 3X OC [Black / Silver],GeForce RTX 3080 Ti,12,1365,1695,305,,,,,,,,,,,,1345,Black / Silver
+k00506,Sapphire PULSE [Black / Red],Radeon RX 6600 XT,8,1968,2593,240,,,,,,,,,,,,471.92,Black / Red
+k00507,MSI GAMING X [Black],GeForce RTX 4060 Ti,8,2310,,247,,,,,,,,,,,,518.3,Black
+k00508,PNY RTX A-Series [Black],RTX A2000 12GB,12,562,1200,167,,,,,,,,,,,,596.96,Black
+k00509,Asus ROG STRIX GAMING OC V2 [Black / Silver],GeForce RTX 3060 12GB,12,1320,1912,300,,,,,,,,,,,,699.99,Black / Silver
+k00510,Asus ProArt OC [Black / Gold],GeForce RTX 4060 Ti,16,2310,2685,300,,,,,,,,,,,,1198,Black / Gold
+k00511,Inno3D Twin X2 [Black / Silver],GeForce RTX 5070,12,2325,2512,250,,,,,,,,,,,,778.55,Black / Silver
+k00512,Gigabyte GAMING OC [Black / Silver],Radeon RX 6800 XT,16,1825,2285,286,,,,,,,,,,,,995,Black / Silver
+k00513,ASRock Phantom Gaming [Black],Radeon RX 6500 XT,8,2420,2825,240,,,,,,,,,,,,244.26,Black
+k00514,AMD ‎100-438373 [Black / Silver],Radeon RX 6900 XT,16,1825,2250,267,,,,,,,,,,,,1099.99,Black / Silver
+k00515,Gigabyte AORUS MASTER [Black],GeForce RTX 3070 Ti,8,1575,1875,324,,,,,,,,,,,,868,Black
+k00516,PNY VERTO OC [Black],GeForce RTX 4060 Ti,8,2310,2550,245,,,,,,,,,,,,389.99,Black
+k00517,Asus TUF GAMING OC [Black],GeForce RTX 3090,24,1395,,300,,,,,,,,,,,,1599.99,Black
+k00518,Asus TUF GAMING OC [Black],Radeon RX 7900 XT,20,2000,,353,,,,,,,,,,,,799.99,Black
+k00519,Gigabyte OC Low Profile [Black],GeForce RTX 3050 6GB,6,1040,1477,181,,,,,,,,,,,,265.99,Black
+k00520,NVIDIA TITAN RTX [Gold / Black],TITAN RTX,24,1350,1770,267,,,,,,,,,,,,1269,Gold / Black
+k00521,EVGA SC GAMING ACX 3.0 Black Edition [Black],GeForce GTX 1070 Ti,8,1607,1683,267,,,,,,,,,,,,525,Black
+k00522,PowerColor Red Dragon [Black],Radeon RX 5700 XT,8,1650,1905,240,,,,,,,,,,,,529,Black
+k00523,EVGA SC ULTRA GAMING [Silver / Black],GeForce GTX 1660,6,1530,1830,202,,,,,,,,,,,,235.04,Silver / Black
+k00524,Zotac GAMING Twin Edge OC [Black],GeForce RTX 4070 SUPER,12,1980,2490,234,,,,,,,,,,,,1094,Black
+k00525,Asus TUF GAMING OC [White],GeForce RTX 4070 Ti,12,2310,2760,305,,,,,,,,,,,,1295,White
+k00526,Asus Phoenix GeForce RTX 3060 V2 [Black],GeForce RTX 3060 12GB,12,1320,1807,177,,,,,,,,,,,,299.99,Black
+k00527,PowerColor Red Dragon OC [Black],Radeon RX 6800 XT,16,1825,2310,310,,,,,,,,,,,,995,Black
+k00528,PowerColor Hellhound [Black],Radeon RX 7900 XT,20,2000,2500,320,,,,,,,,,,,,998.99,Black
+k00529,Asus TUF GAMING OC [Black / Silver],Radeon RX 9070,16,2170,2670,330,,,,,,,,,,,,1056.64,Black / Silver
+k00530,ASRock Phantom Gaming OC [Black],Radeon RX 7900 XT,20,2000,2450,330,,,,,,,,,,,,1129.99,Black
+k00531,Asus TUF GAMING OC [Black],GeForce RTX 4060 Ti,8,2310,2655,300,,,,,,,,,,,,705.56,Black
+k00532,Sapphire PULSE ITX PURE [White],Radeon RX 6500 XT,4,2310,2825,152,,,,,,,,,,,,220.71,White
+k00533,Asus PRIME OC [Black],GeForce RTX 4070 SUPER,12,1980,2550,269,,,,,,,,,,,,899.97,Black
+k00534,EVGA SSC ACX 2.0+ [Black / Silver],GeForce GTX 960,4,1279,1342,257,,,,,,,,,,,,399,Black / Silver
+k00535,Palit GameRock OC [Black],GeForce RTX 5090,32,2010,,332,,,,,,,,,,,,3637.59,Black
+k00536,Palit Dual OC [Black],GeForce RTX 3060 12GB,12,1320,,245,,,,,,,,,,,,378.95,Black
+k00537,PNY VERTO [Black],GeForce RTX 4090,24,2235,2520,337,,,,,,,,,,,,3295,Black
+k00538,XFX Speedster SWFT 105 [Black],Radeon RX 6400,4,1923,,155,,,,,,,,,,,,149.99,Black
+k00539,Gigabyte GAMING OC [Black],GeForce RTX 4070 SUPER,12,1980,2565,300,,,,,,,,,,,,1060.9,Black
+k00540,Asus ROG STRIX GAMING OC [Black / Gray],Radeon RX 6600 XT,8,1968,2607,243,,,,,,,,,,,,449.99,Black / Gray
+k00541,Zotac GAMING Trinity OC [Black],GeForce RTX 3070 Ti,8,1575,1800,318,,,,,,,,,,,,770,Black
+k00542,NVIDIA Founders Edition [Silver / Black],GeForce RTX 2070,8,1410,1710,229,,,,,,,,,,,,720,Silver / Black
+k00543,MSI VENTUS XS OC [Silver / Black],GeForce RTX 2080 SUPER,8,1650,1830,257,,,,,,,,,,,,785,Silver / Black
+k00544,Gigabyte OC Rev 2.0 [Black / Gray],GeForce RTX 2060,6,1365,1755,226,,,,,,,,,,,,309,Black / Gray
+k00545,MSI GAMING X [Black / Red],GeForce GTX 1080,8,1607,1847,279,,,,,,,,,,,,598,Black / Red
+k00546,Asus GT730-SL-2GD5-BRK [Blue / Black],GeForce GT 730,2,902,,165,,,,,,,,,,,,79.99,Blue / Black
+k00547,Asus ROG STRIX GAMING OC [Black],GeForce RTX 3070,8,1500,1905,318,,,,,,,,,,,,725,Black
+k00548,EVGA FTW3 ULTRA GAMING [Black],GeForce RTX 3080 12GB LHR,12,1260,1800,300,,,,,,,,,,,,1189,Black
+k00549,Asus LP BRK OC [Black],GeForce RTX 4060,8,1830,2520,188,,,,,,,,,,,,449,Black
+k00550,PNY VCNRTX2000ADA-PB,RTX 2000 Ada Generation,16,1620,2130,168,,,,,,,,,,,,705.93,
+k00551,Asus ROG STRIX WHITE OC [White / Black],GeForce RTX 3090,24,1395,1890,318,,,,,,,,,,,,1999.99,White / Black
+k00552,MSI MECH OC [Black],Radeon RX 5700 XT,8,1670,1925,232,,,,,,,,,,,,635,Black
+k00553,AMD 100-506115 [Blue / Black],Radeon Pro WX 3200,4,1250,1290,168,,,,,,,,,,,,132.69,Blue / Black
+k00554,Sparkle ORC OC [Blue / Black],Arc A580,8,1700,2000,222,,,,,,,,,,,,225.93,Blue / Black
+k00555,Asus TUF GAMING [Black],GeForce RTX 4070 Ti SUPER,16,2340,2640,305,,,,,,,,,,,,1168.51,Black
+k00556,ASRock Steel Legend OC [White],Radeon RX 7700 XT,12,1700,2599,304,,,,,,,,,,,,809.81,White
+k00557,Palit GamingPro [Black],GeForce RTX 5070,12,2325,2512,332,,,,,,,,,,,,861.59,Black
+k00558,Sapphire PULSE [Black / Red],Radeon RX 6800 XT,16,1825,,313,,,,,,,,,,,,989,Black / Red
+k00559,AMD 100-506001 [Blue],Radeon Pro WX 2100,2,925,1219,145,,,,,,,,,,,,74.98,Blue
+k00560,EVGA FTW3 ULTRA GAMING [Clear / Black],GeForce RTX 2080 Ti,11,1350,1755,302,,,,,,,,,,,,998,Clear / Black
+k00561,Zotac GAMING Trinity OC [Black / Silver],GeForce RTX 3080 Ti,12,1365,1695,318,,,,,,,,,,,,1299.99,Black / Silver
+k00562,XFX Mercury OC Magnetic Air RGB V2 [Black],Radeon RX 9070 XT,16,1870,3100,360,,,,,,,,,,,,919.99,Black
+k00563,MSI GAMING X SLIM [Black],GeForce RTX 4090,24,2235,2610,322,,,,,,,,,,,,3189,Black
+k00564,MSI GAMING X [Black],GeForce RTX 2070 SUPER,8,1605,1800,297,,,,,,,,,,,,738,Black
+k00565,XFX Quicksilver Magnetic Air [White],Radeon RX 7800 XT,16,1295,2430,337,,,,,,,,,,,,920,White
+k00566,Asus TUF GAMING OC V2 [Black],GeForce RTX 3080 10GB LHR,10,1440,1815,300,,,,,,,,,,,,1049,Black
+k00567,MSI GAMING Z TRIO [Black],GeForce RTX 3080 10GB LHR,10,1440,1830,323,,,,,,,,,,,,949.95,Black
+k00568,PNY VCG509032TFXPB1 [Black],GeForce RTX 5090,32,2010,2407,329,,,,,,,,,,,,3862.99,Black
+k00569,XFX RS XXX [Black / Red],Radeon RX 570,4,1168,1284,243,,,,,,,,,,,,299,Black / Red
+k00570,Asus TUF GAMING [Black / Silver],GeForce RTX 3070 Ti,8,1575,1800,300,,,,,,,,,,,,799,Black / Silver
+k00571,Inno3D Twin X2 OC [Black / Silver],GeForce RTX 5060,8,2280,2527,250,,,,,,,,,,,,429.55,Black / Silver
+k00572,Asus DUAL OC [Black],GeForce RTX 4060 Ti,8,2310,2595,227,,,,,,,,,,,,559.99,Black
+k00573,Zotac GAMING AMP Holo [Silver / Black],GeForce RTX 3070,8,1500,1785,291,,,,,,,,,,,,698,Silver / Black
+k00574,MSI GAMING X TRIO [Black / Silver],GeForce RTX 3060 Ti,8,1410,1830,323,,,,,,,,,,,,539,Black / Silver
+k00575,EVGA XC ULTRA GAMING [Black / Clear],GeForce RTX 2080,8,1515,1815,270,,,,,,,,,,,,735,Black / Clear
+k00576,Gigabyte EAGLE OC [Black],GeForce RTX 4070 SUPER,12,1980,2535,261,,,,,,,,,,,,947.76,Black
+k00577,EVGA Superclocked ACX 2.0 [Black],GeForce GTX 980,4,1266,1367,267,,,,,,,,,,,,389,Black
+k00578,MSI VENTUS XS OC,GeForce GTX 1660 Ti,6,1500,1830,204,,,,,,,,,,,,425,
+k00579,EVGA SC GAMING ACX 2.0 [Black],GeForce GTX 1050 Ti,4,1354,1468,145,,,,,,,,,,,,259.01,Black
+k00580,PNY VCG16606SSFPPB [Black],GeForce GTX 1660 SUPER,6,1530,1785,168,,,,,,,,,,,,259,Black
+k00581,PowerColor Red Devil Limited Edition OC [Black],Radeon RX 9070 XT,16,2460,3060,340,,,,,,,,,,,,1050,Black
+k00582,Sparkle ORC OC [Blue / Black],Arc A750,8,2050,2200,222,,,,,,,,,,,,280.95,Blue / Black
+k00583,MSI GeForce RTX 3090 TI GAMING X TRIO 24G [Black],GeForce RTX 3090 Ti,24,1560,1920,325,,,,,,,,,,,,1989,Black
+k00584,PNY VCG507012TFXPB1 [Black],GeForce RTX 5070,12,2325,2512,300,,,,,,,,,,,,795.78,Black
+k00585,PNY VCQRTX4000-PB [Silver / Black],Quadro RTX 4000,8,1005,1545,267,,,,,,,,,,,,349.96,Silver / Black
+k00586,Gigabyte AERO OC [White],GeForce RTX 4080,16,2205,2535,342,,,,,,,,,,,,2140,White
+k00587,Gigabyte GAMING OC [Black / Silver],Radeon RX 6700 XT,12,2321,,281,,,,,,,,,,,,795,Black / Silver
+k00588,Asus DUAL EVO OC [Black],GeForce GTX 1660 SUPER,6,1530,1860,242,,,,,,,,,,,,329.99,Black
+k00589,XFX RX-560D2SFG5 [Black / Red],Radeon RX 560 - 896,2,1196,,211,,,,,,,,,,,,109.99,Black / Red
+k00590,Inno3D Twin X2 OC [Black / Silver],GeForce RTX 5070,12,2325,2542,250,,,,,,,,,,,,784.09,Black / Silver
+k00591,Asus STRIX GAMING OC,GeForce RTX 2080,8,1515,1890,298,,,,,,,,,,,,795,
+k00592,Asus TUF-RX6800XT-O16G-GAMING [Black],Radeon RX 6800 XT,16,1825,2340,320,,,,,,,,,,,,998,Black
+k00593,EVGA XC ULTRA GAMING [Transparent],GeForce RTX 2070 SUPER,8,1605,1800,270,,,,,,,,,,,,749,Transparent
+k00594,Gigabyte EAGLE OC [Black],GeForce RTX 5060,8,2280,,208,,,,,,,,,,,,329.99,Black
+k00595,MSI VANGUARD SOC LAUNCH EDITION [Black / Silver],GeForce RTX 5080,16,2300,,357,,,,,,,,,,,,1992,Black / Silver
+k00596,MSI GAMING X TRIO [Black],GeForce RTX 2070 SUPER,8,1605,1800,328,,,,,,,,,,,,738,Black
+k00597,Asus ROG STRIX GAMING [Black],GeForce RTX 4090,24,2235,2550,358,,,,,,,,,,,,3600,Black
+k00598,Inno3D Twin X2 [Black],GeForce RTX 3060 12GB,12,1320,1777,240,,,,,,,,,,,,437.13,Black
+k00599,Zotac GAMING Twin Edge OC White Edition [White],GeForce RTX 3070 LHR,8,1500,1755,232,,,,,,,,,,,,659,White
+k00600,XFX RX-570P8DFD6 [Black / Red],Radeon RX 570,8,1168,1286,243,,,,,,,,,,,,399,Black / Red
+k00601,ASRock Challenger ITX [Black / Silver],Radeon RX 6400,4,1923,,162,,,,,,,,,,,,191.05,Black / Silver
+k00602,ASRock Challenger SE OC [Black],Arc A750,8,2200,,267,,,,,,,,,,,,340.84,Black
+k00603,PowerColor RX7700XT 12G-P [Black],Radeon RX 7700 XT,12,1700,2544,260,,,,,,,,,,,,551.18,Black
+k00604,Gigabyte AORUS ELITE [Black],GeForce RTX 5060,8,2280,,329,,,,,,,,,,,,553.55,Black
+k00605,Asus TUF GAMING [Black],GeForce RTX 4070,12,1920,2505,301,,,,,,,,,,,,649.99,Black
+k00606,MSI GAMING [Black / Red],GeForce GTX 1070 Ti,8,1607,1683,279,,,,,,,,,,,,529,Black / Red
+k00607,MSI GAMING X TRIO [Black],GeForce RTX 2080 Ti,11,1350,1755,327,,,,,,,,,,,,985,Black
+k00608,Zotac GAMING Twin Edge OC [White],GeForce RTX 4060 Ti,8,2310,2565,226,,,,,,,,,,,,569.99,White
+k00609,Gigabyte AERO OC [White / Silver],GeForce RTX 4070,12,1920,2565,300,,,,,,,,,,,,1349,White / Silver
+k00610,Asus DUAL OC [Black],GeForce RTX 3060 12GB,12,1320,,200,,,,,,,,,,,,369.99,Black
+k00611,Gigabyte Vision OC [Silver / White],GeForce RTX 3060 Ti,8,1665,1755,281,,,,,,,,,,,,745,Silver / White
+k00612,ASRock Phantom Gaming OC [Black],Arc A770,16,2100,,305,,,,,,,,,,,,458.2,Black
+k00613,MSI VENTUS 2X OC [Black],GeForce RTX 3070 LHR,8,1500,1755,232,,,,,,,,,,,,521.04,Black
+k00614,MSI SUPRIM X [Silver / Black],GeForce RTX 4080 SUPER,16,2210,2655,336,,,,,,,,,,,,1995,Silver / Black
+k00615,Asus GT1030-2G-BRK [Black / Blue],GeForce GT 1030,2,1266,1506,169,,,,,,,,,,,,112.01,Black / Blue
+k00616,PNY XLR8 Gaming VERTO EPIC-X RGB [Black],GeForce RTX 4060,8,1830,2460,260,,,,,,,,,,,,582.21,Black
+k00617,Gigabyte GAMING OC [Black],Radeon RX 7900 XT,20,2000,2535,331,,,,,,,,,,,,1456.34,Black
+k00618,XFX Speedster QICK 308 Black [Black],Radeon RX 6600 XT,8,2188,2607,274,,,,,,,,,,,,629.99,Black
+k00619,Asus TUF GAMING OC V2 [Black],GeForce RTX 3060 12GB,12,1320,1882,301,,,,,,,,,,,,456.61,Black
+k00620,Gigabyte OC [Black / Gray],Radeon RX 5500 XT,4,1647,1845,225,,,,,,,,,,,,299,Black / Gray
+k00621,Zotac GAMING SOLID OC [Black / Copper],GeForce RTX 5070 Ti,16,2300,2482,330,,,,,,,,,,,,1099,Black / Copper
+k00622,MSI VENTUS 2X OC [White / Silver],GeForce RTX 4070 Ti SUPER,16,2340,2655,242,,,,,,,,,,,,1379,White / Silver
+k00623,MSI GeForce RTX 3080 RTX 3080 SUPRIM X 10G [Black / Silver],GeForce RTX 3080 10GB,10,1440,1920,336,,,,,,,,,,,,1145,Black / Silver
+k00624,Sparkle TITAN OC [Blue / Black],Arc A770,16,2100,2300,306,,,,,,,,,,,,428.12,Blue / Black
+k00625,Zotac GAMING SOLO [Black / Copper],GeForce RTX 5050,8,2317,2572,164,,,,,,,,,,,,249.99,Black / Copper
+k00626,Asus ROG STRIX WHITE OC [White],GeForce RTX 3080 10GB,10,1440,1935,318,,,,,,,,,,,,1219.99,White
+k00627,Zotac GAMING Trinity OC [Black],GeForce RTX 4070 Ti,12,2310,2625,307,,,,,,,,,,,,1212.73,Black
+k00628,Zotac MINI [Black],GeForce RTX 2070 SUPER,8,1605,1770,210,,,,,,,,,,,,698,Black
+k00629,MSI GT OC [Black / White],GeForce GTX 1060 3GB,3,1544,1759,243,,,,,,,,,,,,239,Black / White
+k00630,PNY XLR8 Gaming VERTO EPIC-X RGB OC [Black],GeForce RTX 4080 SUPER,16,2210,2595,332,,,,,,,,,,,,1898,Black
+k00631,Asus STRIX GAMING Advanced [Black],GeForce RTX 2070 SUPER,8,1635,1830,300,,,,,,,,,,,,735,Black
+k00632,EVGA XC3 BLACK GAMING [Black],GeForce RTX 3080 10GB LHR,10,1440,1710,285,,,,,,,,,,,,789,Black
+k00633,Asus DUAL OC [Black],GeForce RTX 4060,8,1830,2535,227,,,,,,,,,,,,429.99,Black
+k00634,MSI GAMING X [Black / Silver],Radeon RX 6600 XT,8,1968,2607,277,,,,,,,,,,,,603.3,Black / Silver
+k00635,Asus Phoenix OC [Black / White],GeForce GTX 1660 SUPER,6,1530,1830,174,,,,,,,,,,,,289,Black / White
+k00636,MSI VANGUARD SOC LAUNCH EDITION [Black / Silver],GeForce RTX 5070 Ti,16,2300,2602,357,,,,,,,,,,,,1059.99,Black / Silver
+k00637,Asus ROG STRIX [Black],GeForce GTX 1070 Ti,8,1607,1759,298,,,,,,,,,,,,549,Black
+k00638,PNY VCQP1000-PB [Black],Quadro P1000,4,1354,1455,145,,,,,,,,,,,,107,Black
+k00639,MSI VENTUS 3X OC [Silver / Black],GeForce RTX 5060,8,2280,2550,303,,,,,,,,,,,,329.99,Silver / Black
+k00640,Asus ROG STRIX GAMING OC [Black / Silver],GeForce RTX 3080 12GB LHR,12,1260,1890,318,,,,,,,,,,,,999.99,Black / Silver
+k00641,Sapphire PULSE [Black / Red],Radeon RX 6800,16,1700,,303,,,,,,,,,,,,979,Black / Red
+k00642,MSI GeForce RTX 3090 VENTUS 3X 24G OC [Black],GeForce RTX 3090,24,1395,,305,,,,,,,,,,,,1599.99,Black
+k00643,MSI VENTUS 3X OC [Silver / Black],GeForce RTX 4070 Ti,12,2310,2655,308,,,,,,,,,,,,1249,Silver / Black
+k00644,EVGA ACX 2.0 [Black / Blue],GeForce GTX 970,4,1050,1178,241,,,,,,,,,,,,359,Black / Blue
+k00645,Gigabyte OC Low Profile [Black],GeForce RTX 5050,8,2317,2587,182,,,,,,,,,,,,376.93,Black
+k00646,Asus ROG STRIX GAMING OC V2 [Black / Silver],GeForce RTX 3060 Ti LHR,8,1410,1890,318,,,,,,,,,,,,485.17,Black / Silver
+k00647,Asus DUAL OC [Black],GeForce RTX 3050 8GB,8,1550,1852,200,,,,,,,,,,,,379.99,Black
+k00648,MSI GAMING X [Black / Red],Radeon RX 580,8,1257,1393,276,,,,,,,,,,,,489,Black / Red
+k00649,PNY VCNRTX4000ADALP-PB [Black],RTX 4000 SFF Ada Generation,20,1290,1565,168,,,,,,,,,,,,1299,Black
+k00650,EVGA FTW GAMING ACX 3.0 [Black / Gray],GeForce GTX 1070,8,1607,1797,267,,,,,,,,,,,,489,Black / Gray
+k00651,Asus TUF GAMING OC [Black],Radeon RX 6700 XT,12,2321,,322,,,,,,,,,,,,868.88,Black
+k00652,MSI EXPERT [Copper / Black],GeForce RTX 4080 SUPER,16,2210,2625,312,,,,,,,,,,,,1989,Copper / Black
+k00653,MSI VENTUS 2X E OC [Silver / Black],GeForce RTX 4070,12,1920,2520,245,,,,,,,,,,,,1398.88,Silver / Black
+k00654,Palit StormX [Black],GeForce RTX 3050 6GB,6,1040,1470,162,,,,,,,,,,,,256,Black
+k00655,EVGA SSC GAMING [Black],GeForce GTX 1060 6GB,6,1607,1835,267,,,,,,,,,,,,383,Black
+k00656,MSI SHADOW 3X [Black],GeForce RTX 5070 Ti,16,2300,2467,303,,,,,,,,,,,,1089,Black
+k00657,PNY VCQP620-PB [Black],Quadro P620,2,1266,1354,145,,,,,,,,,,,,91.07,Black
+k00658,Asus TUF GAMING OC V2 [Black],GeForce RTX 3060 Ti LHR,8,1410,1785,301,,,,,,,,,,,,698.97,Black
+k00659,MSI GAMING Z [Black / Gray],GeForce RTX 2060,6,1365,1830,247,,,,,,,,,,,,916.69,Black / Gray
+k00660,Asus ROG STRIX GAMING OC [Black],GeForce RTX 4070 SUPER,12,1980,2670,339,,,,,,,,,,,,1229.99,Black
+k00661,Asus DUAL OC [Black / Silver],Radeon RX 6750 XT,12,2150,2618,295,,,,,,,,,,,,970,Black / Silver
+k00662,MSI RTX 3090 SUPRIM X 24G [Silver],GeForce RTX 3090,24,1395,1875,336,,,,,,,,,,,,1658,Silver
+k00663,MSI Radeon RX 6900 XT GAMING X TRIO 16G [Silver / Black],Radeon RX 6900 XT,16,1825,2340,324,,,,,,,,,,,,1135.01,Silver / Black
+k00664,XFX GTS [Black / Red],Radeon RX 580,8,1405,1425,270,,,,,,,,,,,,294.3,Black / Red
+k00665,PowerColor ITX [Black],Radeon RX 6500 XT,4,2310,,165,,,,,,,,,,,,149.8,Black
+k00666,Sapphire NITRO+ [Black / Silver],Radeon RX 6800 XT,16,1825,,310,,,,,,,,,,,,898,Black / Silver
+k00667,Asus STRIX-GTX960-DC2OC-2GD5 [Black],GeForce GTX 960,2,1228,1291,215,,,,,,,,,,,,249,Black
+k00668,Gigabyte GAMING OC [Black / Silver],Radeon RX 6600 XT,8,1968,2593,282,,,,,,,,,,,,589,Black / Silver
+k00669,XFX RX-97TMAQKW9 [White],Radeon RX 9070 XT,16,2400,2970,360,,,,,,,,,,,,1221.15,White
+k00670,Asus ProArt OC [Black / Gold],GeForce RTX 4060,8,1830,2580,300,,,,,,,,,,,,720,Black / Gold
+k00671,MSI GAMING X TRIO [Silver / Black],Radeon RX 6950 XT,16,1890,2454,325,,,,,,,,,,,,1249,Silver / Black
+k00672,Asus TUF Gaming EVO OC [Black / Gray],GeForce GTX 1660 Ti,6,1500,1845,206,,,,,,,,,,,,420,Black / Gray
+k00673,Zotac GAMING Twin Edge OC [Black],GeForce RTX 5060,8,2280,2527,220,,,,,,,,,,,,309.99,Black
+k00674,Gigabyte GAMING OC [Black / Gray],GeForce RTX 3090,24,1395,1755,320,,,,,,,,,,,,1569.99,Black / Gray
+k00675,Asus DUAL OC [Black / White],Radeon RX 6600 XT,8,1968,2607,243,,,,,,,,,,,,549,Black / White
+k00676,Zotac GAMING SOLO [Black],GeForce RTX 3050 6GB,6,1040,1470,151,,,,,,,,,,,,278.53,Black
+k00677,Zotac GAMING AMP Holo [Black / Silver],GeForce RTX 3070 Ti,8,1575,1830,317,,,,,,,,,,,,585.99,Black / Silver
+k00678,MSI GAMING X TRIO [Silver / Black],Radeon RX 6750 XT,12,2150,2623,327,,,,,,,,,,,,913.46,Silver / Black
+k00679,MSI Radeon RX 6800 XT Gaming X Trio 16G [Silver / Black],Radeon RX 6800 XT,16,1850,2285,324,,,,,,,,,,,,1170.49,Silver / Black
+k00680,Asus DUAL [White],GeForce GTX 1060 3GB,3,1594,1809,242,,,,,,,,,,,,345,White
+k00681,MSI GeForce RTX 2080 TI VENTUS 11G OC [Silver / Black],GeForce RTX 2080 Ti,11,1350,1635,268,,,,,,,,,,,,998,Silver / Black
+k00682,EVGA FTW3 ULTRA GAMING LHR [Black],GeForce RTX 3080 10GB LHR,10,1440,1800,300,,,,,,,,,,,,799.99,Black
+k00683,AMD 100-505999 [Blue],Radeon Pro WX 3100,4,925,1219,168,,,,,,,,,,,,139.96,Blue
+k00684,Gigabyte GAMING OC Rev 2.0 [Black / Gray],GeForce RTX 3080 10GB LHR,10,1440,1800,320,,,,,,,,,,,,849.99,Black / Gray
+k00685,EVGA Black [Black / Clear],GeForce RTX 2080 Ti,11,1350,1545,270,,,,,,,,,,,,998,Black / Clear
+k00686,PNY VCQRTX5000-PB [Silver / Black],Quadro RTX 5000,16,1620,1815,267,,,,,,,,,,,,749.96,Silver / Black
+k00687,MSI MSI RTX 2070 Ventus 8G Video Card [Silver / Black],GeForce RTX 2070,8,1410,1620,226,,,,,,,,,,,,659,Silver / Black
+k00688,PNY ARGB EPIC-X RGB OC [Black],GeForce RTX 5060,8,2280,2580,280,,,,,,,,,,,,339.99,Black
+k00689,EVGA SC GAMING [Black],GeForce RTX 2060,6,1365,1710,190,,,,,,,,,,,,589,Black
+k00690,PNY VCQP400-PB [Black],Quadro P400,2,1070,1170,145,,,,,,,,,,,,89.99,Black
+k00691,MSI SUPRIM X [Black / Silver],GeForce RTX 3070 Ti,8,1575,1875,335,,,,,,,,,,,,1667.49,Black / Silver
+k00692,PowerColor Red Devil [Black],Radeon RX 6600 XT,8,1968,2607,251,,,,,,,,,,,,599,Black
+k00693,Gainward Phantom [Black],GeForce RTX 5090,32,2010,,332,,,,,,,,,,,,3324.37,Black
+k00694,MSI RTX 4090 GAMING SLIM 24G [Black],GeForce RTX 4090,24,2235,2535,322,,,,,,,,,,,,3070,Black
+k00695,MSI Ventus XS OCV1 [Black / Silver],GeForce GTX 1650 G6,4,1410,1620,179,,,,,,,,,,,,245,Black / Silver
+k00696,PNY VCNRTX2000ADAS-LLP [Black],RTX 2000E Ada Generation,16,,,168,,,,,,,,,,,,749.99,Black
+k00697,Gigabyte GAMING OC Rev 2.0 [Black],GeForce RTX 3070 LHR,8,1500,1815,286,,,,,,,,,,,,699,Black
+k00698,Asus STRIX GAMING OC [Black],GeForce RTX 2060,6,1365,1860,300,,,,,,,,,,,,599,Black
+k00699,Gigabyte GAMING [Black / Orange],Radeon RX 570,4,1168,1255,232,,,,,,,,,,,,289.99,Black / Orange
+k00700,PNY XLR8 Gaming VERTO EPIC-X RGB OC [Black],GeForce RTX 4070 Ti SUPER,16,2340,2655,333,,,,,,,,,,,,1249.97,Black
+k00701,PNY XLR8 Gaming REVEL EPIC-X RGB [Black],GeForce RTX 3060 12GB,12,1320,,170,,,,,,,,,,,,625,Black
+k00702,MSI VENTUS 2X OC [White],GeForce RTX 4070 SUPER,12,1980,2520,242,,,,,,,,,,,,1089,White
+k00703,MSI ARMOR OC [Black / White],GeForce GTX 1660 Ti,6,1500,1860,243,,,,,,,,,,,,592.33,Black / White
+k00704,Sapphire PULSE BE [Black / Gray],Radeon RX 5700 XT,8,1605,1925,254,,,,,,,,,,,,599,Black / Gray
+k00705,PowerColor Red Devil OC [Black / Red],Radeon RX 9070,16,2170,2700,340,,,,,,,,,,,,779.99,Black / Red
+k00706,EVGA XC3 ULTRA GAMING [Black / Red],GeForce RTX 3090,24,1395,1725,285,,,,,,,,,,,,1598,Black / Red
+k00707,Zotac AMP [Black / Silver],GeForce GTX 1060 6GB,6,1556,1771,210,,,,,,,,,,,,395,Black / Silver
+k00708,Zotac GAMING [Black],GeForce GTX 1660 Ti,6,1500,1770,173,,,,,,,,,,,,378.88,Black
+k00709,PNY VCQM2000-PB [Black],Quadro M2000,4,872,1180,168,,,,,,,,,,,,94.11,Black
+k00710,AMD RADEON PRO WX 4100 [Blue],Radeon Pro WX 4100,4,925,975,168,,,,,,,,,,,,159,Blue
+k00711,Asus TUF Gaming OG OC [Black],GeForce RTX 4070 Ti SUPER,16,2340,2670,326,,,,,,,,,,,,1189,Black
+k00712,Asus GT730-4H-SL-2GD5 [Blue],GeForce GT 730,2,902,927,148,,,,,,,,,,,,111.09,Blue
+k00713,EVGA SC GAMING [Black],GeForce GTX 1060 3GB,3,1607,1835,173,,,,,,,,,,,,268.68,Black
+k00714,MSI GAMING TRIO [Black],GeForce RTX 4090,24,2235,,337,,,,,,,,,,,,3089,Black
+k00715,Inno3D Twin X2 [Gray / Black],GeForce RTX 3050 6GB,6,1040,1470,222,,,,,,,,,,,,256.77,Gray / Black
+k00716,MSI ARMOR [Black / Silver],GeForce RTX 2070,8,1410,1740,309,,,,,,,,,,,,659,Black / Silver
+k00717,Gigabyte GAMING OC [Silver / Black],Radeon RX 6800,16,1815,2155,286,,,,,,,,,,,,799,Silver / Black
+k00718,MSI GAMING X TRIO [Black],GeForce RTX 3060 12GB,12,1320,1852,323,,,,,,,,,,,,656.98,Black
+k00719,PNY RTX A-Series [Black],RTX A5000,24,1170,1695,267,,,,,,,,,,,,1865.62,Black
+k00720,Gigabyte AERO OC [White / Silver],GeForce RTX 4070 Ti,12,2310,2640,336,,,,,,,,,,,,1395,White / Silver
+k00721,Yeston Sakura [White / Blue],GeForce RTX 5070,12,2325,2572,342,,,,,,,,,,,,749,White / Blue
+k00722,PNY VCNRTX4500ADA-PB [Black / Gold],RTX 4500 Ada Generation,24,2070,2580,245,,,,,,,,,,,,2329.98,Black / Gold
+k00723,Asus Turbo [Black / White],GeForce GTX 1080 Ti,11,1480,1582,267,,,,,,,,,,,,545,Black / White
+k00724,XFX Speedster MERC 319 Black [Black],Radeon RX 6700 XT,12,2321,2622,323,,,,,,,,,,,,1014,Black
+k00725,Gigabyte EAGLE [Black / Silver],Radeon RX 6600 XT,8,1968,2589,282,,,,,,,,,,,,589,Black / Silver
+k00726,Asus STRIX GAMING OC [Black],Radeon RX 5600 XT,6,1247,1770,304,,,,,,,,,,,,498,Black
+k00727,Gainward Phantom GS [Black],GeForce RTX 4080,16,2205,2640,329,,,,,,,,,,,,4569.8,Black
+k00728,EVGA XC GAMING [Black],GeForce RTX 2060,12,1365,1680,268,,,,,,,,,,,,419.99,Black
+k00729,MSI GAMING X SLIM [Black / Gray],GeForce RTX 4070,12,1920,2625,307,,,,,,,,,,,,999.99,Black / Gray
+k00730,Asus ProArt OC [Black / Gold],GeForce RTX 4070 SUPER,12,1980,2565,300,,,,,,,,,,,,1295,Black / Gold
+k00731,MSI GTX 1070 TI TITANIUM 8G [Black / Silver],GeForce GTX 1070 Ti,8,1607,1683,279,,,,,,,,,,,,499,Black / Silver
+k00732,Asus ROG STRIX GAMING OC [White],GeForce RTX 4080,16,2205,2655,358,,,,,,,,,,,,1599.99,White
+k00733,Gigabyte EAGLE OC [Black],GeForce RTX 3070 Ti,8,1575,1800,283,,,,,,,,,,,,795,Black
+k00734,Acer Predator BiFrost OC [Black / Silver],Radeon RX 9070,16,2070,2700,297,,,,,,,,,,,,899.95,Black / Silver
+k00735,Gigabyte WINDFORCE V2 [Black],GeForce RTX 4090,24,2235,2520,331,,,,,,,,,,,,2990,Black
+k00736,MSI INSPIRE 2X OC [Gold / Black],GeForce RTX 5060,8,2280,2550,204,,,,,,,,,,,,329.99,Gold / Black
+k00737,MSI MECH 2X [Black / Silver],Radeon RX 6700 XT,12,2321,,247,,,,,,,,,,,,738,Black / Silver
+k00738,VisionTek 901491 [Black],Radeon HD 6570,1,480,,150,,,,,,,,,,,,62.99,Black
+k00739,AMD RADEON PRO WX 5100 [Blue],Radeon Pro WX 5100,8,926,1206,173,,,,,,,,,,,,182.6,Blue
+k00740,MSI SHADOW 2X OC [Black],GeForce RTX 5050,8,2317,2617,197,,,,,,,,,,,,249.99,Black
+k00741,Asus DUAL [Black],GeForce RTX 4070,12,1920,2505,267,,,,,,,,,,,,1048,Black
+k00742,Palit KalmX [Silver / Black],GeForce RTX 3050 6GB,6,1040,1470,166,,,,,,,,,,,,269.67,Silver / Black
+k00743,MSI DUKE OC [Black],GeForce GTX 1080 Ti,11,1531,1645,320,,,,,,,,,,,,495,Black
+k00744,Zotac MINI [Black / Silver],GeForce GTX 1070,8,1518,1708,210,,,,,,,,,,,,459,Black / Silver
+k00745,PNY VCQP2000-PB [Black],Quadro P2000,5,1370,1470,201,,,,,,,,,,,,190,Black
+k00746,MSI SUPRIM X [Black / Silver],GeForce RTX 3080 Ti,12,1365,1845,336,,,,,,,,,,,,1325,Black / Silver
+k00747,EVGA XC3 BLACK GAMING [Black / Silver],GeForce RTX 3070,8,1500,1725,285,,,,,,,,,,,,699.99,Black / Silver
+k00748,Zotac GAMING AMP Holo [Black / Silver],GeForce RTX 3080 Ti,12,1365,1710,318,,,,,,,,,,,,1007.48,Black / Silver
+k00749,EVGA XC3 ULTRA GAMING iCX3 [Black],GeForce RTX 3070 LHR,8,1500,1770,285,,,,,,,,,,,,619,Black
+k00750,Asus ROG STRIX BTF GAMING OC [Black],GeForce RTX 4090,24,2235,2640,358,,,,,,,,,,,,3499.99,Black
+k00751,Asus DUAL V2 [Black],Radeon RX 6600,8,1626,2491,243,,,,,,,,,,,,435,Black
+k00752,AMD 100-506095 [Blue / White],Radeon Pro W5500,8,1354,1900,241,,,,,,,,,,,,182.99,Blue / White
+k00753,MSI GAMING X SLIM [White],GeForce RTX 4060 Ti,16,2310,2685,307,,,,,,,,,,,,999.99,White
+k00754,Gigabyte AERO OC V2 [White / Silver],GeForce RTX 4070 Ti,12,2310,2640,300,,,,,,,,,,,,1345,White / Silver
+k00755,Gigabyte GAMING OC [Black],GeForce RTX 4070,12,1920,2565,300,,,,,,,,,,,,1140,Black
+k00756,EVGA SC GAMING ACX 3.0 [Black / Silver],GeForce GTX 1080,8,1708,1847,267,,,,,,,,,,,,614.05,Black / Silver
+k00757,Asus TUF Gaming BTF OC [White],GeForce RTX 4070 Ti,16,2310,2670,305,,,,,,,,,,,,1589.88,White
+k00758,MSI GAMING X [Black],GeForce GTX 1650 G5,4,1485,1860,245,,,,,,,,,,,,345,Black
+k00759,MSI VENTUS 3X PLUS OC [Black / Gray],GeForce RTX 3080 12GB LHR,12,1260,1740,305,,,,,,,,,,,,1189,Black / Gray
+k00760,Gigabyte WINDFORCE OC [Black / Orange],GeForce GTX 1070,8,1556,1771,280,,,,,,,,,,,,430,Black / Orange
+k00761,MSI ARMOR OC [Black / White],GeForce GTX 1080,8,1657,1797,279,,,,,,,,,,,,598,Black / White
+k00762,Asus TUF GAMING [Black],GeForce RTX 4080,16,2205,2535,348,,,,,,,,,,,,1889,Black
+k00763,Asus ProArt OC [Black / Gold],GeForce RTX 4080,16,2205,2625,300,,,,,,,,,,,,1958,Black / Gold
+k00764,MSI DUKE [Black],GeForce GTX 1070 Ti,8,1607,1683,312,,,,,,,,,,,,399,Black
+k00765,Asus GTXTITANX-12GD5 [Black / Silver],GeForce GTX Titan X,12,1075,1000,267,,,,,,,,,,,,799,Black / Silver
+k00766,Palit StormX [Black],GeForce GTX 1050 Ti,4,1290,1392,166,,,,,,,,,,,,368.71,Black
+k00767,EVGA SC ULTRA GAMING [Black],GeForce GTX 1650 SUPER,4,1530,1755,202,,,,,,,,,,,,317.33,Black
+k00768,Zotac GAMING Twin Edge OC [Black / Silver],GeForce RTX 3050 8GB,8,1550,1807,224,,,,,,,,,,,,339.99,Black / Silver
+k00769,Gigabyte GAMING OC PRO Rev 3.0 [Black],GeForce RTX 3060 Ti LHR,8,1410,1770,281,,,,,,,,,,,,598.76,Black
+k00770,NVIDIA 9001G4012500000 [Black / Silver],GeForce GTX 980,4,1126,1216,267,,,,,,,,,,,,389,Black / Silver
+k00771,PNY VCQP4000-PB [Black / Green],Quadro P4000,8,1227,1480,242,,,,,,,,,,,,300.61,Black / Green
+k00772,Zotac ZT-P10300A-10L [Black],GeForce GT 1030,2,1227,1468,173,,,,,,,,,,,,124.19,Black
+k00773,NVIDIA 900-5G172-2580-000 [Black],RTX A1000,8,727,1462,163,,,,,,,,,,,,499.83,Black
+k00774,Gigabyte GAMING OC 3X [Black],GeForce RTX 2070 SUPER,8,1605,1815,286,,,,,,,,,,,,795,Black
+k00775,Asus ROG STRIX GAMING OC [Black / Silver],Radeon RX 6700 XT,12,2321,,322,,,,,,,,,,,,795,Black / Silver
+k00776,PNY VCNRTX5000ADA-PB [Black],RTX 5000 Ada Generation,32,1620,2130,267,,,,,,,,,,,,4100.93,Black
+k00777,Gigabyte AORUS XTREME [Black],GeForce RTX 3090,24,1395,1860,319,,,,,,,,,,,,1598,Black
+k00778,MSI GAMING X [Black / Silver],GeForce GTX 1650 SUPER,4,1530,1755,248,,,,,,,,,,,,379,Black / Silver
+k00779,MSI GeForce GTX 1650 SUPER [Black / White],GeForce GTX 1650 SUPER,4,1530,1740,175,,,,,,,,,,,,505.8,Black / White
+k00780,Zotac GAMING AMP [Black],GeForce RTX 4080 SUPER,16,2210,2610,308,,,,,,,,,,,,1769.99,Black
+k00781,ASRock Challenger D OC [Black / Yellow],Radeon RX 5500 XT,8,1685,1845,241,,,,,,,,,,,,411.32,Black / Yellow
+k00782,HP C2J92AA [Black / Green],Quadro K600,1,876,,160,,,,,,,,,,,,65.18,Black / Green
+k00783,MSI GeForce RTX 3070 Ventus 3X 8G OC LHR [Black],GeForce RTX 3070 LHR,8,1500,1755,305,,,,,,,,,,,,735,Black
+k00784,Asus ROG STRIX GAMING OC [Black / Gray],Radeon RX 6650 XT,8,2055,2694,281,,,,,,,,,,,,459.99,Black / Gray
+k00785,PNY UPRISING [Black],GeForce RTX 3070,8,1500,1725,265,,,,,,,,,,,,718.94,Black
+k00786,MSI N730-2GD3V3 [White],GeForce GT 730,2,700,,145,,,,,,,,,,,,107.52,White
+k00787,Asus TUF GAMING OC [Black / Silver],GeForce RTX 3080 12GB LHR,12,1260,1815,300,,,,,,,,,,,,1145,Black / Silver
+k00788,Asus TUF GAMING OC P [Black],GeForce GTX 1650 G6,4,1410,1785,206,,,,,,,,,,,,255.99,Black
+k00789,AMD 100-300000078 [Black],Radeon PRO W7500,8,1500,1700,216,,,,,,,,,,,,429,Black
+k00790,Asus Turbo [Black],GeForce RTX 2080 Ti,11,1350,,269,,,,,,,,,,,,869,Black
+k00791,Gigabyte TURBO [Black],GeForce RTX 3090,24,1395,1695,267,,,,,,,,,,,,1550,Black
+k00792,MSI VENTUS 2X OCV1 [Black / Gray],GeForce RTX 3060 Ti LHR,8,1410,1695,235,,,,,,,,,,,,487.54,Black / Gray
+k00793,MSI GAMING Z TRIO [Black / Gray],GeForce RTX 3080 12GB LHR,12,1260,1815,323,,,,,,,,,,,,1189,Black / Gray
+k00794,EVGA SSC DT [Black / Silver],GeForce GTX 1060 6GB,6,1506,1708,267,,,,,,,,,,,,319.99,Black / Silver
+k00795,Gigabyte GV-N107TGAMING-8GD [Black / Orange],GeForce GTX 1070 Ti,8,1607,1721,280,,,,,,,,,,,,399,Black / Orange
+k00796,Gigabyte EAGLE OC [Black],GeForce RTX 4070,12,1920,2505,261,,,,,,,,,,,,1150,Black
+k00797,Gainward Ghost [Black],GeForce RTX 5060 Ti,8,2410,2572,262,,,,,,,,,,,,864.46,Black
+k00798,Gigabyte GAMING OC [Black],GeForce RTX 2080,8,1515,,286,,,,,,,,,,,,759,Black
+k00799,MSI GeForce RTX 3070 VENTUS 3X [Black / Silver],GeForce RTX 3070,8,1500,1725,305,,,,,,,,,,,,534.19,Black / Silver
+k00800,Asus Turbo [Black],GeForce GTX 1060 6GB,6,1506,1708,267,,,,,,,,,,,,379.99,Black
+k00801,ASRock Phantom Gaming D OC [Black / Silver],Radeon RX 6900 XT,16,1925,2340,330,,,,,,,,,,,,1085,Black / Silver
+k00802,EVGA FTW DT GAMING [Black / Gray],GeForce GTX 1080,8,1607,1733,267,,,,,,,,,,,,485,Black / Gray
+k00803,Asus ROG STRIX GAMING OC V2 [Black],GeForce RTX 3080 10GB LHR,10,1440,1935,318,,,,,,,,,,,,1099,Black
+k00804,MSI ARMOR OC [Black / White],GeForce GTX 1660,6,1530,1845,243,,,,,,,,,,,,231.32,Black / White
+k00805,Gigabyte AORUS MASTER [Black],GeForce RTX 3080 Ti,12,1365,1770,320,,,,,,,,,,,,1549,Black
+k00806,Zotac GAMING AMP Extreme INFINITY ULTRA [Black],GeForce RTX 5080,16,2300,2730,332,,,,,,,,,,,,1800.26,Black
+k00807,XFX Speedster MERC 308 Black [Silver / Black],Radeon RX 6650 XT,8,2055,2694,274,,,,,,,,,,,,595.35,Silver / Black
+k00808,Palit Infinity 3,GeForce RTX 5060,8,2280,2497,292,,,,,,,,,,,,479.78,
+k00809,MSI GAMING Z TRIO V1 [Black / Silver],Radeon RX 6800,16,1700,2155,324,,,,,,,,,,,,629.99,Black / Silver
+k00810,MSI GAMING X TRIO [White],GeForce RTX 4080,16,2205,2610,337,,,,,,,,,,,,1995,White
+k00811,PowerColor Red Dragon [Black],Radeon RX 550 - 512,4,1100,1071,181,,,,,,,,,,,,164.9,Black
+k00812,MSI GAMING [Black / Red],Radeon R9 390,8,1000,1060,277,,,,,,,,,,,,389,Black / Red
+k00813,Gigabyte GAMING OC [Black / Silver],Radeon RX 6900 XT,16,1825,2285,286,,,,,,,,,,,,1962,Black / Silver
+k00814,AMD 100-505724 [Black / Red],FirePro W7100,8,824,,279,,,,,,,,,,,,189.96,Black / Red
+k00815,MSI GAMING Z TRIO [Black / Silver],GeForce RTX 3070 LHR,8,1500,1845,323,,,,,,,,,,,,948.99,Black / Silver
+k00816,Palit GameRock OC [Black],GeForce RTX 5070 Ti,16,2300,2512,332,,,,,,,,,,,,1279.58,Black
+k00817,Asus KO Gaming OC [Black / Silver],GeForce RTX 3070,8,1500,1845,275,,,,,,,,,,,,735,Black / Silver
+k00818,Gigabyte AI TOP [Black],GeForce RTX 4070 Ti SUPER,16,2340,2610,260,,,,,,,,,,,,1349,Black
+k00819,Palit GamingPro OC [Black],GeForce RTX 5070,12,2325,2572,332,,,,,,,,,,,,898.19,Black
+k00820,Gigabyte GV-N1030SL-2GL [White],GeForce GT 1030,2,1252,1506,175,,,,,,,,,,,,183,White
+k00821,Asus TURBO-GTX1070-8G [Black / Silver],GeForce GTX 1070,8,1506,1683,267,,,,,,,,,,,,479,Black / Silver
+k00822,EVGA XC BLACK GAMING,GeForce GTX 1660 Ti,6,1500,1770,190,,,,,,,,,,,,435,
+k00823,EVGA XC GAMING [Clear / Black],GeForce RTX 2070,8,1410,1710,269,,,,,,,,,,,,675,Clear / Black
+k00824,Asus Turbo [Black / Silver],GeForce GTX 1080,8,1607,1733,267,,,,,,,,,,,,495,Black / Silver
+k00825,AMD 100-300000075 [Black],Radeon PRO W7800,32,1855,2499,280,,,,,,,,,,,,2382.14,Black
+k00826,Zotac GAMING AMP AIRO Spider-Man: Across the Spider-Verse [Black],GeForce RTX 4070 Ti,12,2310,2670,308,,,,,,,,,,,,999.99,Black
+k00827,MSI GAMING X [Black / Silver],Radeon RX 6700 XT,12,2321,,279,,,,,,,,,,,,756,Black / Silver
+k00828,Asus STRIX LC GAMING OC [Silver / Black],GeForce RTX 3090 Ti,24,1560,1980,293,,,,,,,,,,,,1499.99,Silver / Black
+k00829,AMD 100-506061 [Blue / Gold],Vega Frontier Edition,16,1440,1600,267,,,,,,,,,,,,1149,Blue / Gold
+k00830,Gigabyte GAMING OC PRO [Black / Silver],Radeon RX 6600 XT,8,1968,2607,282,,,,,,,,,,,,560,Black / Silver
+k00831,Sparkle ROC OC [Black],Arc A750,8,2050,2200,281,,,,,,,,,,,,229.72,Black
+k00832,Zotac GAMING Trinity OC [Black],GeForce RTX 4080,16,2205,2520,356,,,,,,,,,,,,1839.99,Black
+k00833,PNY VCQK4200-PB [Black / Silver],Quadro K4200,4,771,,241,,,,,,,,,,,,169,Black / Silver
+k00834,PNY VCQRTX6000-PB [Black / Silver],Quadro RTX 6000,24,1440,1770,267,,,,,,,,,,,,1845,Black / Silver
+k00835,Asus PRIME OC [Black],GeForce RTX 5050,8,2317,2707,268,,,,,,,,,,,,289.99,Black
+k00836,PNY T-Series [Black / Gray],T400 4GB,4,420,1425,156,,,,,,,,,,,,179,Black / Gray
+k00837,EVGA 01G-P3-1302-LR [Black / Green],GeForce 8400 GS,1,520,,158,,,,,,,,,,,,74.91,Black / Green
+k00838,EVGA FTW3 ULTRA GAMING [Black],GeForce RTX 3060 Ti LHR,8,1410,1800,285,,,,,,,,,,,,486.84,Black
+k00839,Asus DUAL [Black],GeForce RTX 4070 SUPER,12,1980,2505,267,,,,,,,,,,,,1295,Black
+k00840,Zotac GAMING Twin Edge [Black],GeForce RTX 5050,8,2317,2572,220,,,,,,,,,,,,380.69,Black
+k00841,EVGA Founders Edition [Black / Silver],GeForce GTX 1080 Ti,11,1480,1582,267,,,,,,,,,,,,695,Black / Silver
+k00842,PNY Dual Fan [Black],GeForce RTX 5060 Ti,16,2407,2572,245,,,,,,,,,,,,479.99,Black
+k00843,MSI MECH 2X V1 [Black / Silver],Radeon RX 6750 XT,12,2150,2600,249,,,,,,,,,,,,849,Black / Silver
+k00844,EVGA KO GAMING [Gray / Black],GeForce RTX 2060,6,1365,1680,202,,,,,,,,,,,,475,Gray / Black
+k00845,PowerColor Red Devil OC [Black],Radeon RX 6900 XT,16,2015,2340,332,,,,,,,,,,,,729.99,Black
+k00846,Asus ROG STRIX GAMING [Black],GeForce RTX 4080,16,2205,2535,358,,,,,,,,,,,,1499.99,Black
+k00847,Asus ROG STRIX [Black],Radeon RX 580,8,1257,1380,298,,,,,,,,,,,,509.99,Black
+k00848,Gainward Phantom GS [Black],GeForce RTX 5090,32,2010,,332,,,,,,,,,,,,3692.59,Black
+k00849,MSI VENTUS 2X OC [Silver / Black],GeForce RTX 4070 Ti,12,2310,2655,242,,,,,,,,,,,,1199.99,Silver / Black
+k00850,Gigabyte WINDFORCE OC [Black / Silver],GeForce RTX 3060 Ti LHR,8,1665,1680,198,,,,,,,,,,,,611.32,Black / Silver
+k00851,Asus ROG STRIX GAMING [Black],GeForce RTX 4070 Ti,12,2310,2640,336,,,,,,,,,,,,1298,Black
+k00852,EVGA GAMING [Black / Silver],GeForce GTX 1080 Ti,11,1480,1582,267,,,,,,,,,,,,589.99,Black / Silver
+k00853,Sapphire PULSE [Black / Red],Radeon RX VEGA 56,8,1208,1512,282,,,,,,,,,,,,399,Black / Red
+k00854,MSI SUPRIM X [Black / Silver],GeForce RTX 4070 Ti,12,2310,2790,338,,,,,,,,,,,,1298,Black / Silver
+k00855,Asus TUF GAMING OC [Black],Radeon RX 6800,16,1700,2190,310,,,,,,,,,,,,1289,Black
+k00856,Asus DUAL EVO [Black],GeForce RTX 2060 12GB,12,1470,1680,242,,,,,,,,,,,,685,Black
+k00857,MSI VANGUARD SOC LAUNCH EDITION [Black],GeForce RTX 5070,12,2160,,337,,,,,,,,,,,,904.97,Black
+k00858,Zotac AMP Extreme Core Holo [Black],GeForce RTX 3090 Ti,24,1560,1890,356,,,,,,,,,,,,1849,Black
+k00859,Asus TUF GAMING [Black],GeForce RTX 3080 Ti,12,1365,1695,300,,,,,,,,,,,,1249.99,Black
+k00860,Asus Phoenix [Black],GeForce RTX 3050 8GB,8,1550,1807,177,,,,,,,,,,,,299.99,Black
+k00861,Sapphire NITRO+ SE [Black / White],Radeon RX 6900 XT,16,1825,2365,310,,,,,,,,,,,,1199,Black / White
+k00862,EVGA XC ULTRA GAMING [Black / Clear],GeForce RTX 2080 Ti,11,1350,1650,270,,,,,,,,,,,,998,Black / Clear
+k00863,MSI AERO [Black / Green],GeForce GTX 1080 Ti,11,1506,1620,269,,,,,,,,,,,,599,Black / Green
+k00864,Asus DUAL OC [Black],GeForce RTX 3060 8GB,8,1320,1867,200,,,,,,,,,,,,439,Black
+k00865,PNY VERTO [Black],GeForce RTX 4080,16,2205,2505,332,,,,,,,,,,,,1899,Black
+k00866,Gigabyte AORUS MASTER [Black],Radeon RX 6800,16,1700,2190,324,,,,,,,,,,,,769.99,Black
+k00867,Gigabyte GV-N105TD5-4GD [Black / Orange],GeForce GTX 1050 Ti,4,1290,1430,172,,,,,,,,,,,,431,Black / Orange
+k00868,EVGA FTW3 ULTRA GAMING [Transparent],GeForce RTX 2070 SUPER,8,1605,1815,302,,,,,,,,,,,,1029,Transparent
+k00869,Asus DUAL OC [Black / Silver],GeForce RTX 3060 Ti,8,1410,1740,269,,,,,,,,,,,,840,Black / Silver
+k00870,Zotac GAMING AMP [Black],GeForce RTX 2080 Ti,11,1350,1665,308,,,,,,,,,,,,1000,Black
+k00871,Asus DirectCU II [Black / Red],GeForce GTX 760,2,1006,,218,,,,,,,,,,,,269,Black / Red
+k00872,MSI VENTUS 2X OC [White / Silver],GeForce RTX 4070,12,1920,2520,242,,,,,,,,,,,,1289,White / Silver
+k00873,Zotac GAMING OC [Black / Silver],GeForce GTX 1650 G5,4,1485,1695,151,,,,,,,,,,,,325,Black / Silver
+k00874,Gigabyte AORUS [Black],Radeon RX 5700 XT,8,1770,2010,290,,,,,,,,,,,,649,Black
+k00875,AMD 100-300000006,Radeon PRO W7700,16,1900,2600,241,,,,,,,,,,,,968.98,
+k00876,Asus TUF GAMING OC [Black],GeForce GTX 1650 G6,4,1410,1680,204,,,,,,,,,,,,335,Black
+k00877,MSI GAMING X TRIO [White / Silver],GeForce RTX 4070 Ti,12,2310,2760,337,,,,,,,,,,,,1498,White / Silver
+k00878,EVGA FTW3 ULTRA GAMING iCX3 [Black],GeForce RTX 3070 LHR,8,1500,1815,300,,,,,,,,,,,,624,Black
+k00879,ASRock Phantom Gaming D [Black],Radeon RX 570,4,1168,1244,236,,,,,,,,,,,,429.9,Black
+k00880,MSI GT 1030 2GHD4 LP OC [Black],GeForce GT 1030 DDR4,2,1189,1430,150,,,,,,,,,,,,169.99,Black
+k00881,PowerColor Hellhound [Black / White],Radeon RX 6600,8,1626,2491,220,,,,,,,,,,,,495,Black / White
+k00882,PNY XLR8 Gaming VERTO EPIC-X RGB OC [Black],GeForce RTX 4070 Ti,12,2310,2670,332,,,,,,,,,,,,1249,Black
+k00883,Inno3D X3 OC [Black / Silver],GeForce RTX 5070,12,2325,2542,300,,,,,,,,,,,,782.41,Black / Silver
+k00884,AMD 100-506189 [Blue],Radeon PRO W6400,4,2331,2331,168,,,,,,,,,,,,215.59,Blue
+k00885,XFX THICC II [Black],Radeon RX 5700 XT,8,1605,1905,293,,,,,,,,,,,,635,Black
+k00886,PNY XLR8 Gaming EPIC-X RGB [Black],GeForce RTX 3090,24,1395,1695,294,,,,,,,,,,,,1699,Black
+k00887,ASRock Phantom Gaming OC [Black],Radeon RX 7600,8,1720,2755,305,,,,,,,,,,,,322.02,Black
+k00888,Gigabyte WINDFORCE [Black / Orange],GeForce GTX 1070 Ti,8,1632,1721,280,,,,,,,,,,,,499,Black / Orange
+k00889,AMD 100-506208 [Blue],Radeon PRO W6600,8,2331,2580,241,,,,,,,,,,,,310.99,Blue
+k00890,Gigabyte GV-N108TGAMINGOC BLACK-11GD [Black],GeForce GTX 1080 Ti,11,1544,1657,280,,,,,,,,,,,,495,Black
+k00891,Gigabyte EAGLE OC [Black],GeForce RTX 3080 10GB,10,1440,1755,320,,,,,,,,,,,,999.99,Black
+k00892,XFX Black Edition [Black / White],Radeon RX 580,8,1405,1425,279,,,,,,,,,,,,272.38,Black / White
+k00893,MSI VENTUS 3X [Black],GeForce RTX 4080,16,2205,2520,322,,,,,,,,,,,,1889.99,Black
+k00894,MSI Radeon RX 6900 XT GAMING Z TRIO 16G [Silver / Black],Radeon RX 6900 XT,16,1825,2425,324,,,,,,,,,,,,799.99,Silver / Black
+k00895,Asus ROG STRIX GAMING [Black],GeForce RTX 4080 SUPER,16,2210,2580,358,,,,,,,,,,,,2499.98,Black
+k00896,Asus ROG STRIX GAMING OC [Black / Gray],Radeon RX 6750 XT,12,2150,2623,322,,,,,,,,,,,,679.99,Black / Gray
+k00897,Asus STRIX-R9390-DC3OC-8GD5-GAMING [Black / Red],Radeon R9 390,8,1050,,300,,,,,,,,,,,,299,Black / Red
+k00898,EVGA 02G-P4-6338-KR [Gray],GeForce GT 1030,2,1290,1544,168,,,,,,,,,,,,129.99,Gray
+k00899,EVGA XC ULTRA GAMING [Black],GeForce GTX 1660 Ti,6,1500,1860,268,,,,,,,,,,,,549,Black
+k00900,Sapphire NITRO+ [Black / Silver],Radeon RX 6800,16,1700,,310,,,,,,,,,,,,969,Black / Silver
+k00901,PNY Blower [Black],GeForce RTX 2080 Ti,11,1350,1545,267,,,,,,,,,,,,979,Black
+k00902,VisionTek 900356 [Black / Red],Radeon HD 5450,2,,,,,,,,,,,,,,,65.12,Black / Red
+k00903,Asus ROG STRIX [Black],Radeon RX 480,8,1120,1286,298,,,,,,,,,,,,379,Black
+k00904,MSI VENTUS 2X OC [Silver / Black],GeForce RTX 5050,8,2317,2617,197,,,,,,,,,,,,269.99,Silver / Black
+k00905,Gigabyte AORUS ELITE Rev 2.0 [Black],GeForce RTX 3060 Ti LHR,8,1410,1785,296,,,,,,,,,,,,730,Black
+k00906,PowerColor Red Dragon [Black / Silver],Radeon RX 5600 XT,6,1247,1620,240,,,,,,,,,,,,569,Black / Silver
+k00907,Zotac ZT-71302-20L [Black],GeForce GT 710,2,954,,144,,,,,,,,,,,,69.98,Black
+k00908,MSI VENTUS [Silver / Black],GeForce RTX 2080,8,1515,1710,268,,,,,,,,,,,,735,Silver / Black
+k00909,Zotac ZT-70601-10M [Black / Orange],GeForce GTX 750 Ti,2,1033,1111,144,,,,,,,,,,,,395,Black / Orange
+k00910,Zotac GAMING Twin Edge OC [Black],GeForce RTX 5050,8,2317,2602,220,,,,,,,,,,,,269.99,Black
+k00911,XFX RX-580P427D6 [Black / Red],Radeon RX 580,4,1366,1386,270,,,,,,,,,,,,359,Black / Red
+k00912,EVGA SC BLACK GAMING [Black / Silver],GeForce RTX 2060 SUPER,8,1470,1650,268,,,,,,,,,,,,635,Black / Silver
+k00913,MSI AERO [Black / White],GeForce GTX 1070 Ti,8,1607,1683,269,,,,,,,,,,,,498,Black / White
+k00914,EVGA FTW3 ULTRA GAMING [Transparent / Black],GeForce RTX 2080 SUPER,8,1650,1845,302,,,,,,,,,,,,1289,Transparent / Black
+k00915,Zotac GAMING SOLO [Black],GeForce RTX 3050 8GB,8,1550,1777,168,,,,,,,,,,,,332.08,Black
+k00916,EVGA SSC ACX 2.0+ [Black / Blue],GeForce GTX 970,4,1190,1342,257,,,,,,,,,,,,359,Black / Blue
+k00917,Gigabyte GAMING OC [Black],GeForce RTX 3090 Ti,24,1560,1905,331,,,,,,,,,,,,2298,Black
+k00918,AMD 100-506157 [Blue / Gray],Radeon PRO W6800,32,2075,2320,267,,,,,,,,,,,,2299.96,Blue / Gray
+k00919,Gigabyte AORUS MASTER Rev 2.0 [Black],GeForce RTX 3070 LHR,8,1500,1845,290,,,,,,,,,,,,798,Black
+k00920,EVGA 256-P2-N429-LR [Black / Green],GeForce 7200 GS,0.25,450,,,,,,,,,,,,,,69.98,Black / Green
+k00921,PNY Blower [Black],GeForce RTX 2070 SUPER,8,1605,1770,281,,,,,,,,,,,,645,Black
+k00922,PNY VCQP5000-PB [Black / Green],Quadro P5000,16,1607,1733,,,,,,,,,,,,,598,Black / Green
+k00923,PNY T-Series [Black / Gray],T1000 8GB,8,1065,1395,156,,,,,,,,,,,,459,Black / Gray
+k00924,EVGA FTW3 GAMING [Black],GeForce RTX 3090 Ti,24,1560,1890,300,,,,,,,,,,,,1995,Black
+k00925,Gigabyte AORUS ELITE [Black / Gray],Radeon RX 6750 XT,12,2150,2623,296,,,,,,,,,,,,1266.33,Black / Gray
+k00926,MSI GAMING X SLIM [Black],GeForce RTX 4070 Ti,12,2310,2745,307,,,,,,,,,,,,1345,Black
+k00927,Gigabyte GAMING OC PRO [Black / Silver],GeForce RTX 3060 Ti,8,1410,1770,286,,,,,,,,,,,,998.97,Black / Silver
+k00928,Zotac GAMING Trinity OC [Black],GeForce RTX 3080 12GB LHR,12,1260,1725,318,,,,,,,,,,,,1195.95,Black
+k00929,EVGA XC3 BLACK GAMING [Black],GeForce RTX 3080 10GB,10,1440,1710,285,,,,,,,,,,,,1098,Black
+k00930,Asus ROG STRIX [Black / Red],Radeon RX VEGA 64,8,1247,1590,298,,,,,,,,,,,,499,Black / Red
+k00931,MSI GT LP [Black],GeForce GT 710,1,954,,129,,,,,,,,,,,,69.98,Black
+k00932,AMD 100-505957 [Blue],Radeon Pro WX 9100,16,1200,1500,267,,,,,,,,,,,,879.96,Blue
+k00933,PNY XLR8 Gaming VERTO EPIC-X RGB OC [Black],GeForce RTX 4080,16,2205,2550,332,,,,,,,,,,,,1798,Black
+k00934,Gigabyte AORUS MASTER [Black],GeForce RTX 4080,16,2205,2550,357,,,,,,,,,,,,1898,Black
+k00935,Asus STRIX GAMING [Black],GeForce RTX 2080 Ti,11,1350,1560,305,,,,,,,,,,,,999,Black
+k00936,EVGA FTW GAMING ACX 3.0 [Black],GeForce GTX 1050 Ti,4,1379,1493,257,,,,,,,,,,,,249.99,Black
+k00937,EVGA FTW ACX 2.0 [Black],GeForce GTX 950,2,1203,1405,257,,,,,,,,,,,,255,Black
+k00938,PNY VCGGTX10708XPB-OC-BB,GeForce GTX 1070,8,1518,1708,267,,,,,,,,,,,,399,
+k00939,MSI Radeon RX 480 4G [Black],Radeon RX 480,4,1120,1266,242,,,,,,,,,,,,399,Black
+k00940,Zotac GAMING Twin Edge OC [White / Copper],GeForce RTX 5050,8,2317,2602,220,,,,,,,,,,,,279.99,White / Copper
+k00941,AMD FirePro W2100 [Black / Red],FirePro W2100,2,630,,,,,,,,,,,,,,89.99,Black / Red
+k00942,EVGA FTW2 GAMING iCX [Black / Silver],GeForce GTX 1070 Ti,8,1607,1683,267,,,,,,,,,,,,549,Black / Silver
+k00943,Asus STRIX [Black / Red],GeForce GTX 980,4,1178,1279,289,,,,,,,,,,,,379,Black / Red
+k00944,EVGA K|NGP|N HYBRID GAMING [Black],GeForce RTX 3090,24,1395,1920,289,,,,,,,,,,,,1840,Black
+k00945,PowerColor AX5450 512MK3-SH [Black / Red],Radeon HD 5450,0.5,650,,,,,,,,,,,,,,64.95,Black / Red
+k00946,VisionTek SFF [Red],Radeon HD 7750,2,800,,130,,,,,,,,,,,,134.59,Red
+k00947,AMD 100-300000077 [Black],Radeon PRO W7600,8,1720,2440,241,,,,,,,,,,,,578.98,Black
+k00948,MSI ARMOR OCV1 [Black / White],GeForce GTX 1060 6GB,6,1544,1759,275,,,,,,,,,,,,398,Black / White
+k00949,Zotac GAMING Trinity [Black / Silver],GeForce RTX 3070 Ti,8,1575,1770,318,,,,,,,,,,,,899.99,Black / Silver
+k00950,Gigabyte GAMING OC Rev 2.0 [Black],GeForce RTX 3060 Ti LHR,8,1410,1740,282,,,,,,,,,,,,698,Black
+k00951,XFX Speedster SWFT 210 Core 2 [Black],Radeon RX 7800 XT,16,1295,2430,283,,,,,,,,,,,,778.98,Black
+k00952,EVGA SC ULTRA GAMING [Black],GeForce GTX 1650 G5,4,1485,1860,202,,,,,,,,,,,,303.36,Black
+k00953,MSI DUKE [Black],GeForce RTX 2080,8,1515,1845,314,,,,,,,,,,,,735,Black
+k00954,EVGA XC GAMING [Transparent],GeForce RTX 2070 SUPER,8,1605,1800,270,,,,,,,,,,,,789,Transparent
+k00955,PNY Blower [Black],GeForce RTX 2080 SUPER,8,1650,1815,281,,,,,,,,,,,,839,Black
+k00956,EVGA DT GAMING [Silver / Black],GeForce GTX 1080 Ti,11,1480,1582,300,,,,,,,,,,,,495,Silver / Black
+k00957,Asus ROG STRIX GAMING OC [Black / Silver],GeForce RTX 3050 8GB,8,1550,1890,300,,,,,,,,,,,,429.99,Black / Silver
+k00958,Asus GTX660 TI-DC2O-2GD5 [Black / Red],GeForce GTX 660 Ti,2,1028,,271,,,,,,,,,,,,239,Black / Red
+k00959,Gigabyte AORUS WATERFORCE [Black / Orange],GeForce GTX 1080 Ti,11,1632,1746,267,,,,,,,,,,,,998,Black / Orange
+k00960,NVIDIA Star Wars Galactic Empire [Black / Red],Titan Xp,12,1481,1582,267,,,,,,,,,,,,999,Black / Red
+k00961,AMD FirePro W9100 [Black / Red],FirePro W9100,16,930,,275,,,,,,,,,,,,549.96,Black / Red
+k00962,Asus STRIX OC [White],GeForce RTX 3070,8,1500,1935,318,,,,,,,,,,,,1672.49,White
+k00963,EVGA Superclocked [Black],GeForce GTX 950,2,1152,1342,173,,,,,,,,,,,,199,Black
+k00964,EVGA 01G-P3-2616-KR [Black],GeForce GT 610,1,,,,,,,,,,,,,,,99.99,Black
+k00965,PNY UPRISING [Black],GeForce RTX 3060 Ti,8,1410,1665,251,,,,,,,,,,,,640.94,Black
+k00966,MSI ARMOR OC [Black / White],Radeon RX 570,8,1168,1268,246,,,,,,,,,,,,489,Black / White
+k00967,PNY RTX A-Series [Black],RTX A4500,20,1050,1650,267,,,,,,,,,,,,1730,Black
+k00968,NVIDIA 900-1G500-2500-000 [Black / Gold],Titan V,12,1200,1455,267,,,,,,,,,,,,1250,Black / Gold
+k00969,MSI ARMOR MK2 OC [Red / Black],Radeon RX 580,8,1340,1380,270,,,,,,,,,,,,499.99,Red / Black
+k00970,EVGA XC GAMING [Black / Clear],GeForce RTX 2080 Ti,11,1350,1635,270,,,,,,,,,,,,1710,Black / Clear
+k00971,PNY VCQ420NVS-X1-DVI-PB [Black / Green],Quadro NVS 420,0.5,,,,,,,,,,,,,,,151.98,Black / Green
+k00972,EVGA ACX 3.0 [Black / Silver],GeForce GTX 1070,8,1506,1683,267,,,,,,,,,,,,399.99,Black / Silver
+k00973,EVGA FTW3 ULTRA HYBRID GAMING iCX3 [Black],GeForce RTX 3080 Ti,12,1365,1800,300,,,,,,,,,,,,1599,Black
+k00974,EVGA 04G-P4-2980-KR [Black / Silver],GeForce GTX 980,4,1126,1216,267,,,,,,,,,,,,369,Black / Silver
+k00975,PNY VCQP2200-SB,Quadro P2200,5,1000,1493,201,,,,,,,,,,,,219.96,
+k00976,MSI D6 VENTUS XS OC [Black / Silver],GeForce GTX 1650 G6,4,1410,1620,178,,,,,,,,,,,,348.88,Black / Silver
+k00977,MSI VENTUS 3X PLUS OC [Black],GeForce RTX 3080 10GB LHR,10,1440,1740,305,,,,,,,,,,,,1717.75,Black
+k00978,MSI VENTUS 3X 8GD6X OC [Black],GeForce RTX 3060 Ti,8,1410,1695,305,,,,,,,,,,,,698,Black
+k00979,EVGA FTW ULTRA SILENT GAMING [Black / Silver],GeForce GTX 1070 Ti,8,1607,1683,267,,,,,,,,,,,,549,Black / Silver
+k00980,EVGA Superclocked [Black / White],GeForce GT 740,2,1059,,153,,,,,,,,,,,,147,Black / White
+k00981,PowerColor AXRX 560 4GBD5-DHA [Black],Radeon RX 560 - 896,4,115,1176,225,,,,,,,,,,,,275,Black
+k00982,EVGA SC ULTRA GAMING [Black],GeForce GTX 1650 G6,4,1410,1710,202,,,,,,,,,,,,319.98,Black
+k00983,ASRock Creator [Black / Silver],Radeon RX 7900 XT,20,2000,2395,312,,,,,,,,,,,,1024.99,Black / Silver
+k00984,Sapphire Toxic Extreme Edition [Black],Radeon RX 6900 XT,16,1825,2525,270,,,,,,,,,,,,1782.99,Black
+k00985,Zotac GAMING AMP Extreme AIRO [Black],GeForce RTX 4080 SUPER,16,2210,2610,356,,,,,,,,,,,,1949.99,Black
+k00986,EVGA FTW3 ULTRA HYBRID GAMING [Black / Clear],GeForce RTX 2080 Ti,11,1350,1755,291,,,,,,,,,,,,2369.98,Black / Clear
+k00987,PNY VERTO [Black],GeForce RTX 3070 Ti,8,1575,1770,305,,,,,,,,,,,,638.04,Black
+k00988,HP J3G93AT [Black / Red],FirePro W7100,8,920,,241,,,,,,,,,,,,189.96,Black / Red
+k00989,Gigabyte MINI ITX OC [Black / Orange],GeForce GTX 1060 6GB,6,1531,1771,169,,,,,,,,,,,,359,Black / Orange
+k00990,PNY XLR8 Gaming Overclocked Edition [Black],GeForce RTX 2070,8,1410,1710,235,,,,,,,,,,,,599,Black
+k00991,EVGA FTW+ GAMING [Black],GeForce GTX 1060 6GB,6,1632,1860,267,,,,,,,,,,,,349,Black
+k00992,PNY VCQK6000-PB [Black / Silver],Quadro K6000,12,902,,267,,,,,,,,,,,,326.96,Black / Silver
+k00993,Zotac AMP Extreme [Black],GeForce GTX 1070,8,1632,1835,325,,,,,,,,,,,,499,Black
+k00994,Palit Infinity 3 OC,GeForce RTX 5060,8,2280,2580,292,,,,,,,,,,,,488.51,
+k00995,Asus Turbo,GeForce GTX 1070 Ti,8,1607,1721,267,,,,,,,,,,,,861.44,
+k00996,Gigabyte GAMING [Black / Orange],GeForce GTX 1060 3GB,3,1620,1847,278,,,,,,,,,,,,359,Black / Orange
+k00997,MSI AERO ITX OC [Black / White],GeForce GTX 1070,8,1531,1721,175,,,,,,,,,,,,530.39,Black / White
+k00998,Zotac GAMING Trinity OC [White],GeForce RTX 4080,16,2205,2520,356,,,,,,,,,,,,1869.99,White
+k00999,MSI VENTUS 3X E1 OC [Silver / Black],GeForce RTX 4070,12,1920,2520,308,,,,,,,,,,,,1145,Silver / Black
+k01000,XFX RX-VEGMA3FD6 [Silver],Radeon VII,16,1400,1801,280,,,,,,,,,,,,945,Silver
+k01001,EVGA XC GAMING [Black / Clear],GeForce RTX 2080,8,1515,,270,,,,,,,,,,,,874.99,Black / Clear
+k01002,XFX Speedster QICK 319 Core [Black],Radeon RX 6700 XT,12,2321,2581,323,,,,,,,,,,,,1025.99,Black
+k01003,PNY T-Series [Black / Gray],T1000 4GB,4,1065,1395,156,,,,,,,,,,,,310.99,Black / Gray
+k01004,Gigabyte AORUS XTREME WATERFORCE [Black / Silver],GeForce RTX 3080 10GB,10,1440,1845,252,,,,,,,,,,,,1879,Black / Silver
+k01005,MSI GAMING GE [Black / Gold],GeForce GTX 980 Ti,6,1000,1291,277,,,,,,,,,,,,449,Black / Gold
+k01006,Asus TUF GAMING OC [Black],GeForce RTX 3050 8GB,8,1550,1875,272,,,,,,,,,,,,389.99,Black
+k01007,PNY VCQ2000D-PB [Black / Green],Quadro 2000D,1,625,,178,,,,,,,,,,,,69.75,Black / Green
+k01008,XFX HD-467X-ZDFR [Black],Radeon HD 4670,1,750,,167,,,,,,,,,,,,74.98,Black
+k01009,MSI Founders Edition [Black / Silver],GeForce GTX 1080 Ti,11,1480,1582,267,,,,,,,,,,,,698,Black / Silver
+k01010,AMD 100-506163 [Blue / Silver],Radeon Pro VII,16,1400,1700,305,,,,,,,,,,,,1399,Blue / Silver
+k01011,Asus TUF-RTX3060-O12G-DEMONSLAYER [Orange / Black],GeForce RTX 3060 12GB,12,1320,1882,301,,,,,,,,,,,,745,Orange / Black
+k01012,EVGA Superclocked [Black / Silver],GeForce GTX 980 Ti,6,1102,1190,267,,,,,,,,,,,,680,Black / Silver
+k01013,Asus GT710-SL-2GD5 [Blue / Silver],GeForce GT 710,2,954,,167,,,,,,,,,,,,145.3,Blue / Silver
+k01014,ATI 100-505588 [Black / Red],FirePro 2450,0.5,,,,,,,,,,,,,,,199.99,Black / Red
+k01015,PNY VCGGT10302PB [Black / Silver],GeForce GT 1030,2,1227,1468,,,,,,,,,,,,,119.99,Black / Silver
+k01016,MSI GAMING OC [Black],GeForce RTX 5050,8,2317,2647,202,,,,,,,,,,,,279.99,Black
+k01017,Gigabyte WINDFORCE [Black],Radeon R9 270X,2,1000,,290,,,,,,,,,,,,299,Black
+k01018,Asus DUAL OC [Black],GeForce RTX 2080 Ti,11,1350,,268,,,,,,,,,,,,998,Black
+k01019,EVGA Black [Clear / Black],GeForce RTX 2080,8,1515,1710,269,,,,,,,,,,,,825,Clear / Black
+k01020,Asus Turbo EVO [Black],GeForce RTX 2060 SUPER,8,1500,1680,268,,,,,,,,,,,,635,Black
+k01021,PNY VCQK1200DP-PB [Black / Green],Quadro K1200,4,1058,1124,160,,,,,,,,,,,,138.01,Black / Green
+k01022,Asus ROG STRIX LC GAMING OC [Black / Silver],GeForce RTX 3080 Ti,12,1365,1860,293,,,,,,,,,,,,1789,Black / Silver
+k01023,MSI GAMING X SLIM [White],GeForce RTX 4070,12,1920,2625,307,,,,,,,,,,,,2522.19,White
+k01024,XFX R9-290X ENFC [Black / Red],Radeon R9 290X,4,772,,292,,,,,,,,,,,,210,Black / Red
+k01025,Gigabyte AORUS XTREME [Black],GeForce RTX 3080 Ti,12,1365,1770,320,,,,,,,,,,,,1449,Black
+k01026,Zotac GAMING AMP Extreme AIRO [Black],GeForce RTX 4070 Ti,12,2310,2700,356,,,,,,,,,,,,1245,Black
+k01027,EVGA XC3 ULTRA GAMING [Black],GeForce RTX 3080 12GB LHR,12,1260,1755,285,,,,,,,,,,,,1299,Black
+k01028,Asus GTX950-2G [White / Blue],GeForce GTX 950 75W,2,1026,1228,210,,,,,,,,,,,,255,White / Blue
+k01029,Gigabyte EAGLE OC Rev 2.0 [Black],GeForce RTX 3070 LHR,8,1500,1770,282,,,,,,,,,,,,735,Black
+k01030,EVGA ACX 3.0 [Black / Silver],GeForce GTX 1080,8,1607,1733,267,,,,,,,,,,,,498,Black / Silver
+k01031,EVGA XC BLACK GAMING [Black],GeForce GTX 1660,6,1530,1785,190,,,,,,,,,,,,365,Black
+k01032,MSI DUKE [Silver / Black],GeForce RTX 2070,8,1410,1755,314,,,,,,,,,,,,659,Silver / Black
+k01033,Zotac AMP Extreme [Black],GeForce RTX 2070,8,1410,1860,308,,,,,,,,,,,,659,Black
+k01034,EVGA Founders Edition [Black / Silver],GeForce GTX 1080,8,1607,1733,267,,,,,,,,,,,,525,Black / Silver
+k01035,PNY VCQK2200-PB [Black / Green],Quadro K2200,4,1046,,202,,,,,,,,,,,,133.17,Black / Green
+k01036,Asus TUF GAMING OC [Black],Radeon RX 6500 XT,4,2310,2825,250,,,,,,,,,,,,413.77,Black
+k01037,EVGA XC3 ULTRA HYBRID GAMING [Black],GeForce RTX 3080 12GB LHR,12,1260,1755,263,,,,,,,,,,,,1359,Black
+k01038,MSI GAMING X TRIO,GeForce GTX 1080 Ti,11,1569,1683,325,,,,,,,,,,,,559,
+k01039,EVGA 06G-P4-3790-KR [Black / Silver],GeForce GTX Titan Black,6,889,980,266,,,,,,,,,,,,499,Black / Silver
+k01040,Gigabyte MINI ITX OC [Black / Orange],GeForce GTX 1070,8,1531,1746,169,,,,,,,,,,,,459,Black / Orange
+k01041,PNY XLR8 Gaming Overclocked Edition [Black],GeForce GTX 1660,6,1530,1830,168,,,,,,,,,,,,369,Black
+k01042,Asus TUF GAMING [Black],GeForce RTX 5060,8,2280,2527,302,,,,,,,,,,,,558.72,Black
+k01043,Asus EAH6450 SILENT/DI/512MD3(LP) [Red / Silver],Radeon HD 6450,0.5,625,,177,,,,,,,,,,,,82.96,Red / Silver
+k01044,Asus R7240-2GD3-L [Black / Red],Radeon R7 240,2,730,,159,,,,,,,,,,,,124.74,Black / Red
+k01045,MSI GeForce GTX 1060 6G OCV1 [Black / White],GeForce GTX 1060 6GB,6,1544,1759,188,,,,,,,,,,,,395,Black / White
+k01046,Gigabyte WINDFORCE [Black],GeForce RTX 2080,8,1710,,280,,,,,,,,,,,,759,Black
+k01047,MSI D3 LP [Black],GeForce GT 710,2,954,,145,,,,,,,,,,,,69.99,Black
+k01048,PNY VCGGT620XPB [Black / Red],GeForce GT 620,1,700,,152,,,,,,,,,,,,68.59,Black / Red
+k01049,PNY T-Series [Black / Gray],T600,4,735,1335,156,,,,,,,,,,,,299,Black / Gray
+k01050,EVGA 01G-P3-1561-KR [Black / Yellow],GeForce GTX 560 Ti,1,850,,228,,,,,,,,,,,,701.12,Black / Yellow
+k01051,Asus STRIX GAMING Advanced [Black],GeForce RTX 2080 Ti,11,1350,,305,,,,,,,,,,,,979,Black
+k01052,EVGA Superclocked [Black / Silver],GeForce GTX 960,2,1216,1279,173,,,,,,,,,,,,255,Black / Silver
+k01053,Inno3D X3 OC [Black],GeForce RTX 3070 Ti,8,1575,1785,300,,,,,,,,,,,,834.51,Black
+k01054,VisionTek 900614 [Black / Red],Radeon HD 7750,2,,,,,,,,,,,,,,,189.99,Black / Red
+k01055,NVIDIA Star Wars Jedi Order [Silver / Green],Titan Xp,12,1481,1582,267,,,,,,,,,,,,999,Silver / Green
+k01056,ASRock Taichi OC [Black],Radeon RX 7900 XT,20,2000,2560,345,,,,,,,,,,,,1049.99,Black
+k01057,PNY VCQ4000-PB [Black / Silver],Quadro 4000,2,,,,,,,,,,,,,,,133.69,Black / Silver
+k01058,EVGA GAMING [Silver / Black],GeForce GTX 1070 Ti,8,1607,1683,267,,,,,,,,,,,,549,Silver / Black
+k01059,Asus Turbo [Black / Silver],GeForce RTX 2060,6,1365,1710,268,,,,,,,,,,,,548.97,Black / Silver
+k01060,Asus KO GAMING OC V2 [Black / Silver],GeForce RTX 3070 LHR,8,1500,1845,275,,,,,,,,,,,,740,Black / Silver
+k01061,Asus ROG STRIX GAMING OC V2 [Black / Silver],GeForce RTX 3070 LHR,8,1500,1935,318,,,,,,,,,,,,995,Black / Silver
+k01062,EVGA GAMING [Black / Gray],GeForce GTX 1070,8,1506,1683,267,,,,,,,,,,,,499,Black / Gray
+k01063,Asus Phoenix EVO [Black],Radeon RX 550 - 512,4,1100,1183,192,,,,,,,,,,,,326.95,Black
+k01064,PNY VCGGTX10606PB [Black],GeForce GTX 1060 6GB,6,1506,1708,265,,,,,,,,,,,,399,Black
+k01065,MSI AIR BOOST OC [Black / Red],Radeon RX VEGA 56,8,1181,1520,270,,,,,,,,,,,,399.99,Black / Red
+k01066,Yeston Sakura Atlantis [Blue / Pink],Radeon RX 9070 XT,16,2400,3060,332,,,,,,,,,,,,879.9,Blue / Pink
+k01067,EVGA FTW3 GAMING,GeForce RTX 2080 Ti,11,1350,1545,302,,,,,,,,,,,,998,
+k01068,Lenovo 4X61J52234 [Black],T400 4GB,4,420,1425,156,,,,,,,,,,,,178.86,Black
+k01069,Asus KO OC V2 [Black / Silver],GeForce RTX 3060 12GB,12,1320,1882,275,,,,,,,,,,,,695,Black / Silver
+k01070,EVGA 01G-P3-2710-KR [Black],GeForce GT 710,1,954,,115,,,,,,,,,,,,103.99,Black
+k01071,ASRock Challenger Pro OC [Black / Silver],Radeon RX 6800,16,1700,,303,,,,,,,,,,,,998.18,Black / Silver
+k01072,Gigabyte AORUS MASTER Rev 2.0 [Black],GeForce RTX 3080 10GB LHR,10,1440,1845,319,,,,,,,,,,,,1369,Black
+k01073,MSI Radeon RX 6600 XT MECH 2X 8G OCV1 [Black / Silver],Radeon RX 6600 XT,8,1968,2602,215,,,,,,,,,,,,1210,Black / Silver
+k01074,PowerColor Red Devil OC [Black],Radeon RX 6650 XT,8,2055,2694,251,,,,,,,,,,,,1819.67,Black
+k01075,EVGA KO GAMING [Black],GeForce RTX 2080 SUPER,8,1650,1815,270,,,,,,,,,,,,1450,Black
+k01076,XFX Speedster QICK 319 BLACK [Black],Radeon RX 6800,16,1850,2190,340,,,,,,,,,,,,1094.99,Black
+k01077,PNY VCQK4000-PB [Black / Silver],Quadro K4000,3,810,,241,,,,,,,,,,,,139,Black / Silver
+k01078,Palit StormX [Black],GeForce RTX 2060,6,1365,1680,168,,,,,,,,,,,,1289,Black
+k01079,MSI DUKE OC [Black / Beige],GeForce GTX 1080,8,1708,1847,312,,,,,,,,,,,,499,Black / Beige
+k01080,Zotac GAMING AMP Extreme Holo [Black],GeForce RTX 3090,24,1395,1815,356,,,,,,,,,,,,1799.99,Black
+k01081,PNY VCG84512D3SPPB [Black / Blue],GeForce 8400 GS,0.5,520,,,,,,,,,,,,,,126.02,Black / Blue
+k01082,PNY VCG50608DFXPB1 [Black],GeForce RTX 5060,8,2280,2497,200,,,,,,,,,,,,368.99,Black
+k01083,EVGA 06G-P4-4990-KR [Black / Silver],GeForce GTX 980 Ti,6,1000,1076,267,,,,,,,,,,,,599.99,Black / Silver
+k01084,MSI GeForce RTX 3070 Suprim X 8G LHR [Black / Silver],GeForce RTX 3070 LHR,8,1500,1920,335,,,,,,,,,,,,735,Black / Silver
+k01085,EVGA 02G-P4-6333-KR [Black],GeForce GT 1030,2,1290,1544,145,,,,,,,,,,,,272.33,Black
+k01086,PNY XLR8 Gaming Overclocked Edition [Black / Silver],GeForce RTX 2080 Ti,11,1350,1635,302,,,,,,,,,,,,1929.99,Black / Silver
+k01087,EVGA SC2 Gaming iCX [White / Black],GeForce GTX 1080,8,1708,1847,267,,,,,,,,,,,,498,White / Black
+k01088,PNY Blower [Black],GeForce RTX 2060 SUPER,8,1470,1650,281,,,,,,,,,,,,575,Black
+k01089,Gigabyte EAGLE OC [Black],GeForce RTX 3090,24,1395,1725,320,,,,,,,,,,,,1565,Black
+k01090,Gigabyte GV-N460OC-1GI V3 [Black / Blue],GeForce GTX 460,1,788,,238,,,,,,,,,,,,154.87,Black / Blue
+k01091,Gigabyte WINDFORCE 2X [Black],GeForce RTX 2070,8,1410,1620,265,,,,,,,,,,,,785,Black
+k01092,PNY VCQK2000-PB [Black / Green],Quadro K2000,2,,,198,,,,,,,,,,,,129.96,Black / Green
+k01093,PowerColor Red Dragon [Black / Red],Radeon RX VEGA 56,8,1177,1478,305,,,,,,,,,,,,479,Black / Red
+k01094,EVGA SC2 Gaming iCX [White / Black],GeForce GTX 1070,8,1594,1784,267,,,,,,,,,,,,426,White / Black
+k01095,MSI VENTUS 3X OC LHR [Black],GeForce RTX 3080 10GB LHR,10,1440,1740,305,,,,,,,,,,,,998,Black
+k01096,XFX PVT98GYAF3 [Black],GeForce 9800 GT,0.5,550,,,,,,,,,,,,,,181.98,Black
+k01097,MSI ARMOR OC [Black / White],GeForce GTX 1060 6GB,6,1506,1708,279,,,,,,,,,,,,399,Black / White
+k01098,Zotac AMP Extreme Holo [Black],GeForce RTX 3080 Ti,12,1365,1785,356,,,,,,,,,,,,1999.99,Black
+k01099,VisionTek 900574 [Black / Red],Radeon HD 7750,1,,,170,,,,,,,,,,,,147.99,Black / Red
+k01100,VisionTek 901507 [Red],Radeon RX 550 - 512,4,1100,1071,184,,,,,,,,,,,,189.99,Red
+k01101,Gigabyte GAMING OC [Black / Gray],Radeon RX 5500 XT,4,1685,1845,281,,,,,,,,,,,,469,Black / Gray
+k01102,EVGA 04G-P4-1970-KR [Black / Gray],GeForce GTX 970,4,1050,1178,241,,,,,,,,,,,,359,Black / Gray
+k01103,Gigabyte GV-R545-1GI [Blue / Silver],Radeon HD 5450,1,650,,182,,,,,,,,,,,,89.99,Blue / Silver
+k01104,MSI LP [Black],Radeon R7 240,2,600,,144,,,,,,,,,,,,126.12,Black
+k01105,XFX PVT95GZAFG [Black / Green],GeForce 9500 GT,1,550,,,,,,,,,,,,,,161.98,Black / Green
+k01106,EVGA XC GAMING [Black],GeForce GTX 1660,6,1530,1830,190,,,,,,,,,,,,399.99,Black
+k01107,Asus GTXTITAN-6GD5 [Black / Silver],GeForce GTX Titan,6,836,,267,,,,,,,,,,,,595,Black / Silver
+k01108,Gigabyte TURBO [Black],GeForce RTX 2080 SUPER,8,1650,1815,272,,,,,,,,,,,,849,Black
+k01109,EVGA FTW2 GAMING iCX [Black / Gray],GeForce GTX 1070,8,1607,1797,267,,,,,,,,,,,,499,Black / Gray
+k01110,Zotac GAMING AMP Holo [Gray],GeForce RTX 3080 10GB LHR,10,1440,1770,318,,,,,,,,,,,,1085,Gray
+k01111,EVGA SSC ACX 2.0 [Black],GeForce GTX 950,2,1190,1393,257,,,,,,,,,,,,299.99,Black
+k01112,EVGA FTW GAMING [Black],GeForce GTX 1060 6GB,6,1620,1847,267,,,,,,,,,,,,389,Black
+k01113,EVGA SSC GAMING [Black / Silver],GeForce GTX 1060 3GB,3,1607,1835,267,,,,,,,,,,,,349,Black / Silver
+k01114,PNY Founders Edition [Black / Silver],GeForce GTX 1080 Ti,11,1480,1582,267,,,,,,,,,,,,695,Black / Silver
+k01115,XFX PV-T95G-ZNF2 [Black / Green],GeForce 9500 GT,1,550,,167,,,,,,,,,,,,119.99,Black / Green
+k01116,AMD FirePro W4100 [Black / Red],FirePro W4100,2,630,,171,,,,,,,,,,,,149.96,Black / Red
+k01117,EVGA 01G-P1-N948-LR,GeForce 9400 GT,1,,,,,,,,,,,,,,,181.98,
+k01118,EVGA 02G-P4-2645-KR [Black],GeForce GT 640,2,901,,170,,,,,,,,,,,,199.99,Black
+k01119,HP C2J94AT [Black / Silver],Quadro K4000,3,810,,241,,,,,,,,,,,,136.99,Black / Silver
+k01120,EVGA FTW ACX 2.0+ [Black / White],GeForce GTX 960,2,1304,1367,256,,,,,,,,,,,,265,Black / White
+k01121,XFX Black Edition [Black / Red],Radeon RX 570,8,1168,1328,243,,,,,,,,,,,,499,Black / Red
+k01122,EVGA XC HYBRID GAMING [Black / Clear],GeForce RTX 2080 Ti,11,1350,1635,269,,,,,,,,,,,,1899.21,Black / Clear
+k01123,AMD 100-505956 [Blue],Radeon Pro WX 8200,8,1200,1530,267,,,,,,,,,,,,499,Blue
+k01124,EVGA 01G-P3-2711-KR [Black],GeForce GT 710,1,954,,115,,,,,,,,,,,,129.9,Black
+k01125,PNY VCGGTX9804XPB-CG [Black / Silver],GeForce GTX 980,4,1126,1216,267,,,,,,,,,,,,248.45,Black / Silver
+k01126,XFX RX-VEGMLBFX6 [Black / Red],Radeon RX VEGA 56,8,1156,1471,280,,,,,,,,,,,,449,Black / Red
+k01127,EVGA 12G-P4-3990-KR [Black / Silver],GeForce GTX Titan Z,12,705,876,267,,,,,,,,,,,,899,Black / Silver
+k01128,PNY VCQM5000-PB [Black / Green],Quadro M5000,8,861,1038,267,,,,,,,,,,,,370,Black / Green
+k01129,EVGA 02G-P4-2663-KR [Black / Silver],GeForce GTX 660,2,1072,,241,,,,,,,,,,,,299,Black / Silver
+k01130,Asus 710-1-SL [Blue / Silver],GeForce GT 710,1,954,,134,,,,,,,,,,,,203,Blue / Silver
+k01131,EVGA GAMING [Black / Silver],GeForce GTX 1060 6GB,6,1506,1708,267,,,,,,,,,,,,369,Black / Silver
+k01132,Asus DUAL [Black / Silver],GeForce RTX 2060,6,1365,1680,270,,,,,,,,,,,,700,Black / Silver
+k01133,VisionTek 900270,Radeon HD 4350,0.5,575,,,,,,,,,,,,,,76.26,
+k01134,EVGA 02G-P3-2717-KR [Black],GeForce GT 710,2,954,,115,,,,,,,,,,,,119.99,Black
+k01135,PNY VCQ450NVS-X16-PB [Black / Green],Quadro NVS 450,0.5,,,,,,,,,,,,,,,108.99,Black / Green
+k01136,AMD FirePro V7900 SDI [Black / Red],FirePro V7900 SDI,2,725,,279,,,,,,,,,,,,224.06,Black / Red
+k01137,PNY VCQ410-PB [Black / Green],Quadro 410,0.5,706,,176,,,,,,,,,,,,76,Black / Green
+k01138,Asus STRIX GAMING Advanced [Black],GeForce RTX 2070,8,1410,1680,300,,,,,,,,,,,,685,Black
+k01139,EVGA FTW3 ULTRA GAMING [Clear / Black],GeForce RTX 2080,8,1515,1860,302,,,,,,,,,,,,735,Clear / Black
+k01140,ATI FirePro RG220A [Black / Red],FirePro RG220A,0.5,800,,168,,,,,,,,,,,,120,Black / Red
+k01141,PNY XLR8 [Black / Red],GeForce GTX 1080,8,1708,1848,292,,,,,,,,,,,,549,Black / Red
+k01142,MSI SUPRIM X [Black / Silver],GeForce RTX 3080 10GB LHR,10,1440,1920,336,,,,,,,,,,,,1145,Black / Silver
+k01143,Gigabyte GV-N295-18I-B [Black / Blue],GeForce GTX 295,1.75,,,,,,,,,,,,,,,527.36,Black / Blue
+k01144,ATI FirePro 2450 Multi-View [Black / Red],FirePro 2450,0.5,600,,168,,,,,,,,,,,,109.95,Black / Red
+k01145,Gigabyte GV-R57XT-8GD-B [Silver],Radeon RX 5700 XT,8,1605,1905,270,,,,,,,,,,,,630,Silver
+k01146,EVGA 02G-P4-3660-KR [Black / Silver],GeForce GTX 660 Ti,2,915,,241,,,,,,,,,,,,379,Black / Silver
+k01147,Gigabyte Radeon RX VEGA 56 8G [Black / Red],Radeon RX VEGA 56,8,1156,1471,280,,,,,,,,,,,,479,Black / Red
+k01148,VisionTek Radeon HD 7790 1GB [Black / Blue],Radeon HD 7790,1,1000,,224,,,,,,,,,,,,142.85,Black / Blue
+k01149,Asus Phoenix EVO OC [Black],GeForce GTX 1650 G6,4,1410,1635,197,,,,,,,,,,,,325,Black
+k01150,EVGA 01G-P3-1526-KR [Black],GeForce GT 520,1,810,,144,,,,,,,,,,,,79,Black
+k01151,PNY VCQ450NVS-X16-DVI-PB [Black / Green],Quadro NVS 450,0.5,550,,,,,,,,,,,,,,134.96,Black / Green
+k01152,Gigabyte GAMING [Black / Orange],GeForce GTX 1060 6GB,6,1506,1847,278,,,,,,,,,,,,399,Black / Orange
+k01153,PNY T-Series [Black / Gray],T400  2GB,2,420,1425,156,,,,,,,,,,,,172,Black / Gray
+k01154,MSI D3H LP [Black],GeForce GT 710,1,954,,146,,,,,,,,,,,,89,Black
+k01155,Gigabyte GV-R929D5-4GD-B [Black / Red],Radeon R9 290,4,947,,289,,,,,,,,,,,,299,Black / Red
+k01156,EVGA 01G-P3-3736-KR [Black / Green],GeForce GT 730,1,700,,154,,,,,,,,,,,,169,Black / Green
+k01157,PNY VCQK5000-PB [Black],Quadro K5000,4,706,,267,,,,,,,,,,,,169.95,Black
+k01158,PNY VCGGTX1070T8PB-CG [Black / White],GeForce GTX 1070 Ti,8,1607,1683,279,,,,,,,,,,,,459,Black / White
+k01159,EVGA 01G-P3-1303-KR [Black / Green],GeForce 8400 GS,1,520,,158,,,,,,,,,,,,99,Black / Green
+k01160,EVGA Superclocked [Black],GeForce GT 740,2,1085,,153,,,,,,,,,,,,259,Black
+k01161,EVGA ACX 2.0+ [Black / Blue],GeForce GTX 970,4,1050,1178,257,,,,,,,,,,,,359,Black / Blue
+k01162,Asus Founders Edition [Black / Silver],GeForce GTX 1080,8,1607,1733,267,,,,,,,,,,,,498,Black / Silver
+k01163,EVGA FTW+ GAMING [Black],GeForce GTX 1060 3GB,3,1632,1860,267,,,,,,,,,,,,335,Black
+k01164,PNY VCNVS810DVI-PB [Black / Silver],NVS 810,4,1020,,241,,,,,,,,,,,,645,Black / Silver
+k01165,HP 5Z7D8AT [Black],T1000 8GB,8,1065,1395,156,,,,,,,,,,,,499,Black
+k01166,EVGA 768-P3-1360-RX,GeForce GTX 460,0.75,675,,209,,,,,,,,,,,,447,
+k01167,Asus ENGTX570 DCII/2DIS/1280MD5 [Black / Red],GeForce GTX 570,1.25,742,,292,,,,,,,,,,,,398,Black / Red
+k01168,PNY VCQK2000D-PB [Black / Green],Quadro K2000D,2,,,198,,,,,,,,,,,,168.75,Black / Green
+k01169,AMD FirePro W9000 [Black / Red],FirePro W9000,6,975,,279,,,,,,,,,,,,344.96,Black / Red
+k01170,MSI SEA HAWK X [Black / Silver],GeForce RTX 2080,8,1515,1860,268,,,,,,,,,,,,795,Black / Silver
+k01171,MSI R5670-PD512 [Black / Silver],Radeon HD 5670,0.5,775,,,,,,,,,,,,,,80.08,Black / Silver
+k01172,EVGA 01G-P3-1377-TR [Black / Silver],GeForce GTX 460,1,850,,209,,,,,,,,,,,,228.18,Black / Silver
+k01173,Gigabyte GV-R785OC-1GD [Black / Blue],Radeon HD 7850,1,900,,241,,,,,,,,,,,,174.99,Black / Blue
+k01174,PNY VCQK420-PB [Black / Green],Quadro K420,1,876,,160,,,,,,,,,,,,129.89,Black / Green
+k01175,PowerColor Red Devil [Red / Black],Radeon RX VEGA 56,8,1308,1526,316,,,,,,,,,,,,599,Red / Black
+k01176,Asus ENGTS250/DI/512MD3/WW [Blue],GeForce GTS 250,0.5,675,,241,,,,,,,,,,,,118.11,Blue
+k01177,ATI FirePro W5000 [Black / Red],FirePro W5000,2,825,,191,,,,,,,,,,,,149.96,Black / Red
+k01178,EVGA FTW ACX 2.0 [Black],GeForce GTX 980,4,1279,1380,269,,,,,,,,,,,,369,Black
+k01179,ATI FirePro V7900 SDI [Black / Red],FirePro V7900 SDI,2,725,,279,,,,,,,,,,,,202,Black / Red
+k01180,EVGA Classified ACX 2.0 [Black / Red],GeForce GTX 980,4,1291,1393,280,,,,,,,,,,,,399,Black / Red
+k01181,XFX RX-VEGMTSFX6 [Silver / Red],Radeon RX VEGA 64,8,1247,1546,282,,,,,,,,,,,,699,Silver / Red
+k01182,EVGA 02G-P4-3662-KR [Black / Silver],GeForce GTX 660 Ti,2,967,,241,,,,,,,,,,,,379,Black / Silver
+k01183,ATI FirePro W7000 [Black / Red],FirePro W7000,4,950,,242,,,,,,,,,,,,199,Black / Red
+k01184,Asus 90YV0810-U0NA00 [Black / Silver],GeForce GTX Titan X,12,1000,1075,282,,,,,,,,,,,,799,Black / Silver
+k01185,Lenovo 4X61J52233 [Black],T1000 8GB,8,1065,1395,156,,,,,,,,,,,,542.79,Black
+k01186,PNY VCQ6000-PB [Black / Silver],Quadro 6000,6,,,,,,,,,,,,,,,349.77,Black / Silver
+k01187,PNY VCQK1200DVI-PB [Black / Green],Quadro K1200,4,1058,1124,160,,,,,,,,,,,,137.42,Black / Green
+k01188,MSI VENTUS 3X OC [Black],GeForce RTX 3080 10GB LHR,10,1440,1740,305,,,,,,,,,,,,998,Black
+k01189,XFX HD-467X-ZDF2 [Black],Radeon HD 4670,1,750,,,,,,,,,,,,,,119.99,Black
+k01190,Asus GT730-SL-1GD3-BRK [Black / Blue],GeForce GT 730,1,902,,137,,,,,,,,,,,,143.26,Black / Blue
+k01191,Gigabyte GV-N275UD-896I [Black / Blue],GeForce GTX 275,0.875,,,,,,,,,,,,,,,253.59,Black / Blue
+k01192,Gigabyte WINDFORCE 2X [Black],Radeon R7 370,2,975,1015,194,,,,,,,,,,,,299,Black
+k01193,BFG BFGE94512GTE [Blue / White],GeForce 9400 GT,0.5,,,,,,,,,,,,,,,129.99,Blue / White
+k01194,Gigabyte GV-N970TTOC-4GD [Black / Blue],GeForce GTX 970,4,1101,1241,266,,,,,,,,,,,,379,Black / Blue
+k01195,HP J3G92AT [Black / Red],FirePro W5100,4,930,,171,,,,,,,,,,,,158.96,Black / Red
+k01196,PNY VCQ5000-PB [Black / Silver],Quadro 5000,2.5,,,,,,,,,,,,,,,184.96,Black / Silver
+k01197,HP C2J93AA [Black / Green],Quadro K2000,2,,,203,,,,,,,,,,,,129.96,Black / Green
+k01198,ATI FirePro 2270 [Black / Red],FirePro 2270,1,600,,170,,,,,,,,,,,,129.75,Black / Red
+k01199,Gigabyte GV-N250OC-1GI [Black / Blue],GeForce GTS 250,1,,,,,,,,,,,,,,,169.79,Black / Blue
+k01200,MSI TWIN FROZR II [Black / Silver],Radeon HD 5850,1,725,,257,,,,,,,,,,,,329.42,Black / Silver
+k01201,HP C2J93AT [Black / Green],Quadro K2000,2,954,,202,,,,,,,,,,,,129.96,Black / Green
+k01202,ATI FirePro W600 [Black / Red],FirePro W600,2,600,,163,,,,,,,,,,,,234.96,Black / Red
+k01203,Asus ENGTX460/2DI/768MD5 [Black / Silver],GeForce GTX 460,0.75,,,,,,,,,,,,,,,224.95,Black / Silver
+k01204,EVGA 01G-P3-2722-KR [Black / Green],GeForce GT 720,1,797,,167,,,,,,,,,,,,460.08,Black / Green
+k01205,EVGA 04G-P4-1976-KR [Black / Silver],GeForce GTX 970,4,1140,1279,242,,,,,,,,,,,,399,Black / Silver
+k01206,Gigabyte XTREME [Black / Orange],GeForce GTX 1070,8,1670,1898,291,,,,,,,,,,,,459,Black / Orange
+k01207,Asus EAH5550/DI/1GD3(LP) [Black / Red],Radeon HD 5550,1,550,,167,,,,,,,,,,,,90.17,Black / Red
+k01208,Asus EAH6870/2DI2S/1GD5 [Black / Red],Radeon HD 6870,1,913,,241,,,,,,,,,,,,267.73,Black / Red
+k01209,Asus ARES/2DIS/4GD5 [Black / Red],Radeon HD 5870 X2,4,850,,279,,,,,,,,,,,,1092.21,Black / Red
+k01210,MSI R5450-MD1GH/D2 [Black / Silver],Radeon HD 5450,1,650,,167,,,,,,,,,,,,78.34,Black / Silver
+k01211,MSI N465GTX-M2D1G [Black / Red],GeForce GTX 465,1,607,,243,,,,,,,,,,,,274.64,Black / Red
+k01212,XFX FX-795A-TDJC [Black / Silver],Radeon HD 7950,3,800,,274,,,,,,,,,,,,358.26,Black / Silver
+k01213,EVGA 02G-P3-2738-KR [Black / Green],GeForce GT 730,2,700,,167,,,,,,,,,,,,189,Black / Green
+k01214,EVGA Superclocked [Black / Silver],GeForce GTX 980,4,1241,1342,267,,,,,,,,,,,,369,Black / Silver
+k01215,PNY VCQK5000MAC-PB [Black / Silver],Quadro K5000,4,706,,267,,,,,,,,,,,,588.02,Black / Silver
+k01216,MSI R5750-MD1G [Black / Silver],Radeon HD 5750,1,700,,,,,,,,,,,,,,117.84,Black / Silver
+k01217,Galaxy 68NPH6DV5ZGX [Black / Silver],GeForce GTX 680,2,1006,,254,,,,,,,,,,,,738,Black / Silver
+k01218,XFX PVT95GYAR2 [Black / Green],GeForce 9500 GT,0.5,550,,167,,,,,,,,,,,,119.99,Black / Green
+k01219,MSI N570GTX-M2D12D5 [Black / Blue],GeForce GTX 570,1.25,732,,267,,,,,,,,,,,,387.62,Black / Blue
+k01220,MSI R6850-PM2D1GD5/OC,Radeon HD 6850,1,820,,,,,,,,,,,,,,206.7,
+k01221,PNY VCQ4000MAC-PB [Black / Silver],Quadro 4000,2,,,,,,,,,,,,,,,221.01,Black / Silver
+k01222,Gigabyte WINDFORCE 2X [Black],Radeon R9 285,2,973,,263,,,,,,,,,,,,243.89,Black
+k01223,ATI FirePro W8000 [Black / Red],FirePro W8000,4,900,,279,,,,,,,,,,,,199.96,Black / Red
+k01224,Asus R7265-DC2-2GD5 [Black / Red],Radeon R7 265,2,900,925,233,,,,,,,,,,,,159.72,Black / Red
+k01225,XFX HD-545X-ZAF2 [Black],Radeon HD 5450,1,650,,,,,,,,,,,,,,69.98,Black
+k01226,Asus R9290-4GD5 [Black / Red],Radeon R9 290,4,947,,276,,,,,,,,,,,,448.14,Black / Red
+k01227,Lenovo 0B47392 [Black / Green],Quadro K2000,2,954,,202,,,,,,,,,,,,129.96,Black / Green
+k01228,Asus EAH5850 DIRECTCU TOP/2DIS/1GD5 [Black / Red],Radeon HD 5850,1,765,,241,,,,,,,,,,,,252.4,Black / Red
+k01229,EVGA 012-P3-1578-AR [Black / Red],GeForce GTX 570,1.25,822,,266,,,,,,,,,,,,288.74,Black / Red
+k01230,PowerColor TurboDuo [Black / Red],Radeon R9 280X,3,850,1000,265,,,,,,,,,,,,497.99,Black / Red
+k01231,ATI FirePro V8750 [Black / Red],FirePro V8750,2,750,,254,,,,,,,,,,,,1267.77,Black / Red

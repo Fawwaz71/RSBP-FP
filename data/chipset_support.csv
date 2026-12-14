@@ -1,0 +1,8 @@
+chipset,generation,needs_bios_update,source_url,accessed_date,notes
+B660,Alder Lake,false,,,Manual values copied from proposal: verify and add source
+B660,Raptor Lake,true,,,Manual values copied from proposal: verify and add source
+B760,Alder Lake,false,,,Manual values copied from proposal: verify and add source
+B760,Raptor Lake,false,,,Manual values copied from proposal: verify and add source
+B550,Zen 3,true,,,Manual values copied from proposal: verify and add source
+B650,Zen 4,false,,,Manual values copied from proposal: verify and add source
+B650,Zen 4 X3D,true,,,Manual values copied from proposal: verify and add source
