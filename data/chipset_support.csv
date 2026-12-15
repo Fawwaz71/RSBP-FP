@@ -67,13 +67,13 @@ Z690;Alder Lake;false
 Z690;Raptor Lake;true
 Z690;Raptor Lake Refresh;true
 B760;Alder Lake;false
-B760;Raptor Lake;false
+B760;Raptor Lake;true
 B760;Raptor Lake Refresh;true
 H770;Alder Lake;false
-H770;Raptor Lake;false
+H770;Raptor Lake;true
 H770;Raptor Lake Refresh;true
 Z790;Alder Lake;false
-Z790;Raptor Lake;false
+Z790;Raptor Lake;true
 Z790;Raptor Lake Refresh;true
 H810;Arrow Lake;false
 B860;Arrow Lake;false

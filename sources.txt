@@ -1,0 +1,1044 @@
+DATA SOURCES - PC compatibility knowledge graph (30 parts per type)
+Made: 15 December 2026. Brackets show which Label.property or relationship each source supplies.
+
+====================================================================================================
+1. BASE REFERENCE (the dataset named in the proposal)
+====================================================================================================
+PC Part Dataset - https://github.com/docyx/pc-part-dataset  (MIT license, scraped from PCPartPicker)
+  Taken straight from the dataset:
+   (CPU.name, CPU.tdp)
+   (Motherboard.name, Motherboard.memorySlots, Motherboard.maxMemory, Motherboard HAS_SOCKET, Motherboard HAS_FORM_FACTOR)
+   (RAM.speed, RAM.sticks, RAM.stickSize)  - from the speed column "4,3200" and the modules column "2,8"
+   (GPU.name, GPU.chipset, GPU.length)
+   (PSU.name, PSU.wattage, PSU HAS_PSU_FORM_FACTOR)
+   (Case.name, Case.type)
+   (SSD.capacity)
+   (Cooler.name, Cooler HAS_RADIATOR) - the size column
+  Worked out from the dataset (conversion rules, same as proposal Section 3):
+   (CPU USES_SOCKET)       microarchitecture Zen..Zen 3 -> AM4; Zen 4/Zen 5 -> AM5; Alder/Raptor Lake (Refresh) -> LGA1700; Arrow Lake -> LGA1851
+   (CPU OF_GENERATION)     the microarchitecture; Zen 4 with "X3D" in the name -> exception node "Zen 4 X3D"
+   (Motherboard HAS_CHIPSET) chipset read from the board name (e.g. "MSI PRO B660M-A DDR4" -> B660)
+   (Motherboard SUPPORTS_MEMORY) AM4 -> DDR4; AM5 and LGA1851 -> DDR5; LGA1700 with "DDR4"/"D4" in the name -> DDR4;
+                           other LGA1700 boards typed from the maker page (listed below)
+   (RAM IS_TYPE)           first number of the speed column: 4 -> DDR4, 5 -> DDR5
+   (RAM.name, SSD.name)    dataset name + kit layout / capacity, so that two kits with the same dataset name are told apart
+   (SSD USES_INTERFACE)    "M.2 SATA" -> SATA, every other M.2 interface -> NVMe
+   (SSD HAS_SIZE)          form_factor "M.2-2280" -> 2280
+   (Cooler.type)           a radiator size in the dataset -> liquid, otherwise air
+
+Proposal v12 (our document) - conventions used when typing values:
+   GPU.thickness = smallest of the card dimensions on the maker page; "2-slot" = 40.64 mm.
+   Case maxGpuThickness given only as expansion slots -> slots x 20.32 mm.
+   PSU.length = the depth/length dimension (ATX width is 150 mm).
+   plugs8pin counts PCIe 6+2 plugs; plugs16pin counts 12V-2x6/12VHPWR cables.
+   Case radiator sizes: the sizes the maker lists; for "up to X" the smaller sizes of the same fan width are included.
+   Case limits that grow when a part is removed: two numbers + the part name (Section 4.9).
+   Cooler SUPPORTS_SOCKET only where the cooler mounts out of the box (an extra kit or retrofit bracket = no link).
+   A board slot listed without a name is called M2_1.
+   GPU.requiredSystemPower: the chip maker's value (NVIDIA/AMD), except gpu02, gpu03, gpu05, gpu06, gpu10, gpu12,
+                           where the card maker's own page gives a higher value and that value is used.
+
+====================================================================================================
+2. OTHER SOURCES (values the dataset does not have), per part
+====================================================================================================
+
+--- Motherboard ------------------------------------------------------------------------------------
+mb01  MSI A320M-A PRO
+    https://www.msi.com/Motherboard/A320M-A-PRO/Specification
+        (Motherboard HAS_M2_SLOT: none; storage lists only 4 x SATA ports)
+mb02  ASRock AB350 Pro4
+    https://www.asrock.com/mb/AMD/AB350%20Pro4/index.asp
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb03  MSI X370 GAMING PLUS
+    https://us.msi.com/Motherboard/X370-GAMING-PLUS/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)  [note: single slot, name M2_1 chosen]
+mb04  Gigabyte B450 I AORUS PRO WIFI
+    https://www.gigabyte.com/Motherboard/B450-I-AORUS-PRO-WIFI-rev-10/sp
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)  [note: single slot, name M2_1 chosen]
+mb05  MSI X470 GAMING PLUS
+    https://www.msi.com/Motherboard/X470-GAMING-PLUS/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb06  MSI A520M-A PRO
+    https://in.msi.com/Motherboard/A520M-A-PRO/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb07  MSI B550M PRO-VDH WIFI
+    https://www.msi.com/Motherboard/B550M-PRO-VDH-WIFI/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb08  Gigabyte X570 AORUS ELITE
+    https://www.gigabyte.com/Motherboard/X570-AORUS-ELITE-rev-10/sp
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb09  MSI PRO A620M-E
+    https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb10  MSI PRO B650M-A WIFI
+    https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb11  ASRock B650E PG RIPTIDE WIFI
+    https://pg.asrock.com/mb/AMD/B650E%20PG%20Riptide%20WiFi/index.asp
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb12  MSI PRO X670-P WIFI
+    https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb13  ASRock X670E Steel Legend
+    https://download.asrock.com/Manual/X670E%20Steel%20Legend.pdf
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)  [note: ASRock manual]
+mb14  MSI MEG X670E ACE
+    https://msi.com/Motherboard/MEG-X670E-ACE/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE: M.2_1-M.2_3 2280/2260, M.2_4 22110/2280)
+mb15  MSI PRO B840M-B
+    https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb16  MSI B850 GAMING PLUS WIFI
+    https://www.msi.com/Motherboard/B850-GAMING-PLUS-WIFI/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb17  MSI MAG X870 TOMAHAWK WIFI
+    https://download-2.msi.com/archive/mnu_exe/mb/MAGX870TOMAHAWKWIFI_English.pdf
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)  [note: MSI user guide]
+mb18  MSI MAG X870E TOMAHAWK WIFI
+    https://download-2.msi.com/archive/mnu_exe/mb/MAGX870ETOMAHAWKWIFI_English.pdf
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)  [note: MSI user guide]
+mb19  ASRock H610M-HDV/M.2
+    https://www.asrock.com/mb/Intel/H610M-HDVM.2/
+        (Motherboard SUPPORTS_MEMORY DDR4; M2Slot.name, ACCEPTS_INTERFACE, ACCEPTS_SIZE)
+mb20  MSI PRO B660M-A DDR4
+    https://www.msi.com/Motherboard/PRO-B660M-A-WIFI-DDR4/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)  [note: page of the WIFI DDR4 version of the same board (only Wi-Fi differs); the non-WIFI page was not found]
+mb21  MSI MAG H670 TOMAHAWK WIFI DDR4
+    https://sg.msi.com/Motherboard/MAG-H670-TOMAHAWK-WIFI-DDR4/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)  [note: MSI Singapore page; the www.msi.com page currently shows a different, inconsistent table]
+mb22  ASRock Q670M vPro
+    https://www.asrock.com/MB/Intel/Q670M%20vPro/index.asp
+        (Motherboard SUPPORTS_MEMORY DDR5; M2Slot.name, ACCEPTS_INTERFACE, ACCEPTS_SIZE)
+mb23  ASRock Z690 Phantom Gaming 4/D5
+    https://pg.asrock.com/mb/Intel/Z690%20Phantom%20Gaming%204D5/index.asp
+        (Motherboard SUPPORTS_MEMORY DDR5; M2Slot.name, ACCEPTS_INTERFACE, ACCEPTS_SIZE)
+mb24  MSI PRO B760M-A WIFI DDR4
+    https://www.msi.com/Motherboard/PRO-B760M-A-WIFI-DDR4/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb25  MSI PRO B760M-A WIFI
+    https://www.msi.com/Motherboard/PRO-B760M-A-WIFI/Specification
+        (Motherboard SUPPORTS_MEMORY DDR5; M2Slot.name, ACCEPTS_INTERFACE, ACCEPTS_SIZE)
+mb26  Asus PRIME H770-PLUS D4
+    https://www.asus.com/us/motherboards-components/motherboards/prime/prime-h770-plus-d4/techspec/
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb27  ASRock Z790I Lightning WiFi
+    https://download.asrock.com/Manual/Z790I%20Lightning%20WiFi.pdf
+        (Motherboard SUPPORTS_MEMORY DDR5; M2Slot.name, ACCEPTS_INTERFACE, ACCEPTS_SIZE)  [note: ASRock manual]
+mb28  MSI PRO H810M-B
+    https://www.msi.com/Motherboard/PRO-H810M-B/Specification
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+mb29  ASRock B860I WiFi
+    https://download.asrock.com/Manual/B860I%20WiFi.pdf
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)  [note: ASRock manual]
+mb30  ASRock Z890 Pro RS
+    https://www.asrock.com/mb/Intel/Z890%20Pro%20RS/index.asp
+        (M2Slot.name, M2Slot ACCEPTS_INTERFACE, M2Slot ACCEPTS_SIZE)
+
+--- GPU --------------------------------------------------------------------------------------------
+gpu01  MSI VENTUS 3X OC (GeForce RTX 4070 SUPER)
+    https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/
+        GPU.power, GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 4070 SUPER cards)
+    https://storage-asset.msi.com/datasheet/vga/in/GeForce-RTX-4070-SUPER-12G-VENTUS-3X-OC.pdf
+        GPU.thickness, GPU.sockets16pin
+gpu02  Asus DUAL EVO (GeForce RTX 4070 SUPER)
+    https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/
+        GPU.power, GPU.min16pinWatts, GPU.adapter8pin (RTX 4070 SUPER cards)
+    https://www.asus.com/hk-en/motherboards-components/graphics-cards/dual/dual-rtx4070s-12g-evo/techspec/
+        GPU.thickness (227.2 x 123.24 x 49.6 mm), GPU.sockets16pin, GPU.requiredSystemPower (Recommended PSU 750W)
+gpu03  Gigabyte AORUS MASTER (GeForce RTX 4070 SUPER)
+    https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/
+        GPU.power, GPU.min16pinWatts, GPU.adapter8pin (RTX 4070 SUPER cards)
+    https://www.gigabyte.com/Graphics-Card/GV-N407SAORUS-M-12GD/sp
+        GPU.thickness (L=342 W=153 H=70.6 mm), GPU.sockets16pin, GPU.requiredSystemPower (Recommended PSU 700W)
+gpu04  MSI VENTUS 3X OC (GeForce RTX 4070 Ti SUPER)
+    https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/
+        GPU.power, GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 4070 Ti SUPER cards)
+    https://storage-asset.msi.com/datasheet/vga/ca/GeForce-RTX-4070-Ti-SUPER-16G-VENTUS-3X-OC.pdf
+        GPU.thickness, GPU.sockets16pin
+gpu05  Asus TUF GAMING (GeForce RTX 4070 Ti SUPER)
+    https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/
+        GPU.power, GPU.min16pinWatts, GPU.adapter8pin (RTX 4070 Ti SUPER cards)
+    https://www.asus.com/us/motherboards-components/graphics-cards/tuf-gaming/tuf-rtx4070tis-16g-gaming/techspec/
+        GPU.thickness (305 x 138 x 65 mm), GPU.sockets16pin (1 x 16-pin), GPU.requiredSystemPower (Recommended PSU 750W)
+gpu06  Gigabyte WINDFORCE OC (GeForce RTX 4070 Ti SUPER)
+    https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/
+        GPU.power, GPU.min16pinWatts, GPU.adapter8pin (RTX 4070 Ti SUPER cards)
+    https://www.gigabyte.com/at/Graphics-Card/GV-N407TSWF3OC-16GD/sp
+        GPU.thickness (L=261 W=126 H=50 mm), GPU.requiredSystemPower (Recommended PSU 750W)
+    https://www.gigabyte.com/Graphics-Card/GV-N407TSWF3OC-16GD/sp
+        GPU.sockets16pin (16 pin *1)
+gpu07  NVIDIA Founders Edition (GeForce RTX 4080)
+    https://www.nvidia.com/content/geforce-gtx/GeForce_RTX_4080_QSG_Rev1.pdf
+        GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 4080 cards)
+    https://www.nvidia.com/en-us/geforce/news/gfecnt/202211/geforce-rtx-4080-out-now/
+        GPU.power (RTX 4080 cards)
+    https://www.nvidia.com/content/geforce-gtx/GeForce_RTX_4080_QSG_Rev1.pdf
+        GPU.thickness (304 x 137 x 61 mm), GPU.sockets16pin
+gpu08  Asus TUF GAMING (GeForce RTX 4080)
+    https://www.nvidia.com/content/geforce-gtx/GeForce_RTX_4080_QSG_Rev1.pdf
+        GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 4080 cards)
+    https://www.nvidia.com/en-us/geforce/news/gfecnt/202211/geforce-rtx-4080-out-now/
+        GPU.power (RTX 4080 cards)
+    https://www.asus.com/us/motherboards-components/graphics-cards/tuf-gaming/tuf-rtx4080-16g-gaming/techspec/
+        GPU.thickness (348.2 x 150 x 72.6 mm), GPU.sockets16pin (1 x 16-pin)
+gpu09  MSI VENTUS 3X (GeForce RTX 4080)
+    https://www.nvidia.com/content/geforce-gtx/GeForce_RTX_4080_QSG_Rev1.pdf
+        GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 4080 cards)
+    https://www.nvidia.com/en-us/geforce/news/gfecnt/202211/geforce-rtx-4080-out-now/
+        GPU.power (RTX 4080 cards)
+    https://us.msi.com/Graphics-Card/GeForce-RTX-4080-16GB-VENTUS-3X/Specification
+        GPU.thickness (322 x 136 x 63 mm), GPU.sockets16pin (16pin x 1)
+gpu10  XFX Mercury OC RGB V2 (Radeon RX 9070 XT)
+    https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html
+        GPU.power (RX 9070 XT cards)
+    https://www.xfxforce.com/shop/xfx-mercury-amd-radeon-rx-9070xt-oc-gaming-edition-with-rgb
+        GPU.thickness (36 x 15.5 x 7.2 cm), GPU.sockets8pin (3x PCI-E 8 pin), GPU.requiredSystemPower (Minimum Power Supply Requirement: 850 watt)  [note: XFX page for the Mercury OC Gaming Edition with RGB (RX-97TRGBBB9); XFX does not list a separate V2 page]
+gpu11  Sapphire PULSE (Radeon RX 9070 XT)
+    https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html
+        GPU.power, GPU.requiredSystemPower (RX 9070 XT cards)
+    https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-9070-xt-16g-gddr6
+        GPU.thickness (320 x 120.25 x 61.6 mm), GPU.sockets8pin (2 x 8-pin)
+gpu12  Gigabyte GAMING OC (Radeon RX 9070 XT)
+    https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html
+        GPU.power (RX 9070 XT cards)
+    https://www.gigabyte.com/us/Graphics-Card/GV-R9070XTGAMING-OC-16GD/sp
+        GPU.thickness (L=288 W=132 H=56 mm), GPU.sockets8pin (8 pin*3), GPU.requiredSystemPower (Recommended PSU 850W)
+gpu13  MSI VENTUS 2X OC (GeForce RTX 4060)
+    https://www.nvidia.com/en-in/geforce/graphics-cards/40-series/rtx-4060-4060ti/
+        GPU.power, GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 4060 cards)
+    https://storage-asset.msi.com/datasheet/vga/global/GeForce-RTX-4060-VENTUS-2X-BLACK-8G-OC.pdf
+        GPU.thickness (199 x 120 x 41 mm), GPU.sockets8pin (8-pin x 1)
+gpu14  Asus DUAL (GeForce RTX 4060)
+    https://www.nvidia.com/en-in/geforce/graphics-cards/40-series/rtx-4060-4060ti/
+        GPU.power, GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 4060 cards)
+    https://www.asus.com/my/motherboards-components/graphics-cards/dual/dual-rtx4060-8g/techspec/
+        GPU.thickness (227.2 x 123.24 x 49.6 mm), GPU.sockets8pin (1 x 8-pin)
+gpu15  Inno3D Compact (GeForce RTX 4060)
+    https://www.nvidia.com/en-in/geforce/graphics-cards/40-series/rtx-4060-4060ti/
+        GPU.power, GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 4060 cards)
+    https://www.inno3d.com/product/inno3d-geforce-rtx-4060-compact
+        GPU.thickness (Length 155, Height 122, Width 39 mm), GPU.sockets8pin (1x PCIe 8-pin)
+gpu16  MSI VENTUS 2X OC (GeForce RTX 3050 6GB)
+    https://www.nvidia.com/en-in/geforce/graphics-cards/30-series/rtx-3050/
+        GPU.power, GPU.requiredSystemPower (RTX 3050 6GB cards)
+    https://www.nvidia.com/en-us/geforce/news/rtx-3050-6gb-out-now.md
+        GPU.sockets6pin/8pin/16pin = 0 (all partner models powered by the PCIe slot only)
+    https://storage-asset.msi.com/datasheet/vga/global/GeForce-RTX-3050-VENTUS-2X-6G-OC.pdf
+        GPU.thickness (189 x 109 x 42 mm); no power connector listed (slot-powered)
+gpu17  Gigabyte WINDFORCE OC (GeForce RTX 3050 6GB)
+    https://www.nvidia.com/en-in/geforce/graphics-cards/30-series/rtx-3050/
+        GPU.power, GPU.requiredSystemPower (RTX 3050 6GB cards)
+    https://www.nvidia.com/en-us/geforce/news/rtx-3050-6gb-out-now.md
+        GPU.sockets6pin/8pin/16pin = 0 (all partner models powered by the PCIe slot only)
+    https://www.gigabyte.com/Graphics-Card/GV-N3050WF2OC-6GD/sp
+        GPU.thickness (L=191 W=111 H=36 mm), sockets all 0 (Power Connectors: N/A)
+gpu18  Palit StormX (GeForce RTX 3050 6GB)
+    https://www.nvidia.com/en-in/geforce/graphics-cards/30-series/rtx-3050/
+        GPU.power, GPU.requiredSystemPower (RTX 3050 6GB cards)
+    https://www.nvidia.com/en-us/geforce/news/rtx-3050-6gb-out-now.md
+        GPU.sockets6pin/8pin/16pin = 0 (all partner models powered by the PCIe slot only)
+    https://www.palit.com/palit/vgapro.php?id=5137&lang=en&pn=NE63050018JE-1070F&tab=sp
+        GPU.thickness (Board Size 162 x 117 x 40 mm); no supplementary power connector listed (70 W card)
+gpu19  NVIDIA Founders Edition (GeForce RTX 5090)
+    https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/
+        GPU.power, GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 5090 cards)
+    https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/
+        GPU.thickness (2-Slot = 2 x 20.32 mm), GPU.sockets16pin
+gpu20  Asus TUF GAMING (GeForce RTX 5090)
+    https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/
+        GPU.power, GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 5090 cards)
+    https://www.asus.com/us/motherboards-components/graphics-cards/tuf-gaming/tuf-rtx5090-32g-gaming/techspec/
+        GPU.thickness (348 x 146 x 72 mm), GPU.sockets16pin (1 x 16-pin)
+gpu21  Gigabyte AORUS MASTER (GeForce RTX 5090)
+    https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/
+        GPU.power, GPU.requiredSystemPower, GPU.min16pinWatts, GPU.adapter8pin (RTX 5090 cards)
+    https://www.gigabyte.com/Graphics-Card/GV-N5090AORUS-M-32GD/sp
+        GPU.thickness (L=360 W=150 H=75 mm), GPU.sockets16pin (16 Pin*1)
+gpu22  Sapphire PULSE (Radeon RX 7600)
+    https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7600.html
+        GPU.power, GPU.requiredSystemPower (RX 7600 cards)
+    https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7600-8g-gddr6
+        GPU.thickness (240 x 107.1 x 44.07 mm), GPU.sockets8pin (1 x 8-pin)
+gpu23  PowerColor Fighter (Radeon RX 7600)
+    https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7600.html
+        GPU.power, GPU.requiredSystemPower (RX 7600 cards)
+    https://powercolor.com/product-detail110.htm
+        GPU.thickness (200 x 111 x 39 mm), GPU.sockets8pin (One 8-pin)
+gpu24  Asus DUAL OC (Radeon RX 7600)
+    https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7600.html
+        GPU.power, GPU.requiredSystemPower (RX 7600 cards)
+    https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rx7600-o8g/techspec/
+        GPU.thickness (245 x 134 x 49 mm)
+    https://www.asus.com/ca-en/product-compare?ProductID=23606&amp%3BLevelId=Motherboards-Components-Graphics-Cards
+        GPU.sockets8pin (Power Connectors 1 x 8-pin)
+gpu25  Sapphire PULSE (Radeon RX 7800 XT)
+    https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7800-xt.html
+        GPU.power, GPU.requiredSystemPower (RX 7800 XT cards)
+    https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7800-xt-16g-gddr6
+        GPU.thickness (280 x 128.75 x 52.57 mm), GPU.sockets8pin (2 x 8-pin)
+gpu26  XFX Speedster QICK 319 Core (Radeon RX 7800 XT)
+    https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7800-xt.html
+        GPU.power, GPU.requiredSystemPower (RX 7800 XT cards)
+    https://www.xfxforce.com/shop/xfx-speedster-qick-319-radeon-tm-rx-7800-xt-core-edition
+        GPU.thickness (33.5 x 13 x 5.2 cm), GPU.sockets8pin (2x PCI-E 8 pin)
+gpu27  Gigabyte GAMING OC (Radeon RX 7800 XT)
+    https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-7000-series/amd-radeon-rx-7800-xt.html
+        GPU.power, GPU.requiredSystemPower (RX 7800 XT cards)
+    https://www.gigabyte.com/Graphics-Card/GV-R78XTGAMING-OC-16GD/sp
+        GPU.thickness (L=302 W=130 H=56 mm), GPU.sockets8pin (8 Pin*2)
+gpu28  Sapphire PULSE ITX PURE (Radeon RX 6500 XT)
+    https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html
+        (GPU.power = Typical Board Power 113 W; GPU.requiredSystemPower = Minimum PSU Recommendation 400 W; reference card 1x6-pin)
+    https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-6500-xt-itx-pure-4g-gddr6
+        (GPU.thickness = smallest of 152.4 x 110.4 x 36.07 mm; GPU.sockets6pin 1)
+gpu29  Gigabyte EAGLE (Radeon RX 6500 XT)
+    https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html
+        (GPU.power = Typical Board Power 113 W; GPU.requiredSystemPower = Minimum PSU Recommendation 400 W; reference card 1x6-pin)
+    https://www.gigabyte.com/ec/Graphics-Card/GV-R65XTEAGLE-4GD/sp
+        (GPU.thickness = H of L=192 W=117 H=38 mm; GPU.sockets6pin: Power Connectors 6 pin*1)
+gpu30  ASRock Phantom Gaming D OC (Radeon RX 6500 XT)
+    https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6500-xt.html
+        (GPU.power = Typical Board Power 113 W; GPU.requiredSystemPower = Minimum PSU Recommendation 400 W; reference card 1x6-pin)
+    https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%206500%20XT%20Phantom%20Gaming%20D%204GB%20OC/
+        (GPU.thickness = smallest of 240 x 129 x 42 mm; GPU.sockets8pin 1)
+
+--- PSU --------------------------------------------------------------------------------------------
+psu01  Apex SL-275TFX
+    https://www.newegg.com/p/2VH-00P9-000Y9
+        (PSU.plugs: listing names only the P4 and 24-pin connectors; no PCIe plug)  [note: retailer listing]
+    https://www.buildcores.com/products/PSU/rm9rr0mqn/Apex-SL-275TFX-TFX-275W-Non-Modular
+        (PSU.length 146 mm; also confirms PCIe 6+2-pin 0, 12VHPWR 0)  [note: third-party parts database; the maker publishes no page]
+psu02  be quiet! TFX Power 3 300
+    https://www.bequiet.com/en/powersupply/2315
+        PSU.length (175 x 85 x 65 mm), PSU.plugs8pin (One PCI express connector)  [note: 300W Bronze variant page; the 300W Gold page (2314) gives the same size and one 6+2 pin PCIe connector]
+psu03  Silverstone TX700-G
+    https://www.silverstonetek.com/es/product/info/power-supplies/TX700Gold/
+        PSU.plugs8pin ("4 x conector PCIE 8 / 6 pin ("350mm / 150mm" x 2)": 4 plugs on 2 cables)
+    https://www.silverstonetek.com/upload/sstedm/tx700-g/TX700-G-Product_Sheet-EN.pdf
+        PSU.length (85 mm (W) x 65 mm (H) x 175 mm (D))
+psu04  be quiet! SFX Power 3 300
+    https://www.bequiet.com/tw/powersupply/2310
+        PSU.length (100 x 125 x 64 mm), PSU.plugs8pin (PCI-E 6+2-pin: 1)
+psu05  Corsair SF600 (2018)
+    https://www.corsair.com/us/en/p/psu/cp-9020182-na/sf-series-sf600-600-watt-80-plus-platinum-certified-high-performance-sfx-psu-cp-9020182-na
+        PSU.length (Dimensions 100mm x 63mm x 125mm)
+    https://assets.corsair.com/image/upload/corsairmedia/sys_master/productcontent/SF_PLATINUM_User_Manual.pdf
+        PSU.plugs8pin (SF600 DC cable listing: PCIe 8 pin (6+2), total connectors 2)
+psu06  Corsair SF750 (2024)
+    https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/sf750sf850sf1000-platinum-atx-31-everything-you-need-to-know/
+        PSU.length (100 x 125 x 63.5 mm), PSU.plugs8pin (PCI-E 6+2: 2), PSU.plugs16pin (12V-2x6: 1)
+    https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/how-to-connect-multiple-12v-2x6-cables-to-a-psu/
+        PSU.watts16pin (SF series uses Type 5; Type 5 12V-2x6 cable 600W)
+psu07  Corsair SF1000 (2024)
+    https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/sf750sf850sf1000-platinum-atx-31-everything-you-need-to-know/
+        PSU.length (100 x 125 x 63.5 mm), PSU.plugs8pin (PCI-E 6+2: 4)
+    https://www.corsair.com/us/en/p/psu/cp-9020257-na/sf-series-sf1000-fully-modular-80-plus-platinum-sfx-power-supply-cp-9020257-na
+        PSU.plugs16pin (PCIe 5.1 12V-2x6 GPU cable included)
+    https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/how-to-connect-multiple-12v-2x6-cables-to-a-psu/
+        PSU.watts16pin (SF series uses Type 5; Type 5 12V-2x6 cable 600W)
+psu08  Lian Li SP850
+    https://lian-li.com/product/sp850/
+        PSU.length ((D)100 mm), PSU.plugs8pin (1 x 6+2 cable + 2 x 6+2 cable = 3), PSU.plugs16pin + watts16pin (12VHPWR x1, 600W)
+psu09  be quiet! SFX L Power
+    https://www.bequiet.com/en-eu/products/sfx-l-power-600w-1
+        (PSU.length = L of 130 x 125 x 64 mm; PSU.plugs8pin 4 x PCI-e 6+2; plugs6pin 0; plugs16pin 0)
+psu10  Silverstone SX1000-LPT
+    https://silverstonetek.com/product.php?pid=965&tno=8&tb=116&area=en
+        (PSU.plugs8pin: 6 x 8/6-pin PCIE connectors; no 12VHPWR)
+    https://www.silverstonetek.com/en/product/info/power-supplies/SX1000Platinum/?location=GB
+        (PSU.length = D of 125 (W) x 63.5 (H) x 130 (D) mm)
+psu11  EVGA 400 N1
+    https://latam.evga.com/products/Specs/PSU.aspx?pn=fe581841-a205-4ac6-937c-5bdd2cd5d684
+        PSU.length (85 x 150 x 140 mm (L)), PSU.plugs8pin + plugs6pin (PCIE 1x 8pin (6+2), 1x 6pin)
+psu12  EVGA 500 W1
+    https://latam.evga.com/Products/Product.aspx?pn=100-W1-0500-KR
+        PSU.plugs8pin (PCIE 2x 8pin (6+2))
+    https://au.evga.com/Products/Product.aspx?pn=100-W1-0500-KR
+        PSU.length (85 x 150 x 140 mm (L))
+psu13  MSI MAG A650BN
+    https://storage-asset.msi.com/datasheet/power-supply/au/MAG-A650BN.pdf
+        PSU.length (140 x 150 x 86 mm; ATX width is 150, so length is 140), PSU.plugs8pin (PCI-E 6+2 x 2), PSU.plugs16pin 0
+psu14  MSI MAG A750BN PCIE5
+    https://storage-asset.msi.com/datasheet/power-supply/us/MAG-A750BN-PCIE5.pdf
+        PSU.length (140 x 150 x 86 mm; ATX width is 150, so length is 140), PSU.plugs16pin + watts16pin (16-pin x 1, 300 W), PSU.plugs8pin (6+2 x 2)
+psu15  MSI MAG A750GL PCIE5
+    https://storage-asset.msi.com/datasheet/power-supply/global/MAG-A750GL-PCIE5.pdf
+        (PSU.length = D of 140 x 150 x 86 mm; PSU.plugs8pin 3 x PCI-E 6+2; PSU.plugs16pin 1; PSU.watts16pin 450)
+psu16  MSI MAG A850GL PCIE5
+    https://www.msi.com/Power-Supply/MAG-A850GL-PCIE5/Specification
+        PSU.length (DxWxH 140 x 150 x 86 mm), PSU.plugs8pin (PCI-E 6+2: 4), PSU.plugs16pin + watts16pin (16 pin: 1 (600W))
+psu17  Corsair HX1500i (2025)
+    https://www.corsair.com/zh/en/explorer/diy-builder/power-supply-units/corsair-hxi-series-2025/
+        PSU.length (200 mm)
+    https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-hxi-series-2025/
+        PSU.length (200 mm), PSU.plugs8pin (5x PCIe 8-pin 6+2), PSU.plugs16pin (2x 8-pin to 12V-2x6 cable)
+    https://www.corsair.com/us/en/p/pc-components-accessories/cp-8920284/600w-pcie-5-0-12v-2x6-type-4-psu-power-cable-cp-8920284
+        PSU.watts16pin (600W 12V-2x6 Type-4 cable; HX1500i listed as compatible)  [note: Corsair's page for this cable type (2x 8-pin Type-4 to 12V-2x6); the HX1500i guide lists "2x 8-pin to 12V-2x6 cable" in the box]
+    https://www.cybenetics.com/evaluations/psus/2733/pdf/  (Cybenetics report, HX1200i ATX v3.1 of the same 2025 series)
+        PSU.watts16pin ("12+2 pin PCIe (650mm) (600W)")
+psu18  Super Flower Leadex Titanium
+    https://www.super-flower.com.tw/products-detail/LEADEX-TI/
+        PSU.length (200mm(L) x 150 x 86), PSU.plugs8pin (PCI-E 6+2 x6), PSU.plugs16pin (Native 12+4 PIN VGA x4) - SF-2800F14HP
+    https://hwbusters.com/psus/super-flower-leadex-2800w-atx-v3-1-psu-review/
+        PSU.watts16pin ("4x PCIe 12+4 pin (600W)" for the 2800W model)
+psu19  SeaSonic PRIME PX-2200 ATX 3 (2024)
+    https://seasonic.com/product/atx3-prime-px-2200/
+        PSU.length (210 mm (L)), PSU.plugs8pin (PCIe 8/6 pins: 4 cables), PSU.plugs16pin (2 native 12V-2x6 + 2 2x8-pin to 12V-2x6)
+    https://seasonic.com/insights/seasonic-psu-for-high-powered-graphics-cards/
+        PSU.watts16pin (Seasonic 12V-2x6 connectors deliver up to 600 W per cable)
+psu20  Corsair RM850x (2024)
+    https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/rmx-atx-31-psus-cable-compatibility/
+        PSU.plugs8pin (3x PCIe 8-pin 6+2), PSU.plugs16pin (native 12V-2x6)
+    https://www.corsair.com/us/en/explorer/diy-builder/power-supply-units/corsair-rmx-series/
+        PSU.length (Length 160mm)
+    https://hwbusters.com/psus/corsair-rm850x-atx-v3-1-psu-review/  (Hardware Busters lab review of the RM850x ATX v3.1)
+        PSU.watts16pin ("High Power Connectors: 2x EPS (2x cables), 3x PCIe 6+2 pin (3x cables), 1x PCIe 12+2 pin (600W)")  [note: Corsair's own pages give no wattage for the included cable; TweakTown's review says 300W but also says all four sense pins are present]
+psu21  Corsair RM1000x (2024)
+    https://www.corsair.com/us/en/p/psu/cp-9020271-na/rmx-series-rm1000x-fully-modular-power-supply-cp-9020271-na
+        PSU.length (160x150x86), PSU.plugs8pin (4x PCIe 8-pin 6+2), PSU.plugs16pin + watts16pin (native 12V-2x6 rated 600W)
+psu22  Corsair RM750e (2025)
+    https://www.corsair.com/ww/en/p/psu/cp-9020295-in/rme-series-rm750e-fully-modular-low-noise-atx-power-supply-in-cp-9020295-in
+        PSU.length (Dimensions 140x150x86), PSU.plugs8pin (PCIe Connector: 3)
+    https://www.corsair.com/us/en/p/psu/cp-9020295-na/rme-series-rm750e-fully-modular-low-noise-atx-power-supply-cp-9020295-na
+        PSU.plugs16pin + watts16pin (native 600W 12V-2x6 GPU connector)
+psu23  Corsair RM650 (2019)
+    https://corsair.com/ww/en/Categories/Products/Power-Supply-Units/Power-Supply-Units-Advanced/RM-Series%E2%84%A2-80-PLUS-Gold-Power-Supplies/p/CP-9020194-UK
+        (PSU.length = 160 of 150 x 86 x 160 mm; PSU.plugs8pin: PCIe Connector 4)  [note: conflict: the US page of the same SKU lists 3 PCIe cables x 2 = 6 connectors, but its power table shows the RM750 part number, so the UK tech-spec value 4 was used]
+psu24  Corsair CX650M (2021)
+    https://www.corsair.com/us/en/p/psu/cp-9020221-na/cx-m-series-cx650m-650-watt-80-plus-bronze-semi-modular-atx-psu-cp-9020221-na
+        PSU.length (140mm long), PSU.plugs8pin (1 PCIe 8-pin 6+2 cable with 2 connectors)
+psu25  be quiet! Pure Power 12
+    https://www.bequiet.com/en/powersupply/5678
+        PSU.length (160 x 150 x 86 mm), PSU.plugs8pin (3 PCIe 6+2), PSU.plugs16pin + watts16pin (one 12V-2x6 600W)
+psu26  be quiet! Dark Power 13
+    https://www.bequiet.com/en/powersupply/4043
+        (PSU.length = L of 175 x 150 x 86 mm; PSU.plugs8pin 4 x PCI-e 6+2; PSU.plugs16pin: native 12VHPWR connector) [850W model]
+    https://www.bequiet.com/en/accessories/4759
+        (PSU.watts16pin 600: be quiet! 12V-2x6/12VHPWR cable rated for 600W, compatible from Dark Power 13 series) [inferred: the PSU page did not show the 12VHPWR watt figure]
+psu27  NZXT C650 (2022)
+    https://nzxt.com/en-NZ/product/c650
+        (PSU.length = 150 of 150 x 150 x 86 mm; PSU.plugs8pin: 6+2-pin PCIe power 4; no 16-pin)
+psu28  Cooler Master MWE BRONZE 550 V3
+    https://www.coolermaster.com/en-global/products/mwe-bronze-550-v3.html
+        PSU.length (L x W x H 140 x 150 x 86 mm), PSU.plugs8pin (PCI-e 6+2 Pin Connectors 2)
+psu29  NZXT C850 (2024)
+    https://nzxt.com/products/c850-gold-atx
+        PSU.length (Depth 160 mm), PSU.plugs8pin (3x 8-pin 6+2), PSU.plugs16pin + watts16pin (1x 16-pin 12V-2x6, up to 600 W)  [note: C850 Gold ATX 3.1]
+psu30  Thermaltake Smart
+    https://thermaltake.com/products/smart-500w-ps-spd-0500npcwxx-w
+        PSU.length (150 x 86 x 140mm(D)), PSU.plugs8pin (PCIe (6+2Pin) X 2)  [note: Smart 500W PS-SPD-0500NPCWxx-W]
+
+--- Case -------------------------------------------------------------------------------------------
+case01  Corsair 4000D Airflow
+    https://www.corsair.com/us/en/p/pc-cases/cc-9011200-ww/4000d-airflow-tempered-glass-mid-tower-atx-case-black-cc-9011200-ww
+        Case.maxGpuLength (360mm), Case.maxCoolerHeight (170mm), Case.maxGpuThickness (7 horizontal slots x 20.32)
+    https://www.corsair.com/us/en/p/pc-cases/cc-9011201-ww/4000d-airflow-tempered-glass-mid-tower-atx-case-white-cc-9011201-ww
+        FITS_FORM_FACTOR (Mini-ITX, MicroATX, ATX, E-ATX), FITS_RADIATOR (120, 140, 240, 280, 360mm), FITS_PSU (ATX)
+    https://www.newegg.com/black-corsair-4000d-atx-mid-tower/p/N82E16811139154
+        Case.maxPsuLength 180 + maxPsuLengthRemoved 220 + psuRemovablePart (180 mm (220mm If HDD Cage Removed))  [note: retailer listing; Corsair page gives only 220 mm]
+case02  Corsair 5000D AIRFLOW
+    https://www.corsair.com/us/en/p/pc-cases/cc-9011211-ww/5000d-airflow-tempered-glass-mid-tower-atx-pc-case-white-cc-9011211-ww
+        (Case.maxGpuLength 420, maxCoolerHeight 170, 7 horizontal slots; FITS_FORM_FACTOR incl. E-ATX; FITS_PSU ATX)  [note: "GPU up to 400mm" on the same page is a marketing bullet; Tech Specs 420 used. The page's Tech Specs give PSU 250 mm, Corsair's spec sheet and explorer table give 225 mm; 225 used (safer)]
+    https://manuals.plus/corsair/cc-9011243-ww-5000d-rgb-airflow-mid-tower-true-white-manual  (copy of Corsair's 5000D RGB AIRFLOW spec sheet, same chassis)
+        (Case.maxPsuLength: "Max PSU length: 225mm")
+    https://www.corsair.com/us/en/explorer/diy-builder/cases/corsair-4000-5000-and-7000-series-pc-cases/
+        (Case FITS_RADIATOR 120, 140, 240, 280, 360; Case.maxPsuLength 225)
+case03  Lian Li LANCOOL 216
+    https://lian-li.com/product/lancool-216/
+        Case.maxGpuLength (392mm), Case.maxCoolerHeight (180.5mm), Case.maxPsuLength (ATX under 220mm), Case.maxGpuThickness (7 slots x 20.32), FITS_FORM_FACTOR (E-ATX/ATX/Micro-ATX/Mini-ITX), FITS_RADIATOR (front/top 360/280/240, bottom 240), FITS_PSU (ATX)
+case04  NZXT H5 Flow (2024)
+    https://support.nzxt.com/hc/de/articles/40225168535451-H5-Flow-2024-Spezifikationen
+        Case.maxGpuLength (GPU Laenge bis zu 410 mm), Case.maxCoolerHeight (CPU-Kuehler Hoehe bis zu 170 mm), Case.maxPsuLength (PSU Laenge bis zu 200 mm), Case.maxGpuThickness (expansion slots Standard 7 x 20.32), FITS_FORM_FACTOR (E-ATX, ATX, Micro-ATX, Mini-ITX), FITS_RADIATOR (front bis zu 360 mm on 120 mm base / bis zu 280 mm on 140 mm base; top bis zu 240 mm on 120 mm base)
+    https://nzxt.com/en-intl/products/h5-flow
+        FITS_PSU (Power Supply Type: ATX)
+    https://nzxt.com/en-intl/products/h5-flow?bt=1
+        FITS_RADIATOR (FAQ: "Front: up to 360 mm on a 120 mm base, or up to 280 mm on a 140 mm base"; "Top: up to 240 mm on a 120 mm base"; smaller sizes of the same fan width included -> 120|140|240|280|360)
+case05  NZXT H9 Flow (2023)
+    https://support.nzxt.com/hc/en-us/articles/37840024628891-H9-2023-Series-Specs
+        (Case.maxGpuLength 435, maxCoolerHeight 165, maxPsuLength 200, 7 slots; FITS_FORM_FACTOR ATX/mATX/ITX; FITS_RADIATOR front up to 360 (120), top/bottom up to 360 (120) or 280 (140), rear 120)
+    https://checkout.nzxt.com/products/h9-flow-rgb
+        (Case FITS_PSU ATX: Power Supply Type ATX, H9 Flow family page)
+case06  Fractal Design North
+    https://www.fractal-design.com/app/uploads/2022/12/North-Manual-V1.2.pdf
+        Case.maxGpuLength (355 mm), Case.maxCoolerHeight (170 mm), Case.maxPsuLength 155 + maxPsuLengthRemoved 255 (1 HDD tray 255 mm, 2 HDD trays 155 mm), FITS_PSU (ATX)
+    https://www.fractal-design.com/products/cases/north/north-xl/
+        FITS_RADIATOR (North: front 120,140,240,280,360; top 120,240; rear 120)
+    https://www.fractal-design.com/products/cases/north/north/
+        Case.maxGpuThickness (Expansion slots 7 x 20.32), FITS_FORM_FACTOR (ATX, Micro ATX, Mini ITX)
+case07  Fractal Design Define 7 Compact
+    https://assets.fractal-design.com/files/uxzbxy2o/production/8fa5c4a895a4a65a8fbdc43f1ee97fbde4853b35.pdf
+        (Case.maxGpuLength 341 with front fans, maxGpuLengthRemoved 360 without front fan; maxPsuLength 165 with HDD cage, 200 without; maxCoolerHeight 169; FITS_FORM_FACTOR ATX/mATX/ITX; FITS_PSU ATX; FITS_RADIATOR front 360 max/280, top 240, rear/bottom 120)  [note: Fractal user guide; 7 expansion slots x 20.32 = 142.24 mm]
+case08  Phanteks XT PRO
+    https://phanteks.com/product/xt-pro-black/
+        Case.maxGpuLength (415 mm), Case.maxCoolerHeight (184 mm), Case.maxPsuLength (270 mm), Case.maxGpuThickness (PCI Slots 7 x 20.32), FITS_FORM_FACTOR (E-ATX, ATX, Micro-ATX, Mini-ITX), FITS_RADIATOR (top max 360, front max 240, rear 120; 120-mm radiators only)  [note: Phanteks does not name the PSU form factor]
+    https://www.ldlc.com/en/product/PB00607373.html  (retailer listing)
+        FITS_PSU ("Power format ATX/EPS")
+case09  HYTE Y60
+    https://hyte.com/store/hakos-baelz-y60-case-deskpad-bundle/cs-hyte-y60-hb
+        Case.maxGpuLength (375mm), Case.maxGpuThickness (75mm thick), Case.maxCoolerHeight (160 mm), Case.maxPsuLength (ATX up to 235mm), FITS_FORM_FACTOR (EATX, ATX, mATX, ITX), FITS_RADIATOR (side 120/140/240/280, top 120/240/360, rear 120), FITS_PSU (ATX)
+case10  Lian Li O11 Dynamic EVO
+    https://lian-li.com/product/o11-dynamic-evo/
+        Case.maxGpuLength (426 mm), Case.maxCoolerHeight (167 mm), Case.maxPsuLength (220mm), Case.maxGpuThickness (8 expansion slots x 20.32), FITS_FORM_FACTOR (E-ATX/ATX/M-ATX/ITX), FITS_RADIATOR (top/side 360 or 280, bottom 360)
+    https://lian-li.com/product/o11dergbl/
+        FITS_PSU (PSU SUPPORT: ATX (Under 220mm), O11D EVO RGB edition page)
+case11  Corsair 7000D AIRFLOW
+    https://www.corsair.com/us/en/p/pc-cases/cc-9011219-ww/7000d-airflow-full-tower-atx-pc-case-white-cc-9011219-ww
+        Case.maxGpuLength (450 mm), Case.maxCoolerHeight (190 mm), Case.maxPsuLength (225 mm), Case.maxGpuThickness (8 horizontal slots x 20.32), FITS_RADIATOR (120,140,240,280,360,420,480mm), FITS_PSU (ATX)
+    https://www.corsair.com/us/en/p/pc-cases/cc-9011218-ww/7000d-airflow-full-tower-atx-pc-case-black-cc-9011218-ww
+        FITS_FORM_FACTOR (Mini-ITX | MicroATX | ATX | E-ATX)
+case12  Fractal Design Define 7 XL
+    https://www.fractal-design.com/products/cases/define-series/define-7-xl/define-7-xl-black-solid/
+        Case.maxGpuLength (530 mm), Case.maxCoolerHeight (185 mm), Case.maxPsuLength (250 mm), FITS_FORM_FACTOR (E-ATX, ATX, Micro ATX, Mini ITX, ...), FITS_RADIATOR (top/front 120-480, bottom 120-280, rear 120), FITS_PSU (ATX)
+    https://www.fractal-design.com/products/cases/define-series/define-7-xl/define-7-xl-black-light-tg/
+        Case.maxGpuThickness (Expansion slots 9 x 20.32)
+case13  Phanteks Enthoo Pro Tempered Glass
+    https://phanteks.com/product/enthoo-pro-tg/
+        (Case.maxGpuLength 347 with HDD cage, maxGpuLengthRemoved 472; maxCoolerHeight 185; maxPsuLength 318; 8 PCI slots -> 162.56 mm; FITS_FORM_FACTOR SSI-EEB/E-ATX/ATX/mATX/ITX; FITS_RADIATOR 120: top 360, front/bottom 240; 140: top 420, front/bottom 140)  [note: page names no PSU form factor; ATX assumed (flag)]
+case14  Fractal Design Pop Air
+    https://fractal-design.com/products/cases/pop/pop-air/black-solid
+        (Case.maxGpuLength, maxCoolerHeight, maxPsuLength, maxGpuThickness = 7 slots x 20.32; FITS_FORM_FACTOR; FITS_PSU; FITS_RADIATOR top 120/240, front 120/240/280, rear 120)
+case15  Cooler Master MasterBox Q300L
+    https://www.coolermaster.com/en-global/products/masterbox-q300l.html
+        Case.maxGpuLength (GFX 360mm), Case.maxCoolerHeight (159mm), Case.maxPsuLength (160mm), Case.maxGpuThickness (Expansion Slots 4 x 20.32), FITS_FORM_FACTOR (Mini-ITX, Micro-ATX), FITS_RADIATOR (front 120/240, rear 120)
+    https://www.coolermaster.com/en-us/products/masterbox-q300l-white.html
+        FITS_PSU (Minimized Dimension with ATX PSU Support)
+case16  Lian Li A3-mATX
+    https://lian-li.com/product/a3-matx/
+        Case.maxGpuLength (Max 415mm), Case.maxCoolerHeight (Max 165mm), Case.maxPsuLength (Max 220mm), Case.maxGpuThickness (4-slot GPU = 4 x 20.32; 61 mm with a bottom fan), FITS_FORM_FACTOR (M-ATX/ITX), FITS_RADIATOR (top 360/240, side 360/280/240, bottom 240), FITS_PSU (ATX/SFX/SFX-L)
+case17  Cooler Master MasterBox MB311L ARGB
+    http://us.coolermaster.com/product/Detail/case/MasterBox-Series/masterbox-mb311l-argb.html
+        Case.maxCoolerHeight (166mm), Case.maxPsuLength 140 (HDD cage in backmost position) + maxPsuLengthRemoved 325 (w/o front radiator & HDD cage), Case.maxGpuThickness (Expansion Slots 4 x 20.32), FITS_FORM_FACTOR (Micro ATX, Mini ITX), FITS_RADIATOR (front 120, 140, 240, 280)
+    https://www.coolermaster.com/en-au/products/masterbox-mb311l-argb-2021.html
+        FITS_RADIATOR (Front 120/140/240/280mm, Top 120/240mm, Rear 120mm)
+    https://www.coolermaster.com/en-global/products/masterbox-mb311l/  (MasterBox MB311L, same chassis)
+        FITS_PSU (Power Supply Support ATX)
+    http://us.coolermaster.com/product/Detail/case/micro-atx/masterbox-mb311l-argb.html
+        Case.maxGpuLength (up to a 344mm graphics card)
+case18  Fractal Design Pop Mini Air
+    https://www.fractal-design.com/products/cases/pop/pop-mini-air/rgb-white-tg-clear/
+        Case.maxGpuLength (365 mm), Case.maxCoolerHeight (170 mm), Case.maxPsuLength (150 mm), Case.maxGpuThickness (Expansion slots 4 x 20.32), FITS_FORM_FACTOR (mATX / Mini ITX), FITS_RADIATOR (front up to 240, top up to 240, rear 120), FITS_PSU (ATX)
+case19  Fractal Design Node 304
+    https://www.fractal-design.com/products/cases/node/node-304/white/
+        Case.maxGpuLengthRemoved (310 mm; unused mounting brackets can be removed), Case.maxGpuThickness (GPU max thickness 45 mm), Case.maxCoolerHeight (165 mm), Case.maxPsuLength + FITS_PSU (ATX up to 160 mm), FITS_FORM_FACTOR (Mini ITX, Mini DTX)  [note: FITS_RADIATOR: Fractal says it accommodates single-fan water cooling systems; 120/140 taken from that, sizes not listed]
+    https://manualslib.mx/manual/813378/Fractal-Node-304.html?page=4  (copy of Fractal's Node 304 manual V2, spec table)
+        Case.maxGpuLength ("GPU max length 310 mm with two HDD trays installed, 170 mm with three HDD trays installed"; 170 = all three trays installed)
+case20  Corsair 2000D AIRFLOW
+    https://www.corsair.com/us/en/p/weeklydeals/cc-9011247-ww/2000d-rgb-airflow-mini-itx-pc-case-white-cc-9011247-ww
+        Case.maxGpuLength (365), Case.maxPsuLength (130), Case.maxGpuThickness (Case Expansion Slots 3 x 20.32), FITS_FORM_FACTOR (Mini-ITX), FITS_RADIATOR (120, 140, 240, 280, 360mm), FITS_PSU (SFX)  [note: 2000D RGB AIRFLOW page (same chassis); its Tech Specs say CPU cooler 165mm, Corsair's quick start guide says 90mm; 90 used]
+    https://www.corsair.com/us/en/explorer/diy-builder/cases/corsair-2000d-airflow-case/  (Corsair quick start guide)
+        Case.maxCoolerHeight ("Maximum CPU height 90mm")
+case21  Fractal Design Ridge PCIe 4.0
+    https://www.fractal-design.com/products/cases/ridge-series/ridge/ridge-pcie-4-0-white/
+        Case.maxGpuLength (335 mm), Case.maxGpuThickness (57 mm), Case.maxCoolerHeight (70 mm), Case.maxPsuLength (130 mm), FITS_FORM_FACTOR (m-ITX), FITS_RADIATOR (side 120), FITS_PSU (SFX, SFX-L)  [note: side 120 radiator only with GPUs up to 175 mm long (product sheet)]
+case22  Fractal Design Meshify 2 Nano
+    https://www.fractal-design.com/products/cases/meshify/meshify-2-nano/
+        Case.maxGpuLength (331 mm; 306 mm with front fan), Case.maxGpuThickness (57 mm / 2.8 slot), Case.maxCoolerHeight (167 mm), Case.maxPsuLength 165 + maxPsuLengthRemoved 200 (without HDD-tray and modular air duct), FITS_RADIATOR (front radiators up to 280 mm)
+    https://www.fractal-design.com/products/cases/meshify-series/meshify-2-nano/meshify-2-nano-black-tg-dark-tint/
+        FITS_FORM_FACTOR (Mini ITX), FITS_PSU (ATX)
+case23  Cooler Master MasterBox NR200P
+    https://www.coolermaster.com/en-global/products/masterbox-nr200p.html
+        Case.maxGpuLength (L: 330mm), Case.maxGpuThickness (W: 60mm triple slot), Case.maxCoolerHeight (155mm vented panel), Case.maxPsuLength (Clearance - PSU 130mm), FITS_FORM_FACTOR (Mini-ITX, Mini-DTX), FITS_RADIATOR (left side 120/140/240/280; rear 92; bottom 120/240), FITS_PSU (SFX, SFX-L)
+case24  Fractal Design Terra
+    https://assets.fractal-design.com/files/uxzbxy2o/production/391efea65d814bee3d8774ce5cab5d10d8719c7c.pdf
+        Configured for Max GPU: Case.maxGpuLength (322 mm), Case.maxGpuThickness (GPU max width 72 mm), Case.maxCoolerHeight (48 mm), Case.maxPsuLength (130 mm), FITS_FORM_FACTOR (mITX), FITS_PSU (SFX-L/SFX), FITS_RADIATOR (1x 120 mm)  [note: adjustable spine: 62 mm GPU width if card height 131-145 mm; Max-CPU-cooler setting gives 77 mm cooler but only 43 mm GPU width]
+case25  Fractal Design Node 202
+    https://www.fractal-design.com/app/uploads/2019/07/NODE-202-PS.pdf  (now redirects to https://assets.fractal-design.com/files/uxzbxy2o/production/12f6d906af84749b5b3ab7cb6f616e065bf651e9.pdf)
+        Case.maxGpuLength + Case.maxGpuThickness ("Maximum dimension of graphics card: 310x145x47mm (LxHxD)"; depth 47 = thickness), Case.maxCoolerHeight (56 mm), Case.maxPsuLength + FITS_PSU (SFX up to 130 mm), FITS_FORM_FACTOR (Mini-ITX); no radiator support listed  [note: Fractal support: GPU width limited to 50 mm with a 10 mm fan, 35 mm with a 25 mm fan]
+case26  Corsair 3000D AIRFLOW
+    https://www.corsair.com/us/en/explorer/diy-builder/cases/3000d-airflow-mid-tower-case/
+        (Case.maxGpuLength 360, maxCoolerHeight 170, maxPsuLength 180, maxPsuLengthRemoved 220 w/o HDD cage)
+    https://www.corsair.com/us/en/p/pc-cases/cc-9011251-ww/3000d-tempered-glass-mid-tower-black-cc-9011251-ww
+        (Case FITS_PSU ATX; 7 horizontal slots -> maxGpuThickness 142.24; FITS_RADIATOR 120, 140, 240, 280, 360)
+    https://www.corsair.com/us/en/explorer/diy-builder/cases/3000-series-vs-4000-series-whats-the-difference/
+        (Case FITS_FORM_FACTOR Mini ITX, Micro ATX, ATX; no E-ATX, unlike the 4000 series)
+case27  Silverstone SUGO 17
+    https://www.manualslib.com/manual/3249753/Silverstone-Sugo-17.html  (SilverStone manual)
+        Case.maxGpuLength (p.38 "Maximum clearance for graphics card is 400mm depth and 174mm width"), Case.maxCoolerHeight (p.32 170mm; p.33 "With side fan/radiator bracket installed, CPU cooler height limitation decreases to 158mm"; 158 used), Case.maxPsuLength (p.37 "The total depth for motherboard with PSU is recommended to a maximum of 385mm")
+    https://global.microless.com/product/silverstone-sugo-17-mini-itx-computer-case-3x-120mm-black-pre-installed-fans-up-to-dual-360mm-radiator-support-up-to-11-fans-4-expansion-slot-plastic-steel-aluminum-material-black-sst-sg17b/  (retailer copy of the SilverStone spec)
+        Case.maxGpuThickness (Expansion Slots 4 x 20.32), Case.maxCoolerHeight (CPU Cooler Limitation 158mm), Case.maxPsuLength ("Micro-ATX configuration: 140mm Mini-ITX/Mini-DTX configuration: 215mm"; 140 used, safe for both boards), FITS_RADIATOR (Top 120/140/240/280/360mm, Side Right 120/240/360mm), FITS_PSU (Standard PS2 (ATX) / SFX / SFX-L)
+    https://www.silverstonetek.com/en/product/info/computer-chassis/sugo_17/
+        FITS_FORM_FACTOR (Micro-ATX / Mini-ITX / Mini-DTX)
+case28  Thermaltake Level 20 VT
+    https://thermaltake.com/products/level-20-vt
+        Case.maxCoolerHeight (185mm), Case.maxGpuLength (VGA 350mm), Case.maxPsuLength (200mm with bottom fan), Case.maxGpuThickness (Expansion Slots 5 x 20.32), FITS_FORM_FACTOR (Mini ITX, Micro ATX), FITS_PSU (Standard PS2 PSU)
+    https://www.thermaltake.com/level-20-vt.html
+        FITS_RADIATOR (280mm, 240mm, 140mm and 120mm radiators)
+case29  Cooler Master Elite 344
+    https://www.coolermaster.com/en-global/products/elite-344-usb2.html
+        Case.maxGpuLength 250 (w/ the 2nd HDD cage) + maxGpuLengthRemoved 363 (w/o the 2nd HDD cage), Case.maxCoolerHeight (148mm)
+    https://www.coolermaster.com/en-global/products/elite-344-usb3.html
+        FITS_FORM_FACTOR (Micro ATX), FITS_PSU (top mount)
+    https://www.multitronic.fi/en/products/3465079
+        Case.maxPsuLength (27 cm), Case.maxGpuThickness (4 expansion slots x 20.32)  [note: retailer listing; Mini ITX support from alza listing (m.alza.hu); no radiator support listed]
+case30  Thermaltake Core X5
+    https://www.thermaltake.com/core-x5.html
+        Case.maxCoolerHeight (230mm), Case.maxGpuLength 330 (with ODD Cage) + maxGpuLengthRemoved 480 (without ODD Cage), Case.maxPsuLength (220mm with bottom fan), FITS_FORM_FACTOR (Mini ITX, Micro ATX, ATX, Extend ATX), FITS_RADIATOR (front 3x120/2x140, top 6x120/4x140, rear 120/140, sides 3x120)
+    https://thermaltake.com/products/core-x5-tempered-glass-edition
+        Case.maxGpuThickness (Expansion Slots 8 x 20.32)  [note: FITS_RADIATOR sizes read from the fan/radiator position list]
+    https://uk.thermaltake.com/core-x5.html
+        FITS_PSU ("PSU Standard PS2 PSU (optional)"; PS2 = ATX)
+
+--- Cooler -----------------------------------------------------------------------------------------
+cool01  Noctua NH-D15
+    https://noctua.at/en/nh-d15/specification
+        (Cooler.height; Cooler SUPPORTS_SOCKET)
+cool02  Noctua NH-D15 G2
+    https://www.noctua.at/en/products/browse/coolers
+        (Cooler.height)
+    https://www.noctua.at/en/compatibility/socket-overview
+        (Cooler SUPPORTS_SOCKET AM5, LGA1700, LGA1851; compatible or upgrade-optional = included in current retail units; NH-L9a-AM4 AM5 = needs upgrade kit, so no link)
+cool03  Thermalright Peerless Assassin 120 SE
+    https://www.thermalright.com/product/peerless-assassin-120-se/
+        (Cooler.height; Cooler SUPPORTS_SOCKET)
+cool04  Thermalright Phantom Spirit 120 SE
+    https://www.thermalright.com/product/phantom-spirit-120-se/
+        (Cooler.height; Cooler SUPPORTS_SOCKET)
+cool05  AMD Wraith Prism
+    https://shop-us-en.amd.com/amd-wraith-prism-thermal-solution/
+        (Cooler.height: 119 x 105 x 93 mm (H); Cooler SUPPORTS_SOCKET AM4)
+    https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7700.html
+        (Cooler SUPPORTS_SOCKET AM5: the AM5 Ryzen 7 7700 ships with the Wraith Prism)
+cool06  Noctua NH-U12S redux
+    https://www.noctua.at/en/products/nh-u12s-redux/specifications
+        (Cooler.height; Cooler SUPPORTS_SOCKET)
+cool07  Noctua NH-U14S
+    https://www.noctua.at/en/products/browse/coolers
+        (Cooler.height)
+    https://www.noctua.at/en/compatibility/socket-overview
+        (Cooler SUPPORTS_SOCKET AM5, LGA1700, LGA1851)
+    http://noctua.at/am4
+        (Cooler SUPPORTS_SOCKET AM4: NH-U14S, NH-U9S include AM4/AM5 parts since 2019; all multi-socket models since 2019 include them)
+cool08  Noctua NH-U9S
+    https://noctua.at/en/nh-u9s/?tab=ccomp
+        (Cooler.height; Cooler SUPPORTS_SOCKET AM4)
+cool09  Noctua NH-L12S
+    https://noctua.at/en/nh-l12s/?tab=ccomp
+        (Cooler.height: 70 mm with the fan under the fins; 86 mm with the fan on top)
+    https://noctua.at/en/nh-l12s/specification
+        (Cooler SUPPORTS_SOCKET: AM5, AM4, LGA1700, LGA1851, ...)
+cool10  Noctua NH-L9a-AM4
+    https://www.noctua.at/en/products/nh-l9a-am4/specifications
+        (Cooler.height; Cooler SUPPORTS_SOCKET AM4 only)
+    https://www.noctua.at/en/support/faqs/which-noctua-cpu-coolers-are-compatible-with-amd-am5
+        (no SUPPORTS_SOCKET AM5: NH-L9a-AM4 is the exception to AM5 compatibility)
+cool11  Noctua NH-L9i-17xx
+    https://www.noctua.at/en/products/browse/coolers
+        (Cooler.height)
+    https://www.noctua.at/en/compatibility/socket-overview
+        (Cooler SUPPORTS_SOCKET LGA1700, LGA1851; AM5 incompatible)
+cool12  be quiet! Dark Rock Pro 5
+    https://www.bequiet.com/en-row/products/dark-rock-pro-5
+        (Cooler.height; Cooler SUPPORTS_SOCKET)
+cool13  be quiet! Dark Rock 5
+    https://www.bequiet.com/en-uk/products/dark-rock-5
+        (Cooler.height: 101 x 136 x 161; Cooler SUPPORTS_SOCKET Intel: 1851 / 1700 / 1200 / 1150 / 1151 / 1155)
+    https://www.bequiet.com/de/cpucooler/5110
+        (Cooler SUPPORTS_SOCKET AMD: AM5 / AM4)
+cool14  be quiet! Pure Rock 2 FX
+    https://www.bequiet.com/en/cpucooler/3739
+        (Cooler.height; Cooler SUPPORTS_SOCKET: Intel list has 1700 but not 1851)
+cool15  Thermalright Assassin X 120 Refined SE
+    https://www.thermalright.com/product/assassin-x-120-refined-se/
+        (Cooler.height; Cooler SUPPORTS_SOCKET)
+cool16  Cooler Master Hyper 212 Black Edition
+    https://www.coolermaster.com/en-us/products/hyper-212-black-edition-with-lga1700.html
+        (Cooler.height; Cooler SUPPORTS_SOCKET: LGA1700, AM4 listed; AM5 marked * because the AM5 bracket is only in later production units, so no AM5 link; LGA1851 not listed)
+cool17  ARCTIC Freezer 36
+    https://www.arctic.de/media/6b/50/57/1709195123/Spec_Sheet_Freezer_36_EN.pdf
+        (Cooler.height; Cooler SUPPORTS_SOCKET)
+cool18  Thermalright AXP90-X47
+    https://www.thermalright.com/product/axp90-x47/
+        (Cooler.height: heatsink 32 mm + 15 mm fan = 47 mm; Cooler SUPPORTS_SOCKET)
+cool19  ID-COOLING IS-55 ARGB
+    https://www.idcooling.com/product/detail?id=307&name=IS-55+ARGB
+        (Cooler.height; Cooler SUPPORTS_SOCKET)
+cool20  NZXT Kraken 120
+    https://support.nzxt.com/hc/en-us/articles/39476207193755-Kraken-120-Specs
+        (Cooler SUPPORTS_SOCKET)
+cool21  Corsair H60 (2018)
+    https://www.corsair.com/us/en/explorer/diy-builder/cpu-coolers/aio-cooler-and-socket-compatibility/
+        (Cooler SUPPORTS_SOCKET AM4/AM5; LGA1700 cell blank, so no link; legacy table lists the H60 without a year)
+cool22  ARCTIC Liquid Freezer III 240
+    https://www.arctic.de/us/Liquid-Freezer-III-240/ACFRE00134A
+        (Cooler SUPPORTS_SOCKET)
+cool23  NZXT Kraken 240
+    https://support.nzxt.com/hc/en-us/articles/47207322896923-Kraken-2023-Specs
+        (Cooler SUPPORTS_SOCKET; Kraken (2023) 240, model RL-KN240-B)
+    https://nzxt.com/en-intl/blogs/news/lga-1851-cooler-compatibility
+        (Cooler SUPPORTS_SOCKET LGA1851: "If your NZXT cooler supports LGA 1700, it supports LGA 1851.")
+cool24  ARCTIC Liquid Freezer III 280
+    https://www.arctic.de/us/blog/compatibility-upgrade-for-liquid-freezer-iii
+        (Cooler SUPPORTS_SOCKET: all Liquid Freezer III models, incl. 280, fit AM5, AM4, LGA1700 ex works and LGA1851)
+cool25  Corsair H115i RGB PLATINUM
+    https://www.corsair.com/us/en/explorer/diy-builder/cpu-coolers/aio-cooler-and-socket-compatibility/
+        (Cooler SUPPORTS_SOCKET AM4/AM5; LGA1700/1851 only with the separate LGA1700 retrofit kit, so no link)
+cool26  ARCTIC Liquid Freezer III Pro 360
+    https://www.arctic.de/us/Liquid-Freezer-III-Pro-360/ACFRE00180A
+        (Cooler SUPPORTS_SOCKET)
+cool27  Corsair iCUE H150i ELITE CAPELLIX XT
+    https://www.corsair.com/us/en/p/cpu-coolers/cw-9060070-ww/icue-h150i-elite-capellix-xt-liquid-cpu-cooler
+        (Cooler SUPPORTS_SOCKET)
+cool28  Lian Li Galahad II Lite Performance
+    https://lian-li.com/product/ga-ii-lite/
+        (Cooler SUPPORTS_SOCKET; GA II Lite 360P performance version)
+cool29  ARCTIC Liquid Freezer III 420
+    https://www.arctic.de/us/Liquid-Freezer-III-420/ACFRE00137A
+        (Cooler SUPPORTS_SOCKET)
+cool30  Corsair iCUE H170i ELITE CAPELLIX XT
+    https://www.corsair.com/us/en/explorer/diy-builder/cpu-coolers/aio-cooler-and-socket-compatibility/
+        (Cooler SUPPORTS_SOCKET)
+
+--- CPU, RAM, SSD ---------------------------------------------------------------------------------
+All values come from the PC Part Dataset (section 1). No other source was needed.
+
+--- BIOS support table (Chipset)-[:SUPPORTS {needsBiosUpdate}]->(CpuGeneration) ----------------
+Rule (proposal 4.4): needsBiosUpdate = true when the CPU generation came out after the chipset; no row = not supported.
+Ryzen series -> generation: 1000 = Zen, 2000 = Zen+, 3000 = Zen 2, 5000 = Zen 3, 7000 = Zen 4 (7000X3D = Zen 4 X3D), 9000 = Zen 5.
+X370   -> Zen                  needsBiosUpdate=false  300-series came out with Ryzen 1000
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+X370   -> Zen+                 needsBiosUpdate=true   Ryzen 2000 (Apr 2018) came after the 300-series (Feb 2017)
+        https://www.amd.com/en/newsroom/press-releases/2018-4-19-2nd-generation-amd-ryzen-desktop-processors-deliv.html
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+X370   -> Zen 2                needsBiosUpdate=true   AMD: "Selective Beta BIOS update needed"
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+X370   -> Zen 3                needsBiosUpdate=true   AMD: "Selective Beta BIOS update needed"
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+B350   -> Zen                  needsBiosUpdate=false  300-series came out with Ryzen 1000
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+B350   -> Zen+                 needsBiosUpdate=true   Ryzen 2000 (Apr 2018) came after the 300-series (Feb 2017)
+        https://www.amd.com/en/newsroom/press-releases/2018-4-19-2nd-generation-amd-ryzen-desktop-processors-deliv.html
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+B350   -> Zen 2                needsBiosUpdate=true   AMD: "Selective Beta BIOS update needed"
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+B350   -> Zen 3                needsBiosUpdate=true   AMD: "Selective Beta BIOS update needed"
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+A320   -> Zen                  needsBiosUpdate=false  300-series came out with Ryzen 1000
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+A320   -> Zen+                 needsBiosUpdate=true   Ryzen 2000 (Apr 2018) came after the 300-series (Feb 2017)
+        https://www.amd.com/en/newsroom/press-releases/2018-4-19-2nd-generation-amd-ryzen-desktop-processors-deliv.html
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+A320   -> Zen 3                needsBiosUpdate=true   AMD: "Selective Beta BIOS update needed" (Ryzen 3000 is marked X for A320: no link)
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+X470   -> Zen                  needsBiosUpdate=false  older generation than the chipset
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+X470   -> Zen+                 needsBiosUpdate=false  400-series came out for Ryzen 2000 (same launch window, spring 2018)
+        https://www.amd.com/en/newsroom/press-releases/2018-4-19-2nd-generation-amd-ryzen-desktop-processors-deliv.html
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+X470   -> Zen 2                needsBiosUpdate=true   Ryzen 3000 (Jul 2019) came after the 400-series (2018)
+        https://en.wikipedia.org/wiki/Zen_2
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+X470   -> Zen 3                needsBiosUpdate=true   Ryzen 5000 (Nov 2020) came after the 400-series; support added by BIOS update
+        https://en.wikipedia.org/wiki/Zen_3
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+B450   -> Zen+                 needsBiosUpdate=false  400-series came out for Ryzen 2000 (same launch window, spring 2018)
+        https://www.amd.com/en/newsroom/press-releases/2018-4-19-2nd-generation-amd-ryzen-desktop-processors-deliv.html
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+B450   -> Zen 2                needsBiosUpdate=true   Ryzen 3000 (Jul 2019) came after the 400-series (2018)
+        https://en.wikipedia.org/wiki/Zen_2
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+B450   -> Zen 3                needsBiosUpdate=true   Ryzen 5000 (Nov 2020) came after the 400-series; support added by BIOS update
+        https://en.wikipedia.org/wiki/Zen_3
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+X570   -> Zen+                 needsBiosUpdate=false  older generation than the chipset (Ryzen 1000 is marked X for X570: no link)
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+X570   -> Zen 2                needsBiosUpdate=false  X570 came out with Ryzen 3000 (Jul 2019)
+        https://en.wikipedia.org/wiki/Zen_2
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+X570   -> Zen 3                needsBiosUpdate=true   Ryzen 5000 (Nov 2020) came after X570 (Jul 2019)
+        https://en.wikipedia.org/wiki/Zen_2
+        https://en.wikipedia.org/wiki/Zen_3
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+B550   -> Zen 2                needsBiosUpdate=false  B550 came out in 2020 while Ryzen 3000 was current (Ryzen 1000/2000 marked X: no link)
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+B550   -> Zen 3                needsBiosUpdate=true   Ryzen 5000 (Nov 2020) came after B550 (2020)
+        https://en.wikipedia.org/wiki/Zen_3
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+A520   -> Zen 2                needsBiosUpdate=false  A520 came out in 2020 while Ryzen 3000 was current (Ryzen 1000/2000 marked X: no link)
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+A520   -> Zen 3                needsBiosUpdate=true   Ryzen 5000 (Nov 2020) came after A520 (2020)
+        https://en.wikipedia.org/wiki/Zen_3
+        https://www.amd.com/en/products/processors/chipsets/am4.html
+        https://en.wikipedia.org/wiki/Socket_AM4
+B650   -> Zen 4                needsBiosUpdate=false  600-series came out with Ryzen 7000 (Sep 2022)
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+B650   -> Zen 4 X3D            needsBiosUpdate=true   X3D chips (Feb 28 / Apr 6, 2023) need a BIOS with AGESA 1.0.0.5c on X670E/X670/B650E/B650
+        https://www.gigabyte.com/Press/News/2069
+        https://www.pcwelt.de/article/1524581/amd-ryzen-9-7950x3d-und-7900x3d-diese-mainboards-benotigen-ein-bios-update.html
+        https://community.amd.com/t5/gaming/a-new-year-starts-with-new-am5-options/ba-p/582404
+B650   -> Zen 5                needsBiosUpdate=true   Ryzen 9000 (Aug 2024) came after the 600-series
+        https://en.wikipedia.org/wiki/Zen_5
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+B650E  -> Zen 4                needsBiosUpdate=false  600-series came out with Ryzen 7000 (Sep 2022)
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+B650E  -> Zen 4 X3D            needsBiosUpdate=true   X3D chips (Feb 28 / Apr 6, 2023) need a BIOS with AGESA 1.0.0.5c on X670E/X670/B650E/B650
+        https://www.gigabyte.com/Press/News/2069
+        https://www.pcwelt.de/article/1524581/amd-ryzen-9-7950x3d-und-7900x3d-diese-mainboards-benotigen-ein-bios-update.html
+        https://community.amd.com/t5/gaming/a-new-year-starts-with-new-am5-options/ba-p/582404
+B650E  -> Zen 5                needsBiosUpdate=true   Ryzen 9000 (Aug 2024) came after the 600-series
+        https://en.wikipedia.org/wiki/Zen_5
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+X670   -> Zen 4                needsBiosUpdate=false  600-series came out with Ryzen 7000 (Sep 2022)
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+X670   -> Zen 4 X3D            needsBiosUpdate=true   X3D chips (Feb 28 / Apr 6, 2023) need a BIOS with AGESA 1.0.0.5c on X670E/X670/B650E/B650
+        https://www.gigabyte.com/Press/News/2069
+        https://www.pcwelt.de/article/1524581/amd-ryzen-9-7950x3d-und-7900x3d-diese-mainboards-benotigen-ein-bios-update.html
+        https://community.amd.com/t5/gaming/a-new-year-starts-with-new-am5-options/ba-p/582404
+X670   -> Zen 5                needsBiosUpdate=true   Ryzen 9000 (Aug 2024) came after the 600-series
+        https://en.wikipedia.org/wiki/Zen_5
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+X670E  -> Zen 4                needsBiosUpdate=false  600-series came out with Ryzen 7000 (Sep 2022)
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+X670E  -> Zen 4 X3D            needsBiosUpdate=true   X3D chips (Feb 28 / Apr 6, 2023) need a BIOS with AGESA 1.0.0.5c on X670E/X670/B650E/B650
+        https://www.gigabyte.com/Press/News/2069
+        https://www.pcwelt.de/article/1524581/amd-ryzen-9-7950x3d-und-7900x3d-diese-mainboards-benotigen-ein-bios-update.html
+        https://community.amd.com/t5/gaming/a-new-year-starts-with-new-am5-options/ba-p/582404
+X670E  -> Zen 5                needsBiosUpdate=true   Ryzen 9000 (Aug 2024) came after the 600-series
+        https://en.wikipedia.org/wiki/Zen_5
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+A620   -> Zen 4                needsBiosUpdate=false  A620 (Mar 31, 2023) came after Ryzen 7000
+        https://pcper.com/2023/03/amd-announces-a620-chipset-for-ryzen-7000-series-cpus/
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+A620   -> Zen 4 X3D            needsBiosUpdate=false  A620 (Mar 31, 2023) came after the first X3D chips (Feb 28, 2023) and AGESA 1.0.0.5c
+        https://pcper.com/2023/03/amd-announces-a620-chipset-for-ryzen-7000-series-cpus/
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.gigabyte.com/Press/News/2069
+        https://www.pcwelt.de/article/1524581/amd-ryzen-9-7950x3d-und-7900x3d-diese-mainboards-benotigen-ein-bios-update.html
+        https://community.amd.com/t5/gaming/a-new-year-starts-with-new-am5-options/ba-p/582404
+A620   -> Zen 5                needsBiosUpdate=true   Ryzen 9000 (Aug 2024) came after A620
+        https://en.wikipedia.org/wiki/Zen_5
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+B840   -> Zen 4                needsBiosUpdate=false  older generation than the 800-series chipset
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+B840   -> Zen 4 X3D            needsBiosUpdate=false  older generation than the 800-series chipset
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+B840   -> Zen 5                needsBiosUpdate=false  800-series (Sep 2024 / Jan 2025) came out for Ryzen 9000 (Aug 2024)
+        https://www.gigabyte.com/Press/News/2225
+        https://www.techpowerup.com/330564/asus-unveils-amd-x870e-b850-and-b840-rog-rog-strix-tuf-gaming-and-prime-motherboards
+        https://en.wikipedia.org/wiki/Zen_5
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+B850   -> Zen 4                needsBiosUpdate=false  older generation than the 800-series chipset
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+B850   -> Zen 4 X3D            needsBiosUpdate=false  older generation than the 800-series chipset
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+B850   -> Zen 5                needsBiosUpdate=false  800-series (Sep 2024 / Jan 2025) came out for Ryzen 9000 (Aug 2024)
+        https://www.gigabyte.com/Press/News/2225
+        https://www.techpowerup.com/330564/asus-unveils-amd-x870e-b850-and-b840-rog-rog-strix-tuf-gaming-and-prime-motherboards
+        https://en.wikipedia.org/wiki/Zen_5
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+X870   -> Zen 4                needsBiosUpdate=false  older generation than the 800-series chipset
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+X870   -> Zen 4 X3D            needsBiosUpdate=false  older generation than the 800-series chipset
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+X870   -> Zen 5                needsBiosUpdate=false  800-series (Sep 2024 / Jan 2025) came out for Ryzen 9000 (Aug 2024)
+        https://www.gigabyte.com/Press/News/2225
+        https://www.techpowerup.com/330564/asus-unveils-amd-x870e-b850-and-b840-rog-rog-strix-tuf-gaming-and-prime-motherboards
+        https://en.wikipedia.org/wiki/Zen_5
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+X870E  -> Zen 4                needsBiosUpdate=false  older generation than the 800-series chipset
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+X870E  -> Zen 4 X3D            needsBiosUpdate=false  older generation than the 800-series chipset
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+X870E  -> Zen 5                needsBiosUpdate=false  800-series (Sep 2024 / Jan 2025) came out for Ryzen 9000 (Aug 2024)
+        https://www.gigabyte.com/Press/News/2225
+        https://www.techpowerup.com/330564/asus-unveils-amd-x870e-b850-and-b840-rog-rog-strix-tuf-gaming-and-prime-motherboards
+        https://en.wikipedia.org/wiki/Zen_5
+        https://en.wikipedia.org/wiki/Socket_AM5
+        https://www.msi.com/Motherboard/pro-a620m-e/Specification
+        https://www.msi.com/Motherboard/PRO-B840M-B/Specification
+        https://www.msi.com/Motherboard/PRO-X670-P-WIFI/Specification
+H610   -> Alder Lake           needsBiosUpdate=false  600-series came out with 12th gen (Alder Lake)
+        https://en.wikipedia.org/wiki/LGA_1700
+H610   -> Raptor Lake          needsBiosUpdate=true   Intel 600 series chipsets require a BIOS update for Raptor Lake-S (13th gen)
+        https://www.intel.com/content/www/us/en/support/articles/000092294/processors.html
+        https://en.wikipedia.org/wiki/LGA_1700
+H610   -> Raptor Lake Refresh  needsBiosUpdate=true   14th gen (Oct 17, 2023) came after the 600-series
+        https://en.wikipedia.org/wiki/Raptor_Lake
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+B660   -> Alder Lake           needsBiosUpdate=false  600-series came out with 12th gen (Alder Lake)
+        https://en.wikipedia.org/wiki/LGA_1700
+B660   -> Raptor Lake          needsBiosUpdate=true   Intel 600 series chipsets require a BIOS update for Raptor Lake-S (13th gen)
+        https://www.intel.com/content/www/us/en/support/articles/000092294/processors.html
+        https://en.wikipedia.org/wiki/LGA_1700
+B660   -> Raptor Lake Refresh  needsBiosUpdate=true   14th gen (Oct 17, 2023) came after the 600-series
+        https://en.wikipedia.org/wiki/Raptor_Lake
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+H670   -> Alder Lake           needsBiosUpdate=false  600-series came out with 12th gen (Alder Lake)
+        https://en.wikipedia.org/wiki/LGA_1700
+H670   -> Raptor Lake          needsBiosUpdate=true   Intel 600 series chipsets require a BIOS update for Raptor Lake-S (13th gen)
+        https://www.intel.com/content/www/us/en/support/articles/000092294/processors.html
+        https://en.wikipedia.org/wiki/LGA_1700
+H670   -> Raptor Lake Refresh  needsBiosUpdate=true   14th gen (Oct 17, 2023) came after the 600-series
+        https://en.wikipedia.org/wiki/Raptor_Lake
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+Q670   -> Alder Lake           needsBiosUpdate=false  600-series came out with 12th gen (Alder Lake)
+        https://en.wikipedia.org/wiki/LGA_1700
+        https://www.asrock.com/MB/Intel/Q670M%20vPro/index.asp
+Q670   -> Raptor Lake          needsBiosUpdate=true   Intel 600 series chipsets require a BIOS update for Raptor Lake-S (13th gen)
+        https://www.intel.com/content/www/us/en/support/articles/000092294/processors.html
+        https://en.wikipedia.org/wiki/LGA_1700
+        https://www.asrock.com/MB/Intel/Q670M%20vPro/index.asp
+Q670   -> Raptor Lake Refresh  needsBiosUpdate=true   14th gen (Oct 17, 2023) came after the 600-series
+        https://en.wikipedia.org/wiki/Raptor_Lake
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+        https://www.asrock.com/MB/Intel/Q670M%20vPro/index.asp
+Z690   -> Alder Lake           needsBiosUpdate=false  600-series came out with 12th gen (Alder Lake)
+        https://en.wikipedia.org/wiki/LGA_1700
+Z690   -> Raptor Lake          needsBiosUpdate=true   Intel 600 series chipsets require a BIOS update for Raptor Lake-S (13th gen)
+        https://www.intel.com/content/www/us/en/support/articles/000092294/processors.html
+        https://en.wikipedia.org/wiki/LGA_1700
+Z690   -> Raptor Lake Refresh  needsBiosUpdate=true   14th gen (Oct 17, 2023) came after the 600-series
+        https://en.wikipedia.org/wiki/Raptor_Lake
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+B760   -> Alder Lake           needsBiosUpdate=false  older generation than the 700-series chipset
+        https://en.wikipedia.org/wiki/LGA_1700
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+B760   -> Raptor Lake          needsBiosUpdate=true   Intel: "Intel 600 Series and Intel 700 Series chipset-based motherboards require a BIOS update to boot" 13th and 14th gen
+        https://www.intel.com/content/www/us/en/support/articles/000092294/processors.html
+        https://en.wikipedia.org/wiki/LGA_1700
+B760   -> Raptor Lake Refresh  needsBiosUpdate=true   14th gen (Oct 17, 2023) came after the 700-series
+        https://en.wikipedia.org/wiki/Raptor_Lake
+        https://en.wikipedia.org/wiki/LGA_1700
+H770   -> Alder Lake           needsBiosUpdate=false  older generation than the 700-series chipset
+        https://en.wikipedia.org/wiki/LGA_1700
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+H770   -> Raptor Lake          needsBiosUpdate=true   Intel: "Intel 600 Series and Intel 700 Series chipset-based motherboards require a BIOS update to boot" 13th and 14th gen
+        https://www.intel.com/content/www/us/en/support/articles/000092294/processors.html
+        https://en.wikipedia.org/wiki/LGA_1700
+H770   -> Raptor Lake Refresh  needsBiosUpdate=true   14th gen (Oct 17, 2023) came after the 700-series
+        https://en.wikipedia.org/wiki/Raptor_Lake
+        https://en.wikipedia.org/wiki/LGA_1700
+Z790   -> Alder Lake           needsBiosUpdate=false  older generation than the 700-series chipset
+        https://en.wikipedia.org/wiki/LGA_1700
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+Z790   -> Raptor Lake          needsBiosUpdate=true   Intel: "Intel 600 Series and Intel 700 Series chipset-based motherboards require a BIOS update to boot" 13th and 14th gen
+        https://www.intel.com/content/www/us/en/support/articles/000092294/processors.html
+        https://en.wikipedia.org/wiki/LGA_1700
+Z790   -> Raptor Lake Refresh  needsBiosUpdate=true   14th gen (Oct 17, 2023) came after the 700-series
+        https://en.wikipedia.org/wiki/Raptor_Lake
+        https://en.wikipedia.org/wiki/LGA_1700
+H810   -> Arrow Lake           needsBiosUpdate=false  800-series came out for Core Ultra Series 2 (Arrow Lake; LGA 1851 released Oct 24, 2024)
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+        https://en.wikipedia.org/wiki/LGA_1851
+B860   -> Arrow Lake           needsBiosUpdate=false  800-series came out for Core Ultra Series 2 (Arrow Lake; LGA 1851 released Oct 24, 2024)
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+        https://en.wikipedia.org/wiki/LGA_1851
+Z890   -> Arrow Lake           needsBiosUpdate=false  800-series came out for Core Ultra Series 2 (Arrow Lake; LGA 1851 released Oct 24, 2024)
+        https://en.wikipedia.org/wiki/List_of_Intel_Core_desktop_processors
+        https://en.wikipedia.org/wiki/LGA_1851
+
+====================================================================================================
+3. FLAGS (values to double-check)
+====================================================================================================
+- ASRock B860I WiFi: ASRock manual
+- ASRock X670E Steel Legend: ASRock manual
+- ASRock Z790I Lightning WiFi: ASRock manual
+- Apex SL-275TFX: retailer listing
+- Apex SL-275TFX: third-party parts database; the maker publishes no page
+- Cooler Master Elite 344: retailer listing; Mini ITX support from alza listing (m.alza.hu); no radiator support listed
+- Cooler Master MasterBox MB311L ARGB: PSU type ATX from the MB311L page (same chassis)
+- Corsair 2000D AIRFLOW: 2000D RGB AIRFLOW page (same chassis); product page says CPU cooler 165 mm, Corsair quick start guide says 90 mm; 90 used
+- Corsair 4000D Airflow: retailer listing; Corsair page gives only 220 mm
+- Corsair 5000D AIRFLOW: conflicts: the same page headline says GPUs up to 400 mm; Corsair 4000/5000/7000 explorer table gives PSU 225 mm. Tech Specs values used.
+- Corsair RM650 (2019): conflict: the US page of the same SKU lists 3 PCIe cables x 2 = 6 connectors, but its power table shows the RM750 part number, so the UK tech-spec value 4 was used
+- Fractal Design Define 7 Compact: Fractal user guide; 7 expansion slots x 20.32 = 142.24 mm
+- Fractal Design Node 202: Fractal support: GPU width limited to 50 mm with a 10 mm fan, 35 mm with a 25 mm fan
+- Fractal Design Node 304: FITS_RADIATOR: Fractal says it accommodates single-fan water cooling systems; 120/140 taken from that, sizes not listed
+- Fractal Design Ridge PCIe 4.0: side 120 radiator only with GPUs up to 175 mm long (product sheet)
+- Fractal Design Terra: adjustable spine: 62 mm GPU width if card height 131-145 mm; Max-CPU-cooler setting gives 77 mm cooler but only 43 mm GPU width
+- Gigabyte B450 I AORUS PRO WIFI: single slot, name M2_1 chosen
+- MSI MAG H670 TOMAHAWK WIFI DDR4: MSI Singapore page; the www.msi.com page currently shows a different, inconsistent table
+- MSI MAG X870 TOMAHAWK WIFI: MSI user guide
+- MSI MAG X870E TOMAHAWK WIFI: MSI user guide
+- MSI MEG X670E ACE: MSI specification page (the earlier MSI Malaysia store link no longer opens)
+- MSI PRO B660M-A DDR4: page of the WIFI DDR4 version of the same board (only Wi-Fi differs); the non-WIFI page was not found
+- MSI X370 GAMING PLUS: single slot, name M2_1 chosen
+- NZXT C850 (2024): C850 Gold ATX 3.1
+- Phanteks Enthoo Pro Tempered Glass: page names no PSU form factor; ATX assumed (flag)
+- Phanteks XT PRO: PSU type ATX from a retailer listing; Phanteks does not name it
+- Super Flower Leadex Titanium: 600W per 12V-2x6 cable from the Hardware Busters review; Super Flower's own page gives no watt figure
+- Thermaltake Core X5: FITS_RADIATOR sizes read from the fan/radiator position list
+- Thermaltake Smart: Smart 500W PS-SPD-0500NPCWxx-W
+- XFX Mercury OC RGB V2 (Radeon RX 9070 XT): XFX page for the Mercury OC Gaming Edition with RGB (RX-97TRGBBB9); XFX does not list a separate V2 page
+- be quiet! TFX Power 3 300: 300W Bronze variant page; the 300W Gold page (2314) gives the same size and one 6+2 pin PCIe connector
+- Phanteks Enthoo Pro Tempered Glass: no source names the PSU form factor (Phanteks page and manual give none); ATX assumed.
+- GPU height (how far a card rises above the slot) is not part of the model. Low-profile-only cases were left out; the Terra and Node 202 notes above describe limits the model does not capture.

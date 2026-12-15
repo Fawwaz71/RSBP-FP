@@ -48,7 +48,7 @@ CASES = [  # (proposal place, build, check under test, expected)
     ("4.2 power", dict(CPU=R76, GPU=V4070S, PSU=A650), "Power", "ok"),
     ("Ex3", dict(CPU=I12, Motherboard=B660), "BIOS support", "ok"),
     ("Ex3", dict(CPU=I13, Motherboard=B660), "BIOS support", "warning"),
-    ("Ex3", dict(CPU=I13, Motherboard=D5), "BIOS support", "ok"),
+    ("Ex3", dict(CPU=I13, Motherboard=D5), "BIOS support", "warning"),
     ("4.4 X3D", dict(CPU=X3D, Motherboard=B650), "BIOS support", "warning"),
     ("4.3 swap", dict(CPU=R56, Motherboard=B550), "BIOS support", "warning"),
     ("Ex4", dict(Motherboard=B550, RAM=[LPX]), "RAM slots", "ok"),
