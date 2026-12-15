@@ -1,8 +1,80 @@
-chipset,generation,needs_bios_update,source_url,accessed_date,notes
-B660,Alder Lake,false,,,Manual values copied from proposal: verify and add source
-B660,Raptor Lake,true,,,Manual values copied from proposal: verify and add source
-B760,Alder Lake,false,,,Manual values copied from proposal: verify and add source
-B760,Raptor Lake,false,,,Manual values copied from proposal: verify and add source
-B550,Zen 3,true,,,Manual values copied from proposal: verify and add source
-B650,Zen 4,false,,,Manual values copied from proposal: verify and add source
-B650,Zen 4 X3D,true,,,Manual values copied from proposal: verify and add source
+chipset;generation;needsBiosUpdate
+X370;Zen;false
+X370;Zen+;true
+X370;Zen 2;true
+X370;Zen 3;true
+B350;Zen;false
+B350;Zen+;true
+B350;Zen 2;true
+B350;Zen 3;true
+A320;Zen;false
+A320;Zen+;true
+A320;Zen 3;true
+X470;Zen;false
+X470;Zen+;false
+X470;Zen 2;true
+X470;Zen 3;true
+B450;Zen+;false
+B450;Zen 2;true
+B450;Zen 3;true
+X570;Zen+;false
+X570;Zen 2;false
+X570;Zen 3;true
+B550;Zen 2;false
+B550;Zen 3;true
+A520;Zen 2;false
+A520;Zen 3;true
+B650;Zen 4;false
+B650;Zen 4 X3D;true
+B650;Zen 5;true
+B650E;Zen 4;false
+B650E;Zen 4 X3D;true
+B650E;Zen 5;true
+X670;Zen 4;false
+X670;Zen 4 X3D;true
+X670;Zen 5;true
+X670E;Zen 4;false
+X670E;Zen 4 X3D;true
+X670E;Zen 5;true
+A620;Zen 4;false
+A620;Zen 4 X3D;false
+A620;Zen 5;true
+B840;Zen 4;false
+B840;Zen 4 X3D;false
+B840;Zen 5;false
+B850;Zen 4;false
+B850;Zen 4 X3D;false
+B850;Zen 5;false
+X870;Zen 4;false
+X870;Zen 4 X3D;false
+X870;Zen 5;false
+X870E;Zen 4;false
+X870E;Zen 4 X3D;false
+X870E;Zen 5;false
+H610;Alder Lake;false
+H610;Raptor Lake;true
+H610;Raptor Lake Refresh;true
+B660;Alder Lake;false
+B660;Raptor Lake;true
+B660;Raptor Lake Refresh;true
+H670;Alder Lake;false
+H670;Raptor Lake;true
+H670;Raptor Lake Refresh;true
+Q670;Alder Lake;false
+Q670;Raptor Lake;true
+Q670;Raptor Lake Refresh;true
+Z690;Alder Lake;false
+Z690;Raptor Lake;true
+Z690;Raptor Lake Refresh;true
+B760;Alder Lake;false
+B760;Raptor Lake;false
+B760;Raptor Lake Refresh;true
+H770;Alder Lake;false
+H770;Raptor Lake;false
+H770;Raptor Lake Refresh;true
+Z790;Alder Lake;false
+Z790;Raptor Lake;false
+Z790;Raptor Lake Refresh;true
+H810;Arrow Lake;false
+B860;Arrow Lake;false
+Z890;Arrow Lake;false

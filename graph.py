@@ -1,12 +1,46 @@
-"""Knowledge representation: turn the CSVs into a graph, and move it to/from Neo4j."""
+"""Knowledge representation: turn the CSVs into a graph, and move it to/from Neo4j.
+Columns follow the proposal (v12): property columns become node properties,
+link columns become relationships to shared nodes.
+The CSVs use ';' between columns and '|' between the values of a list inside one cell."""
 import csv, os
 from pathlib import Path
 
 DATA = Path(__file__).parent / "data"
 
+# label: (csv file, property columns, {link column: (relationship, shared label)})
+PARTS = {
+    "CPU": ("cpu", ["id", "name", "tdp"],
+            {"socket": ("USES_SOCKET", "Socket"), "generation": ("OF_GENERATION", "CpuGeneration")}),
+    "Motherboard": ("motherboard", ["id", "name", "memorySlots", "maxMemory"],
+                    {"socket": ("HAS_SOCKET", "Socket"), "chipset": ("HAS_CHIPSET", "Chipset"),
+                     "memoryType": ("SUPPORTS_MEMORY", "MemoryType"), "formFactor": ("HAS_FORM_FACTOR", "FormFactor")}),
+    "RAM": ("ram", ["id", "name", "speed", "sticks", "stickSize"], {"memoryType": ("IS_TYPE", "MemoryType")}),
+    "GPU": ("gpu", ["id", "name", "chipset", "length", "thickness", "power", "requiredSystemPower", "sockets6pin",
+                    "sockets8pin", "sockets16pin", "min16pinWatts", "adapter8pin"], {}),
+    "PSU": ("psu", ["id", "name", "wattage", "length", "plugs6pin", "plugs8pin", "plugs16pin", "watts16pin"],
+            {"psuFormFactor": ("HAS_PSU_FORM_FACTOR", "PsuFormFactor")}),
+    "Case": ("case", ["id", "name", "type", "maxGpuLength", "maxGpuThickness", "maxCoolerHeight", "maxPsuLength",
+                      "maxGpuLengthRemoved", "gpuRemovablePart", "maxPsuLengthRemoved", "psuRemovablePart"],
+             {"formFactors": ("FITS_FORM_FACTOR", "FormFactor"), "psuFormFactors": ("FITS_PSU", "PsuFormFactor"),
+              "radiatorSizes": ("FITS_RADIATOR", "RadiatorSize")}),
+    "SSD": ("ssd", ["id", "name", "capacity"],
+            {"interface": ("USES_INTERFACE", "SsdInterface"), "size": ("HAS_SIZE", "M2Size")}),
+    "Cooler": ("cooler", ["id", "name", "type", "height"],
+               {"sockets": ("SUPPORTS_SOCKET", "Socket"), "radiatorSize": ("HAS_RADIATOR", "RadiatorSize")}),
+}
+
+def value(v):
+    """CSV text -> int, float or text, so Neo4j stores numbers as numbers."""
+    for cast in (int, float):
+        try:
+            return cast(v)
+        except ValueError:
+            pass
+    return v
+
 def rows(name):
     with open(DATA / f"{name}.csv", encoding="utf-8-sig") as f:
-        for r in csv.DictReader(f):
+        for r in csv.DictReader(f, delimiter=";"):
             yield {k: v.strip() for k, v in r.items() if v and v.strip()}
 
 def build():
@@ -20,51 +54,24 @@ def build():
         return uid
 
     def link(src, rel, label, values, props=None):
-        for v in (values or "").split(";"):
+        for v in (values or "").split("|"):
             if v.strip():
                 edges[(src, rel, node(label, v.strip()))] = props or {}
 
-    def part(label, r):
-        return node(label, r["id"], r)
-
-    for r in rows("cpu"):
-        p = part("CPU", r)
-        link(p, "USES_SOCKET", "Socket", r.get("socket"))
-        link(p, "OF_GENERATION", "CpuGeneration", r.get("generation"))
-    for r in rows("motherboard"):
-        p = part("Motherboard", r)
-        link(p, "HAS_SOCKET", "Socket", r.get("socket"))
-        link(p, "SUPPORTS_MEMORY", "MemoryType", r.get("memory_type"))
-        link(p, "HAS_FORM_FACTOR", "FormFactor", r.get("form_factor"))
-        link(p, "HAS_CHIPSET", "Chipset", r.get("chipset"))
+    for label, (file, props, links) in PARTS.items():
+        for r in rows(file):
+            p = node(label, r["id"], {k: value(r[k]) for k in props if k in r})
+            for col, (rel, shared) in links.items():
+                link(p, rel, shared, r.get(col))
     for r in rows("chipset_support"):
         link(node("Chipset", r["chipset"]), "SUPPORTS", "CpuGeneration", r["generation"],
-             {"needsBiosUpdate": r["needs_bios_update"].lower() == "true"})
+             {"needsBiosUpdate": r["needsBiosUpdate"].lower() == "true"})
     for r in rows("m2_slots"):
-        s = node("M2Slot", f'{r["motherboard_id"]}-{r["slot"]}', {"slot": r["slot"]})
-        edges[(f'Motherboard:{r["motherboard_id"]}', "HAS_M2_SLOT", s)] = {}
+        s = node("M2Slot", f'{r["motherboardId"]}-{r["name"]}')
+        nodes[s][1]["name"] = r["name"]                     # M2Slot(name), e.g. M2_1
+        edges[(f'Motherboard:{r["motherboardId"]}', "HAS_M2_SLOT", s)] = {}
         link(s, "ACCEPTS_INTERFACE", "SsdInterface", r.get("interfaces"))
         link(s, "ACCEPTS_SIZE", "M2Size", r.get("sizes"))
-    for r in rows("ram"):
-        link(part("RAM", r), "IS_TYPE", "MemoryType", r.get("memory_type"))
-    for r in rows("gpu"):
-        part("GPU", r)
-    for r in rows("psu"):
-        link(part("PSU", r), "HAS_PSU_FORM_FACTOR", "PsuFormFactor", r.get("type"))
-    for r in rows("case"):
-        p = part("Case", r)
-        link(p, "FITS_FORM_FACTOR", "FormFactor", r.get("form_factors"))
-        link(p, "FITS_PSU", "PsuFormFactor", r.get("psu_form_factors"))
-        link(p, "FITS_RADIATOR", "RadiatorSize", r.get("radiator_sizes"))
-    for r in rows("ssd"):
-        p = part("SSD", r)
-        link(p, "USES_INTERFACE", "SsdInterface", r.get("ssd_interface"))
-        link(p, "HAS_SIZE", "M2Size", r.get("form_factor", "").replace("M.2-", ""))
-    for r in rows("cooler"):
-        p = part("Cooler", r)
-        link(p, "SUPPORTS_SOCKET", "Socket", r.get("sockets"))
-        if r.get("cooler_type") == "liquid":
-            link(p, "HAS_RADIATOR", "RadiatorSize", r.get("size"))
     return nodes, edges
 
 def driver():

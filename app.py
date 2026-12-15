@@ -1,237 +1,173 @@
 import os
-import streamlit as st
+import tkinter as tk
+from tkinter import ttk, messagebox
 import graph, rules
 
-st.set_page_config(
-    page_title="PC Compatibility Studio",
-    page_icon="🛠️",
-    layout="wide",
-    initial_sidebar_state="expanded",
-)
+EMPTY = ""
 
-# Subtle styling for cards and status pills
-st.markdown(
-    """
-    <style>
-    .block-container { padding-top: 1.5rem; padding-bottom: 2rem; }
-    div[data-testid="stMetric"] {
-        background-color: rgba(128, 128, 128, 0.08);
-        border: 1px solid rgba(128, 128, 128, 0.2);
-        padding: 0.75rem 1rem;
-        border-radius: 0.6rem;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
+class FilterBox(ttk.Combobox):
+    def __init__(self, master, on_select, **kwargs):
+        super().__init__(master, **kwargs)
+        self._items = []
+        self._on_select = on_select
+        self.bind("<KeyRelease>", self._filter)
+        self.bind("<<ComboboxSelected>>", lambda _: self._on_select())
+        self.bind("<FocusIn>", lambda _: self.delete(0, tk.END) if self.get() == EMPTY else None)
 
+    def set_items(self, values):
+        self._items = [EMPTY] + values
+        self["values"] = self._items
 
-@st.cache_resource(show_spinner="Loading PC hardware knowledge graph...")
-def load_kg():
-    return rules.KG(graph.build() if os.getenv("OFFLINE") else graph.pull())
+    def _filter(self, e):
+        if e.keysym in ("Up", "Down", "Left", "Right", "Escape", "Tab"):
+            return
+        q = self.get().strip().lower()
+        matches = [v for v in self._items[1:] if q in v.lower()] if q else self._items[1:]
+        if e.keysym == "Return" and matches:
+            self.set(matches[0])
+            self._on_select()
+            return
+        self["values"] = [EMPTY] + matches
 
 
-try:
-    kg = load_kg()
-except Exception as e:
-    st.error(
-        f"Cannot read Neo4j ({e!r}). Start the database, set `NEO4J_PASSWORD`, "
-        "then run `python graph.py`."
-    )
-    st.stop()
+class PCCompatibilityApp(tk.Tk):
+    def __init__(self):
+        super().__init__()
+        self.title("PC Compatibility Checker")
+        self.geometry("940x600")
 
-ICONS = {
-    "ok": "✅ Compatible",
-    "warning": "⚠️ Warning",
-    "unknown": "❔ Unknown",
-    "fail": "❌ Incompatible",
-}
+        style = ttk.Style(self)
+        style.theme_use("clam")
+        style.configure("Treeview", rowheight=25, font=("Segoe UI", 9))
+        style.configure("Treeview.Heading", font=("Segoe UI", 9, "bold"))
 
-SHORT_ICONS = {
-    "ok": "✅ OK",
-    "warning": "⚠️ Warning",
-    "unknown": "❔ Unknown",
-    "fail": "❌ Fail",
-}
+        try:
+            self.kg = rules.KG(graph.build() if os.getenv("OFFLINE") else graph.pull())
+        except Exception as e:
+            messagebox.showerror("Database Error", f"Cannot read Neo4j ({e!r}).")
+            self.destroy()
+            return
 
+        self.vars = {}
+        self.combos = []
+        self._build_ui()
+        self._populate()
 
-def reset_build():
-    for kind in rules.SINGLE:
-        st.session_state[f"single_{kind}"] = None
-    for i in (1, 2):
-        st.session_state[f"ram_{i}"] = None
-    for i in (1, 2, 3):
-        st.session_state[f"ssd_{i}"] = None
+    def _build_ui(self):
+        left = ttk.Frame(self, width=310, padding=12)
+        left.pack(side="left", fill="y")
+        left.pack_propagate(False)
 
+        ttk.Button(left, text="Clear Build", command=self.reset).pack(fill="x", pady=(0, 8))
 
-# --- Sidebar: Component Configurator ---
-with st.sidebar:
-    st.header("🧩 Build Configurator")
-    st.caption(
-        "Mode: **Offline**"
-        if os.getenv("OFFLINE")
-        else "Mode: **Neo4j Live Graph**"
-    )
+        for kind in rules.SINGLE:
+            self._add_row(left, kind, kind, f"single_{kind}")
+        ttk.Separator(left).pack(fill="x", pady=6)
+        for i in (1, 2):
+            self._add_row(left, "RAM", f"RAM {i}", f"ram_{i}")
+        for i in (1, 2):
+            self._add_row(left, "SSD", f"SSD {i}", f"ssd_{i}")
 
-    col_reset, col_reload = st.columns(2)
-    with col_reset:
-        st.button("🗑️ Clear Build", on_click=reset_build, use_container_width=True)
-    with col_reload:
-        if st.button("🔄 Reload KG", use_container_width=True):
-            st.cache_resource.clear()
-            st.rerun()
+        right = ttk.Frame(self, padding=14)
+        right.pack(side="left", fill="both", expand=True)
 
-    st.divider()
-    st.subheader("Core Components")
-
-    def pick(kind, label, key):
-        return st.selectbox(
-            label,
-            [None] + kg.parts(kind),
-            key=key,
-            format_func=lambda u: kg.label(u) if u else "— Select —",
+        self.banner = tk.Label(
+            right, text="Select at least two related parts to validate.",
+            bg="#e2e8f0", fg="#334155", font=("Segoe UI", 10, "bold"), anchor="w", padx=12, pady=9,
         )
+        self.banner.pack(fill="x", pady=(0, 10))
 
-    build = {}
-    for kind in rules.SINGLE:
-        build[kind] = pick(kind, kind, f"single_{kind}")
+        self.checks_tree = self._make_tree(right, ("Rule", "Status", "Details"), (200, 85, 360), height=11)
+        ttk.Label(right, text="Suggested Replacements (double-click to apply)", font=("Segoe UI", 9, "bold")).pack(anchor="w", pady=(10, 4))
+        self.swaps_tree = self._make_tree(right, ("Type", "Current", "Replacement", "Result"), (85, 200, 200, 80), height=5)
+        self.swaps_tree.bind("<Double-1>", self._apply_swap)
 
-    st.divider()
-    st.subheader("Memory & Storage")
-    build["RAM"] = [
-        x for x in (pick("RAM", f"RAM Kit {i}", f"ram_{i}") for i in (1, 2)) if x
-    ]
-    build["SSD"] = [
-        x for x in (pick("SSD", f"SSD Drive {i}", f"ssd_{i}") for i in (1, 2, 3)) if x
-    ]
+    def _add_row(self, parent, kind, label, key):
+        row = ttk.Frame(parent)
+        row.pack(fill="x", pady=2)
+        ttk.Label(row, text=label, width=11).pack(side="left")
+        var = tk.StringVar(value=EMPTY)
+        cb = FilterBox(row, on_select=self.evaluate, textvariable=var)
+        cb.pack(side="left", fill="x", expand=True)
+        self.vars[key] = (kind, var)
+        self.combos.append((kind, cb))
 
-# --- Main Workspace ---
-st.title("🖥️ PC Compatibility Checker")
-st.caption("Select parts in the sidebar to validate hardware rules, inspect graph facts, and test part swaps.")
+    def _make_tree(self, parent, cols, widths, height):
+        wrap = ttk.Frame(parent)
+        wrap.pack(fill="both", expand=True)
+        tree = ttk.Treeview(wrap, columns=cols, show="headings", height=height)
+        for c, w in zip(cols, widths):
+            tree.heading(c, text=c)
+            tree.column(c, width=w, anchor="w")
+        for tag, bg, fg in (("ok", "#dcfce7", "#166534"), ("warning", "#fef3c7", "#92400e"),
+                            ("fail", "#fee2e2", "#991b1b"), ("unknown", "#f1f5f9", "#475569")):
+            tree.tag_configure(tag, background=bg, foreground=fg)
+        sb = ttk.Scrollbar(wrap, orient="vertical", command=tree.yview)
+        tree.configure(yscrollcommand=sb.set)
+        tree.pack(side="left", fill="both", expand=True)
+        sb.pack(side="right", fill="y")
+        return tree
 
-selected_items = [
-    (k, u)
-    for k, v in build.items()
-    for u in (v if isinstance(v, list) else [v])
-    if u
-]
+    def _populate(self):
+        self.label_to_id = {
+            kind: {self.kg.label(uid): uid for uid in self.kg.parts(kind)}
+            for kind in set(rules.SINGLE + rules.MULTI)
+        }
+        for kind, cb in self.combos:
+            cb.set_items(list(self.label_to_id[kind].keys()))
 
-# Active Build Summary Strip
-if selected_items:
-    with st.expander(f"📋 Current Build Summary ({len(selected_items)} parts selected)", expanded=True):
-        cols = st.columns(min(len(selected_items), 4))
-        for idx, (category, uid) in enumerate(selected_items):
-            with cols[idx % 4]:
-                st.markdown(f"**{category}**  \n{kg.label(uid)}")
+    def reset(self):
+        for _, var in self.vars.values():
+            var.set(EMPTY)
+        self.evaluate()
 
-results = rules.check(kg, build)
-
-if not results:
-    st.info("👈 Select at least **two related parts** (such as a CPU and a motherboard) in the sidebar to begin validation.")
-    st.stop()
-
-overall = rules.verdict(results)
-baseline_verdict = rules.baseline(kg, build)
-ok_count = sum(1 for _, status, _ in results if status == "ok")
-issue_count = sum(1 for _, status, _ in results if status in ("fail", "warning"))
-
-# KPI Row
-m1, m2, m3, m4 = st.columns(4)
-m1.metric("Overall Verdict", ICONS[overall])
-m2.metric("Socket-Only Baseline", SHORT_ICONS[baseline_verdict])
-m3.metric("Passed Rules", f"{ok_count} / {len(results)}")
-m4.metric("Issues / Warnings", issue_count)
-
-# Verdict Banner
-if overall == "ok":
-    st.success("All evaluated compatibility checks passed for this configuration.")
-elif overall == "warning":
-    st.warning("This build works with caveats—review the warnings below.")
-elif overall == "unknown":
-    st.info("Some compatibility rules could not be confirmed with the current graph data.")
-else:
-    st.error("Compatibility conflict detected! Check the issues or suggested replacements below.")
-
-# Organized Tabs
-tab_checks, tab_swaps, tab_graph = st.tabs(
-    [
-        f"🔍 Rule Checks ({len(results)})",
-        "🔁 Replacement Finder",
-        "🕸️ Knowledge Graph",
-    ]
-)
-
-with tab_checks:
-    status_filter = st.radio(
-        "Filter checks:",
-        ["All", "Issues Only", "Passed Only"],
-        horizontal=True,
-        label_visibility="collapsed",
-    )
-
-    filtered = results
-    if status_filter == "Issues Only":
-        filtered = [r for r in results if r[1] != "ok"]
-    elif status_filter == "Passed Only":
-        filtered = [r for r in results if r[1] == "ok"]
-
-    if not filtered:
-        st.caption("No checks match the selected filter.")
-    else:
-        st.dataframe(
-            [
-                {
-                    "Rule / Check": check_name,
-                    "Status": SHORT_ICONS[status],
-                    "Explanation": reason,
-                }
-                for check_name, status, reason in filtered
-            ],
-            use_container_width=True,
-            hide_index=True,
-        )
-
-with tab_swaps:
-    if overall != "fail":
-        st.success("No replacements needed—your current build has no failing checks.")
-    else:
-        swaps = rules.replacements(kg, build)
-        if not swaps:
-            st.warning("No single-part swap in the current dataset resolves every conflict.")
+    def _apply_swap(self, _):
+        sel = self.swaps_tree.selection()
+        if not sel:
+            return
+        kind, old_lbl, new_lbl, _ = self.swaps_tree.item(sel[0], "values")
+        if kind in rules.SINGLE:
+            self.vars[f"single_{kind}"][1].set(new_lbl)
         else:
-            st.markdown("These single-part swaps resolve all compatibility failures:")
-            st.dataframe(
-                [
-                    {
-                        "Category": part_kind,
-                        "Current Part": current_label,
-                        "Suggested Replacement": replacement_label,
-                        "New Verdict": SHORT_ICONS[new_verdict],
-                    }
-                    for part_kind, current_label, replacement_label, new_verdict in swaps
-                ],
-                use_container_width=True,
-                hide_index=True,
-            )
+            prefix = "ram_" if kind == "RAM" else "ssd_"
+            for i in (1, 2):
+                if self.vars[f"{prefix}{i}"][1].get() == old_lbl:
+                    self.vars[f"{prefix}{i}"][1].set(new_lbl)
+                    break
+        self.evaluate()
 
-with tab_graph:
-    chosen = [u for _, u in selected_items]
-    for uid in list(chosen):
-        chosen += sorted(kg.to(uid, "HAS_CHIPSET") | kg.to(uid, "HAS_M2_SLOT"))
+    def evaluate(self):
+        get = lambda k: self.label_to_id[self.vars[k][0]].get(self.vars[k][1].get())
+        build = {k: get(f"single_{k}") for k in rules.SINGLE}
+        build["RAM"] = [u for u in (get("ram_1"), get("ram_2")) if u]
+        build["SSD"] = [u for u in (get("ssd_1"), get("ssd_2")) if u]
 
-    name = lambda u: kg.label(u).replace('"', "'")
-    dot = [
-        f'"{name(a)}" -> "{name(b)}" [label="{rel}"];'
-        for (a, rel, b) in kg.edges
-        if a in chosen
-    ]
+        for t in (self.checks_tree, self.swaps_tree):
+            t.delete(*t.get_children())
 
-    if dot:
-        st.graphviz_chart(
-            'digraph { rankdir=LR; node [shape=box, style="rounded,filled", fillcolor="#f8f9fa"]; '
-            + " ".join(dot)
-            + " }",
-            use_container_width=True,
-        )
-    else:
-        st.caption("No outgoing graph relationships found for the selected parts.")
+        results = rules.check(self.kg, build)
+        if not results:
+            self.banner.config(text="Select at least two related parts to validate.", bg="#e2e8f0", fg="#334155")
+            return
+
+        overall = rules.verdict(results)
+        ok_count = sum(1 for _, s, _ in results if s == "ok")
+        banners = {
+            "ok": (f"Compatible ({ok_count}/{len(results)} passed)", "#dcfce7", "#166534"),
+            "warning": (f"Compatible with Warnings ({ok_count}/{len(results)} passed)", "#fef3c7", "#92400e"),
+            "unknown": (f"Incomplete Data ({ok_count}/{len(results)} confirmed)", "#e2e8f0", "#334155"),
+            "fail": (f"Incompatible Build ({ok_count}/{len(results)} passed)", "#fee2e2", "#991b1b"),
+        }
+        self.banner.config(text=banners[overall][0], bg=banners[overall][1], fg=banners[overall][2])
+
+        short = {"ok": "OK", "warning": "Warning", "unknown": "Unknown", "fail": "Fail"}
+        for name, status, reason in results:
+            self.checks_tree.insert("", "end", values=(name, short[status], reason), tags=(status,))
+
+        if overall == "fail":
+            for kind, cur, rep, new_v in rules.replacements(self.kg, build):
+                self.swaps_tree.insert("", "end", values=(kind, cur, rep, short[new_v]), tags=(new_v,))
+
+
+if __name__ == "__main__":
+    PCCompatibilityApp().mainloop()

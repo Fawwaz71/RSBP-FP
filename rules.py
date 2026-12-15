@@ -71,11 +71,10 @@ def check(kg, build):
         if mb:
             shared("Memory type", r, "IS_TYPE", mb, "SUPPORTS_MEMORY")
     if mb and rams:
-        kits = [kg.nodes[r][1]["modules"].split(",") for r in rams]
-        sticks = sum(int(n) for n, _ in kits)
-        size = sum(int(n) * int(s) for n, s in kits)
-        for title, used, key, unit in (("RAM slots", sticks, "memory_slots", "sticks"),
-                                       ("RAM capacity", size, "max_memory", "GB")):
+        sticks = sum(int(num(r, "sticks")) for r in rams)
+        size = sum(int(num(r, "sticks") * num(r, "stickSize")) for r in rams)
+        for title, used, key, unit in (("RAM slots", sticks, "memorySlots", "sticks"),
+                                       ("RAM capacity", size, "maxMemory", "GB")):
             m = num(mb, key)
             add(title, "unknown" if m is None else "ok" if used <= m else "fail",
                 f"{used} {unit}, board takes {m:g}" if m is not None else "board limit missing")
@@ -85,21 +84,24 @@ def check(kg, build):
         shared("Motherboard size", mb, "HAS_FORM_FACTOR", case, "FITS_FORM_FACTOR")
     if case and psu:
         shared("PSU size", psu, "HAS_PSU_FORM_FACTOR", case, "FITS_PSU")
-        limit("PSU length", num(psu, "length_mm"), num(case, "max_psu_length_mm"),
-              num(case, "max_psu_length_removed_mm"), kg.nodes[case][1].get("psu_removable_part"))
+        limit("PSU length", num(psu, "length"), num(case, "maxPsuLength"),
+              num(case, "maxPsuLengthRemoved"), kg.nodes[case][1].get("psuRemovablePart"))
     if case and gpu:
-        limit("GPU length", num(gpu, "length"), num(case, "max_gpu_length_mm"),
-              num(case, "max_gpu_length_removed_mm"), kg.nodes[case][1].get("gpu_removable_part"))
-        limit("GPU thickness", num(gpu, "thickness_mm"), num(case, "max_gpu_thickness_mm"))
+        limit("GPU length", num(gpu, "length"), num(case, "maxGpuLength"),
+              num(case, "maxGpuLengthRemoved"), kg.nodes[case][1].get("gpuRemovablePart"))
+        limit("GPU thickness", num(gpu, "thickness"), num(case, "maxGpuThickness"))
     if cooler and cpu:
         shared("Cooler socket", cpu, "USES_SOCKET", cooler, "SUPPORTS_SOCKET")
     if cooler and case:
-        if kg.nodes[cooler][1].get("cooler_type") == "liquid":
-            shared("Radiator", cooler, "HAS_RADIATOR", case, "FITS_RADIATOR")
+        if kg.nodes[cooler][1].get("type") == "liquid":
+            if to(cooler, "HAS_RADIATOR") and not to(case, "FITS_RADIATOR"):
+                add("Radiator", "fail", f"{kg.names(to(cooler, 'HAS_RADIATOR'))} mm radiator; the case holds no radiator")
+            else:
+                shared("Radiator", cooler, "HAS_RADIATOR", case, "FITS_RADIATOR")
         else:
-            limit("Cooler height", num(cooler, "height_mm"), num(case, "max_cooler_height_mm"))
+            limit("Cooler height", num(cooler, "height"), num(case, "maxCoolerHeight"))
     if cpu and gpu and psu:
-        vals = num(cpu, "tdp"), num(gpu, "power_w"), num(gpu, "required_system_power_w"), num(psu, "wattage")
+        vals = num(cpu, "tdp"), num(gpu, "power"), num(gpu, "requiredSystemPower"), num(psu, "wattage")
         if None in vals:
             add("Power", "unknown", "power figures not collected yet")
         else:
@@ -113,17 +115,20 @@ def check(kg, build):
     return out
 
 def plugs(kg, gpu, psu):
-    s6, s8, s16 = (kg.num(gpu, f"sockets_{n}pin") for n in (6, 8, 16))
-    p6, p8, p16 = (kg.num(psu, f"plugs_{n}pin") for n in (6, 8, 16))
+    s6, s8, s16 = (kg.num(gpu, f"sockets{n}pin") for n in (6, 8, 16))
+    p6, p8, p16 = (kg.num(psu, f"plugs{n}pin") for n in (6, 8, 16))
     unknown = ("unknown", "plug data not collected yet")
     if s16:  # blank 6/8-pin sockets on a 16-pin card count as zero
-        need, adapter = kg.num(gpu, "min_16pin_watts"), kg.num(gpu, "adapter_8pin")
-        if p16 and need and (kg.num(psu, "watts16pin") or kg.num(psu, "watts_16pin") or 0) >= need:
-            return "ok", "native 16-pin cable"
+        need, adapter = kg.num(gpu, "min16pinWatts"), kg.num(gpu, "adapter8pin")
+        watts = kg.num(psu, "watts16pin") or 0
+        if p16 and need and watts >= need:
+            return "ok", f"straight: 16-pin cable gives {watts:g} W, card needs {need:g} W"
         if p8 is None or adapter is None:
             return unknown
+        cable = f"16-pin cable gives {watts:g} W, card needs {need:g} W; " if p16 else "no 16-pin plug; "
         return ("ok" if p8 >= adapter else "fail",
-                f"adapter needs {adapter:g} 8-pin plugs, PSU has {p8:g}")
+                cable + (f"OK through the adapter: needs {adapter:g} 8-pin plugs, PSU has {p8:g}" if p8 >= adapter
+                         else f"the adapter needs {adapter:g} 8-pin plugs, the PSU has {p8:g}"))
     if None in (s6, s8, p6, p8):
         return unknown
     ok = p8 >= s8 and p8 - s8 + p6 >= s6
@@ -132,12 +137,17 @@ def plugs(kg, gpu, psu):
 def m2(kg, mb, ssds):
     slots = sorted(kg.to(mb, "HAS_M2_SLOT"))
     if not slots:
-        return "unknown", "M.2 slots not collected yet"
+        return "fail", "the motherboard has no M.2 slot"
     for chosen in permutations(slots, len(ssds)):
         if all(kg.to(d, "USES_INTERFACE") & kg.to(s, "ACCEPTS_INTERFACE") and
                kg.to(d, "HAS_SIZE") & kg.to(s, "ACCEPTS_SIZE") for d, s in zip(ssds, chosen)):
-            return "ok", "; ".join(f'{kg.label(d)} in {kg.nodes[s][1]["slot"]}' for d, s in zip(ssds, chosen))
-    return "fail", "the SSDs cannot each get a compatible M.2 slot"
+            return "ok", "; ".join(f'{kg.label(d)} in {kg.nodes[s][1]["name"]}' for d, s in zip(ssds, chosen))
+    for d in ssds:
+        if not any(kg.to(d, "USES_INTERFACE") & kg.to(s, "ACCEPTS_INTERFACE") and
+                   kg.to(d, "HAS_SIZE") & kg.to(s, "ACCEPTS_SIZE") for s in slots):
+            return "fail", (f"no M.2 slot on this board takes {kg.label(d)} "
+                            f"({kg.names(kg.to(d, 'USES_INTERFACE'))}, {kg.names(kg.to(d, 'HAS_SIZE'))})")
+    return "fail", "the SSDs cannot each get their own M.2 slot"
 
 def verdict(results):
     return max((r[1] for r in results), key=RANK.get, default="ok")
